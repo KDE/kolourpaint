@@ -3,20 +3,20 @@
 #
 # Zlatko Popov <zlatkopopov@fsa-bg.org>, 2006, 2007.
 # Yasen Pramatarov <yasen@lindeas.com>, 2010, 2011.
-# SPDX-FileCopyrightText: 2022, 2023, 2024, 2025 Mincho Kondarev <mkondarev@yahoo.de>
+# SPDX-FileCopyrightText: 2022-2026 Mincho Kondarev <mkondarev@yahoo.de>
 msgid ""
 msgstr ""
 "Project-Id-Version: kolourpaint\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-07-03 00:43+0000\n"
-"PO-Revision-Date: 2025-03-22 16:56+0100\n"
+"PO-Revision-Date: 2026-11-29 12:18+0100\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
 "Language: bg\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 25.03.70\n"
+"X-Generator: Lokalize 26.08.3\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 
 #, kde-format
@@ -912,7 +912,7 @@ msgstr ""
 #, kde-format
 msgctxt "@title:window"
 msgid "Save Preview"
-msgstr "Запис на прегледа"
+msgstr "Запазване на прегледа"
 
 #: dialogs/kpDocumentSaveOptionsPreviewDialog.cpp:88
 #, kde-format
@@ -1338,13 +1338,13 @@ msgstr "Презаре&ждане"
 #, kde-format
 msgctxt "@item:inmenu colors"
 msgid "&Save"
-msgstr "&Запис"
+msgstr "&Запазване"
 
 #: mainWindow/kpMainWindow_Colors.cpp:65
 #, kde-format
 msgctxt "@item:inmenu colors"
 msgid "Save &As..."
-msgstr "Запис &като..."
+msgstr "Запазване &като..."
 
 #: mainWindow/kpMainWindow_Colors.cpp:69
 #, kde-format
@@ -1440,7 +1440,7 @@ msgstr ""
 #: mainWindow/kpMainWindow_Colors.cpp:390
 #, kde-format
 msgid "Save Color Palette As"
-msgstr "Запис на палитрата като"
+msgstr "Запазване на палитрата като"
 
 #: mainWindow/kpMainWindow_Edit.cpp:72
 #, kde-format
@@ -1618,7 +1618,7 @@ msgstr "Данни на документ"
 #, kde-format
 msgctxt "@title:window"
 msgid "Save Image As"
-msgstr "Запис на изображението като"
+msgstr "Запазване на изображението като"
 
 #: mainWindow/kpMainWindow_File.cpp:909
 #, kde-format
