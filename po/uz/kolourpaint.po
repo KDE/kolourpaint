@@ -1,50 +1,51 @@
 # translation of kolourpaint.po to Uzbek
 # Mashrab Kuvatov <kmashrab@uni-bremen.de>, 2004, 2005, 2006, 2007.
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kolourpaint\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-07-03 00:43+0000\n"
-"PO-Revision-Date: 2007-02-11 00:24+0100\n"
-"Last-Translator: Mashrab Kuvatov <kmashrab@uni-bremen.de>\n"
-"Language-Team: Uzbek <floss-uz-l10n@googlegroups.com>\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
 "Language: uz\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: KBabel 1.11.4\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr "Mashrab Quvatov"
+msgstr "Mashrab Quvatov, Mirzobek Idiyev"
 
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
-msgstr "kmashrab@uni-bremen.de"
+msgstr "kmashrab@uni-bremen.de, idiyevmh@gmail.com"
 
 #: commands/imagelib/effects/kpEffectBalanceCommand.cpp:17
 #: dialogs/imagelib/effects/kpEffectsDialog.cpp:80
 #, kde-format
 msgid "Balance"
-msgstr ""
+msgstr "Balans"
 
 #: commands/imagelib/effects/kpEffectBlurSharpenCommand.cpp:28
 #, kde-format
 msgid "Soften"
-msgstr "Yumshatish"
+msgstr "Yumşatiş"
 
 #: commands/imagelib/effects/kpEffectBlurSharpenCommand.cpp:30
 #, kde-format
 msgid "Sharpen"
-msgstr "Oʻtkirlash"
+msgstr "Keskinlaştiriş"
 
 #: commands/imagelib/effects/kpEffectClearCommand.cpp:34
-#, fuzzy, kde-format
+#, kde-format
 msgid "Clear"
-msgstr "T&ozalash"
+msgstr "Tozalaş"
 
 #: commands/imagelib/effects/kpEffectClearCommand.cpp:36
 #: commands/imagelib/effects/kpEffectCommandBase.cpp:43
@@ -53,169 +54,169 @@ msgstr "T&ozalash"
 #: commands/imagelib/transforms/kpTransformSkewCommand.cpp:53
 #, kde-format
 msgid "Selection: %1"
-msgstr "Tanlangan: %1"
+msgstr "Tanlov: %1"
 
 #: commands/imagelib/effects/kpEffectEmbossCommand.cpp:17
 #: dialogs/imagelib/effects/kpEffectsDialog.cpp:81
 #, kde-format
 msgid "Emboss"
-msgstr "Qavariq"
+msgstr "Börtma (Emboss)"
 
 #: commands/imagelib/effects/kpEffectFlattenCommand.cpp:18
 #: dialogs/imagelib/effects/kpEffectsDialog.cpp:82
 #, kde-format
 msgid "Flatten"
-msgstr "Yassi"
+msgstr "Tekislaş"
 
 #: commands/imagelib/effects/kpEffectGrayscaleCommand.cpp:17
 #, kde-format
 msgid "Reduce to Grayscale"
-msgstr ""
+msgstr "Kulrang tuslarga ötkaziş"
 
 #: commands/imagelib/effects/kpEffectHSVCommand.cpp:15
 #: dialogs/imagelib/effects/kpEffectsDialog.cpp:84
 #, kde-format
 msgid "Hue, Saturation, Value"
-msgstr ""
+msgstr "Tus, töyinganlik, yorqinlik"
 
 #: commands/imagelib/effects/kpEffectInvertCommand.cpp:17
 #, kde-format
 msgid "Invert Colors"
-msgstr "Teskari ranglar"
+msgstr "Ranglarni ağdariş"
 
 #: commands/imagelib/effects/kpEffectInvertCommand.cpp:17
 #: dialogs/imagelib/effects/kpEffectsDialog.cpp:85
 #, kde-format
 msgid "Invert"
-msgstr ""
+msgstr "Teskari aylantiriş"
 
 #: commands/imagelib/effects/kpEffectReduceColorsCommand.cpp:32
 #, kde-format
 msgid "Reduce to Monochrome (Dithered)"
-msgstr ""
+msgstr "Monoxromga qisqartiriş (dizerlangan)"
 
 #: commands/imagelib/effects/kpEffectReduceColorsCommand.cpp:34
 #, kde-format
 msgid "Reduce to Monochrome"
-msgstr "Monoxromga kamaytirish"
+msgstr "Monoxromga qisqartiriş"
 
 #: commands/imagelib/effects/kpEffectReduceColorsCommand.cpp:38
 #, kde-format
 msgid "Reduce to 256 Color (Dithered)"
-msgstr ""
+msgstr "256 rangga qisqartiriş (dizerlangan)"
 
 #: commands/imagelib/effects/kpEffectReduceColorsCommand.cpp:40
 #, kde-format
 msgid "Reduce to 256 Color"
-msgstr "256 rangga kamaytirish"
+msgstr "256 rangga qisqartiriş"
 
 #: commands/imagelib/effects/kpEffectToneEnhanceCommand.cpp:18
 #: dialogs/imagelib/effects/kpEffectsDialog.cpp:83
 #, kde-format
 msgid "Histogram Equalizer"
-msgstr ""
+msgstr "Gistogramma ekvalayzeri"
 
 #: commands/imagelib/transforms/kpTransformFlipCommand.cpp:43
 #, kde-format
 msgid "Flip"
-msgstr ""
+msgstr "Vertikal aks ettiriş"
 
 #: commands/imagelib/transforms/kpTransformFlipCommand.cpp:46
 #, kde-format
 msgid "Flip horizontally and vertically"
-msgstr ""
+msgstr "Gorizontal va vertikal aks ettiriş"
 
 #: commands/imagelib/transforms/kpTransformFlipCommand.cpp:48
 #, kde-format
 msgid "Flip horizontally"
-msgstr ""
+msgstr "Gorizontal ağdariş"
 
 #: commands/imagelib/transforms/kpTransformFlipCommand.cpp:50
 #, kde-format
 msgid "Flip vertically"
-msgstr ""
+msgstr "Vertikal ağdariş"
 
 #: commands/imagelib/transforms/kpTransformResizeScaleCommand.cpp:69
 #: commands/tools/selection/kpToolSelectionResizeScaleCommand.cpp:29
 #, kde-format
 msgid "Text: Resize Box"
-msgstr ""
+msgstr "Matn: Quti ölçamini özgartiriş"
 
 #: commands/imagelib/transforms/kpTransformResizeScaleCommand.cpp:73
 #, kde-format
 msgid "Selection: Scale"
-msgstr ""
+msgstr "Tanlov: Miqyoslaş"
 
 #: commands/imagelib/transforms/kpTransformResizeScaleCommand.cpp:77
 #: commands/tools/selection/kpToolSelectionResizeScaleCommand.cpp:29
 #, kde-format
 msgid "Selection: Smooth Scale"
-msgstr ""
+msgstr "Tanlov: Silliq miqyoslaş"
 
 #: commands/imagelib/transforms/kpTransformResizeScaleCommand.cpp:83
 #, kde-format
 msgid "Resize"
-msgstr "Oʻlchamini oʻzgartirish"
+msgstr "Ölçamini özgartiriş"
 
 #: commands/imagelib/transforms/kpTransformResizeScaleCommand.cpp:85
 #, kde-format
 msgid "Scale"
-msgstr ""
+msgstr "Masştablaş"
 
 #: commands/imagelib/transforms/kpTransformResizeScaleCommand.cpp:87
 #, kde-format
 msgid "Smooth Scale"
-msgstr ""
+msgstr "Silliq miqyoslaş"
 
 #: commands/imagelib/transforms/kpTransformRotateCommand.cpp:48
 #, kde-format
 msgid "Rotate"
-msgstr "Burish"
+msgstr "Aylantiriş"
 
 #: commands/imagelib/transforms/kpTransformSkewCommand.cpp:51
 #, kde-format
 msgid "Skew"
-msgstr "Egish"
+msgstr "Qiyşayiş"
 
 #: commands/kpCommandHistoryBase.cpp:376
 #, kde-format
 msgid "&Undo: %1"
-msgstr "&Bekor qilish: %1"
+msgstr "&Bekor qiliş: %1"
 
 #: commands/kpCommandHistoryBase.cpp:376
-#, fuzzy, kde-format
+#, kde-format
 msgid "&Undo"
-msgstr "&Bekor qilish: %1"
+msgstr "&Bekor qiliş"
 
 #: commands/kpCommandHistoryBase.cpp:384
 #, kde-format
 msgid "&Redo: %1"
-msgstr "Qay&tarish: %1"
+msgstr "&Qaytariş: %1"
 
 #: commands/kpCommandHistoryBase.cpp:384
-#, fuzzy, kde-format
+#, kde-format
 msgid "&Redo"
-msgstr "Qizi&l"
+msgstr "&Qaytariş"
 
 #: commands/kpCommandHistoryBase.cpp:392
-#, fuzzy, kde-format
+#, kde-format
 msgid "Undo: %1"
-msgstr "&Bekor qilish: %1"
+msgstr "Bekor qiliş: %1"
 
 #: commands/kpCommandHistoryBase.cpp:392 commands/kpCommandHistoryBase.cpp:554
-#, fuzzy, kde-format
+#, kde-format
 msgid "Undo"
-msgstr "&Bekor qilish: %1"
+msgstr "Bekor qiliş"
 
 #: commands/kpCommandHistoryBase.cpp:400
-#, fuzzy, kde-format
+#, kde-format
 msgid "Redo: %1"
-msgstr "Qay&tarish: %1"
+msgstr "Qaytariş: %1"
 
 #: commands/kpCommandHistoryBase.cpp:400 commands/kpCommandHistoryBase.cpp:572
-#, fuzzy, kde-format
+#, kde-format
 msgid "Redo"
-msgstr "Qizil"
+msgstr "Qaytariş"
 
 #: commands/kpCommandHistoryBase.cpp:519
 #, kde-format
@@ -226,32 +227,31 @@ msgstr "%1: %2"
 #, kde-format
 msgid "%1 more item"
 msgid_plural "%1 more items"
-msgstr[0] ""
+msgstr[0] "yana %1 ta element"
+msgstr[1] "yana %1 ta element"
 
 #: commands/tools/kpToolColorPickerCommand.cpp:31
 #: tools/kpToolColorPicker.cpp:23
 #, kde-format
 msgid "Color Picker"
-msgstr "Rang tanlagich"
+msgstr "Rang tanlagiç"
 
 #: commands/tools/kpToolFloodFillCommand.cpp:52 tools/kpToolFloodFill.cpp:32
 #, kde-format
 msgid "Flood Fill"
-msgstr "Toʻldirish"
+msgstr "Yoppasiga töldiriş"
 
 #: dialogs/imagelib/effects/kpEffectsDialog.cpp:61
-#, fuzzy, kde-format
-#| msgid "More Image Effects (Selection)"
+#, kde-format
 msgctxt "@title:window"
 msgid "More Image Effects (Selection)"
-msgstr "Boshqa effektlar (tanlangan)"
+msgstr "Köproq tasvir effektlari (Tanlov)"
 
 #: dialogs/imagelib/effects/kpEffectsDialog.cpp:63
-#, fuzzy, kde-format
-#| msgid "More Image Effects"
+#, kde-format
 msgctxt "@title:window"
 msgid "More Image Effects"
-msgstr "Boshqa effektlar"
+msgstr "Köproq tasvir effektlari"
 
 #: dialogs/imagelib/effects/kpEffectsDialog.cpp:74
 #, kde-format
@@ -261,49 +261,47 @@ msgstr "&Effekt:"
 #: dialogs/imagelib/effects/kpEffectsDialog.cpp:86
 #, kde-format
 msgid "Reduce Colors"
-msgstr "Ranglarni kamaytirish"
+msgstr "Ranglarni kamaytiriş"
 
 #: dialogs/imagelib/effects/kpEffectsDialog.cpp:87
 #, kde-format
 msgid "Soften & Sharpen"
-msgstr "Yumshatish va oʻtkirlash"
+msgstr "Yumşatiş va keskinlaştiriş"
 
 #: dialogs/imagelib/kpDocumentMetaInfoDialog.cpp:89
 #, kde-format
 msgctxt "@title:window"
 msgid "Document Properties"
-msgstr ""
+msgstr "Hujjat xossalari"
 
 #: dialogs/imagelib/kpDocumentMetaInfoDialog.cpp:107
 #, kde-format
 msgid "Dots &Per Inch (DPI)"
-msgstr ""
+msgstr "Dyuymdagi &nuqtalar (DPI)"
 
 #: dialogs/imagelib/kpDocumentMetaInfoDialog.cpp:114
 #: dialogs/imagelib/kpDocumentMetaInfoDialog.cpp:124
 #, kde-format
 msgid "Unspecified"
-msgstr ""
+msgstr "Körsatilmagan"
 
 #: dialogs/imagelib/kpDocumentMetaInfoDialog.cpp:116
 #, kde-format
 msgctxt "Horizontal DPI 'x' Vertical DPI"
 msgid " × "
-msgstr ""
+msgstr " × "
 
 #: dialogs/imagelib/kpDocumentMetaInfoDialog.cpp:128
 #: dialogs/imagelib/kpDocumentMetaInfoDialog.cpp:175
-#, fuzzy, kde-format
-#| msgid "&Horizontal:"
+#, kde-format
 msgid "Horizontal:"
-msgstr "&Eniga:"
+msgstr "Gorizontal:"
 
 #: dialogs/imagelib/kpDocumentMetaInfoDialog.cpp:131
 #: dialogs/imagelib/kpDocumentMetaInfoDialog.cpp:177
-#, fuzzy, kde-format
-#| msgid "&Vertical:"
+#, kde-format
 msgid "Vertical:"
-msgstr "&Boʻyiga:"
+msgstr "Vertikal:"
 
 #: dialogs/imagelib/kpDocumentMetaInfoDialog.cpp:137
 #, kde-format
@@ -320,12 +318,22 @@ msgid ""
 "the format you save in does not support them, they will not be saved.</p></"
 "qt>"
 msgstr ""
+"<qt><p><b>Dyuymdagi nuqtalar</b> (DPI) tasvirning bir dyuym (2,54 sm) içida "
+"çop etilişi kerak bölgan piksellar sonini belgilaydi.</p><p>Tasvirning DPI "
+"qiymati qançalik yuqori bölsa, çop etilgan tasvir şunçalik kiçik böladi. "
+"Printerga qarab, agar buni 300 yoki 600 DPI dan oşirsangiz, printeringiz "
+"yuqori sifatli çop etişi ehtimoli kam.</p><p>Agar tasvirni ekranda "
+"körsatilgan ölçam bilan bir xil qilib çop etmoqçi bölsangiz, tasvirning DPI "
+"qiymatlarini ekranning DPI qiymatlari bilan bir xil qilib belgilang.</"
+"p><p>Agar DPI qiymatlaridan biri <b>Körsatilmagan</b> bölsa, tasvir ham "
+"ekrandagi ölçamda çop etiladi.</p><p>Barça tasvir formatlari ham DPI "
+"qiymatlarini qöllab-quvvatlamaydi. Agar siz saqlayotgan format ularni qöllab-"
+"quvvatlamasa, ular saqlanmaydi.</p></qt>"
 
 #: dialogs/imagelib/kpDocumentMetaInfoDialog.cpp:165
-#, fuzzy, kde-format
-#| msgid "&Effect:"
+#, kde-format
 msgid "O&ffset"
-msgstr "&Effekt:"
+msgstr "&Siljiş"
 
 #: dialogs/imagelib/kpDocumentMetaInfoDialog.cpp:183
 #, kde-format
@@ -335,29 +343,32 @@ msgid ""
 "<b>Offset</b> feature. If the format you save in does not support it, the "
 "values specified here will not be saved.</p></qt>"
 msgstr ""
+"<qt><p><b>Siljiş</b> — bu uşbu tasvir boşqa tasvirlarga nisbatan "
+"joylaştirilişi kerak bölgan nisbiy joylaşuvdir.</p><p>Barça tasvir "
+"formatlari ham <b>Siljiş</b> imkoniyatini qöllab-quvvatlamaydi. Agar siz "
+"saqlayotgan format uni qöllab-quvvatlamasa, bu yerda körsatilgan qiymatlar "
+"saqlanmaydi.</p></qt>"
 
 #: dialogs/imagelib/kpDocumentMetaInfoDialog.cpp:196
-#, fuzzy, kde-format
-#| msgid "Text: Finish"
+#, kde-format
 msgid "&Text Fields"
-msgstr "Matn: Tugatish"
+msgstr "&Matn maydonlari"
 
 #: dialogs/imagelib/kpDocumentMetaInfoDialog.cpp:205
 #, kde-format
 msgid "&Add Row"
-msgstr ""
+msgstr "Qator &qöşiş"
 
 #: dialogs/imagelib/kpDocumentMetaInfoDialog.cpp:208
-#, fuzzy, kde-format
-#| msgid "&Delete Selection"
+#, kde-format
 msgid "&Delete Row"
-msgstr "Tanlanganni oʻ&chirish"
+msgstr "Qatorni ö&çiriş"
 
 #: dialogs/imagelib/kpDocumentMetaInfoDialog.cpp:211
 #: widgets/imagelib/effects/kpEffectBalanceWidget.cpp:44
 #, kde-format
 msgid "&Reset"
-msgstr ""
+msgstr "&Tiklaş"
 
 #: dialogs/imagelib/kpDocumentMetaInfoDialog.cpp:226
 #, kde-format
@@ -369,22 +380,28 @@ msgid ""
 "unlikely.</p><p>Not all image formats support <b>Text Fields</b>. If the "
 "format you save in does not support them, they will not be saved.</p></qt>"
 msgstr ""
+"<qt><p><b>Matn maydonlari</b> tasvir haqida qöşimça maʼlumot beradi. Bu "
+"ehtimol istalgan matnni erkin yozişingiz mumkin bölgan izoh maydonidir.</"
+"p><p>Biroq, bu formatga boğliq bölgani uçun maydonlar nazariy jihatdan "
+"kompyuter tomonidan talqin qilinadigan maʼlumotlar bölişi mumkin — ularni "
+"özgartirmasligingiz kerak — lekin bu ehtimoldan yiroq.</p><p>Barça tasvir "
+"formatlari ham <b>Matn maydonlari</b>ni qöllab-quvvatlamaydi. Agar siz "
+"saqlayotgan format ularni qöllab-quvvatlamasa, ular saqlanmaydi.</p></qt>"
 
 #: dialogs/imagelib/kpDocumentMetaInfoDialog.cpp:307
 #, kde-format
 msgid "Key"
-msgstr ""
+msgstr "Kalit"
 
 #: dialogs/imagelib/kpDocumentMetaInfoDialog.cpp:307
-#, fuzzy, kde-format
-#| msgid "&Blue"
+#, kde-format
 msgid "Value"
-msgstr "&Koʻk"
+msgstr "Qiymat"
 
 #: dialogs/imagelib/kpDocumentMetaInfoDialog.cpp:381
 #, kde-format
 msgid "The text value \"%1\" on line %2 requires a key."
-msgstr ""
+msgstr "%2-qatordagi \"%1\" matn qiymati kalitni talab qiladi."
 
 #: dialogs/imagelib/kpDocumentMetaInfoDialog.cpp:403
 #, kde-format
@@ -392,25 +409,26 @@ msgid ""
 "All text keys must be unique. The text key \"%1\" on lines %2 and %3 are "
 "identical."
 msgstr ""
+"Barça matn kalitlari yagona bölişi kerak. %2 va %3-qatorlardagi \"%1\" matn "
+"kaliti bir xil."
 
 #: dialogs/imagelib/kpDocumentMetaInfoDialog.cpp:639
-#, fuzzy, kde-format
-#| msgid "Text: Finish"
+#, kde-format
 msgctxt "@title:window"
 msgid "Invalid Text Fields"
-msgstr "Matn: Tugatish"
+msgstr "Yaroqsiz matn maydonlari"
 
 #: dialogs/imagelib/transforms/kpTransformPreviewDialog.cpp:98
 #: dialogs/imagelib/transforms/kpTransformResizeScaleDialog.cpp:238
 #, kde-format
 msgid "Dimensions"
-msgstr "Oʻlchamlar"
+msgstr "Ölçamlari"
 
 #: dialogs/imagelib/transforms/kpTransformPreviewDialog.cpp:100
 #: dialogs/imagelib/transforms/kpTransformResizeScaleDialog.cpp:245
 #, kde-format
 msgid "Original:"
-msgstr "Asl nusxa:"
+msgstr "Asl nusxasi:"
 
 #: dialogs/imagelib/transforms/kpTransformPreviewDialog.cpp:103
 #: dialogs/imagelib/transforms/kpTransformPreviewDialog.cpp:200
@@ -422,46 +440,45 @@ msgstr "%1 x %2"
 #: dialogs/kpColorSimilarityDialog.cpp:36
 #, kde-format
 msgid "Preview"
-msgstr "Koʻrib chiqish"
+msgstr "Oldindan köriş"
 
 #: dialogs/imagelib/transforms/kpTransformPreviewDialog.cpp:133
 #: dialogs/kpColorSimilarityDialog.cpp:41
 #, kde-format
 msgid "&Update"
-msgstr ""
+msgstr "&Yangilaş"
 
 #: dialogs/imagelib/transforms/kpTransformResizeScaleDialog.cpp:67
-#, fuzzy, kde-format
-#| msgid "R&esize Image"
+#, kde-format
 msgctxt "@title:window"
 msgid "Resize / Scale"
-msgstr "Oʻlchami&ni oʻzgartirish"
+msgstr "Ölçamni özgartiriş / Miqyoslaş"
 
 #: dialogs/imagelib/transforms/kpTransformResizeScaleDialog.cpp:133
 #, kde-format
 msgid "Ac&t on:"
-msgstr ""
+msgstr "&Taʼsir qiliş:"
 
 #: dialogs/imagelib/transforms/kpTransformResizeScaleDialog.cpp:138
 #, kde-format
 msgid "Entire Image"
-msgstr "Butun rasm"
+msgstr "Butun tasvir"
 
 #: dialogs/imagelib/transforms/kpTransformResizeScaleDialog.cpp:140
 #: layers/selections/image/kpAbstractImageSelection.cpp:168
 #, kde-format
 msgid "Selection"
-msgstr "Tanlangan"
+msgstr "Tanlov"
 
 #: dialogs/imagelib/transforms/kpTransformResizeScaleDialog.cpp:143
 #, kde-format
 msgid "Text Box"
-msgstr ""
+msgstr "Matn qutisi"
 
 #: dialogs/imagelib/transforms/kpTransformResizeScaleDialog.cpp:187
 #, kde-format
 msgid "Operation"
-msgstr ""
+msgstr "Amal"
 
 #: dialogs/imagelib/transforms/kpTransformResizeScaleDialog.cpp:189
 #, kde-format
@@ -474,26 +491,33 @@ msgid ""
 "as <i>Scale</i> except that it blends neighboring pixels to produce a "
 "smoother looking picture.</li></ul></qt>"
 msgstr ""
+"<qt><ul><li><b>Ölçamni özgartiriş</b>: Rasmning ölçami öng va/yoki pastki "
+"tomonda yangi sohalar yaratiş orqali kattalaştiriladi (fon rangi bilan "
+"töldiriladi) yoki öng va/yoki pastki tomondan qirqiş orqali kiçraytiriladi.</"
+"li><li><b>Miqyoslaş</b>: Rasm piksellarni nusxalaş orqali kengaytiriladi "
+"yoki piksellarni taşlab yuboriş orqali siqiladi.</li><li><b>Silliq "
+"miqyoslaş</b>: Bu <i>Miqyoslaş</i> bilan bir xil, faqat silliqroq rasm hosil "
+"qiliş uçun qöşni piksellarni aralaştiradi.</li></ul></qt>"
 
 #: dialogs/imagelib/transforms/kpTransformResizeScaleDialog.cpp:208
 #, kde-format
 msgid "&Resize"
-msgstr "Oʻlchami&ni oʻzgartirish"
+msgstr "Ölçamini &özgartiriş"
 
 #: dialogs/imagelib/transforms/kpTransformResizeScaleDialog.cpp:211
 #, kde-format
 msgid "&Scale"
-msgstr ""
+msgstr "&Şkala"
 
 #: dialogs/imagelib/transforms/kpTransformResizeScaleDialog.cpp:214
 #, kde-format
 msgid "S&mooth Scale"
-msgstr ""
+msgstr "&Silliq miqyoslaş"
 
 #: dialogs/imagelib/transforms/kpTransformResizeScaleDialog.cpp:240
 #, kde-format
 msgid "Width:"
-msgstr "Eni:"
+msgstr "Kengligi:"
 
 #: dialogs/imagelib/transforms/kpTransformResizeScaleDialog.cpp:242
 #, kde-format
@@ -505,7 +529,7 @@ msgstr "Uzunasi:"
 #: dialogs/imagelib/transforms/kpTransformResizeScaleDialog.cpp:269
 #, kde-format
 msgid "×"
-msgstr ""
+msgstr "×"
 
 #: dialogs/imagelib/transforms/kpTransformResizeScaleDialog.cpp:254
 #, kde-format
@@ -521,16 +545,15 @@ msgstr "&Foiz:"
 #: dialogs/imagelib/transforms/kpTransformResizeScaleDialog.cpp:276
 #: widgets/imagelib/effects/kpNumInput.cpp:183
 #: widgets/kpDocumentSaveOptionsWidget.cpp:74
-#, fuzzy, kde-format
-#| msgid "%1%"
+#, kde-format
 msgctxt "@label:spinbox"
 msgid "%v%"
-msgstr "%1%"
+msgstr "%v%"
 
 #: dialogs/imagelib/transforms/kpTransformResizeScaleDialog.cpp:278
 #, kde-format
 msgid "Keep &aspect ratio"
-msgstr ""
+msgstr "&Nisbatni saqlaş"
 
 #: dialogs/imagelib/transforms/kpTransformResizeScaleDialog.cpp:639
 #, kde-format
@@ -540,17 +563,21 @@ msgid ""
 "resource problems.</p><p>Are you sure you want to resize the text box?</p></"
 "qt>"
 msgstr ""
+"<qt><p>Matn qutisi ölçamini %1x%2 ga özgartiriş katta miqdorda xotira talab "
+"qilişi mumkin. Bu tizim tezkorligini pasaytirişi va boşqa ilova resurslari "
+"bilan muammolarga olib kelişi mumkin.</p><p>Matn qutisi ölçamini "
+"özgartirişga işonçingiz komilmi?</p></qt>"
 
 #: dialogs/imagelib/transforms/kpTransformResizeScaleDialog.cpp:647
 #, kde-format
 msgctxt "@title:window"
 msgid "Resize Text Box?"
-msgstr ""
+msgstr "Matn qutisi ölçamini özgartirasizmi?"
 
 #: dialogs/imagelib/transforms/kpTransformResizeScaleDialog.cpp:648
 #, kde-format
 msgid "R&esize Text Box"
-msgstr ""
+msgstr "Matn qutisi ölçamini ö&zgartiriş"
 
 #: dialogs/imagelib/transforms/kpTransformResizeScaleDialog.cpp:651
 #: mainWindow/kpMainWindow_Tools.cpp:561
@@ -560,20 +587,23 @@ msgid ""
 "This can reduce system responsiveness and cause other application resource "
 "problems.</p><p>Are you sure you want to resize the image?</p></qt>"
 msgstr ""
+"<qt><p>Tasvir ölçamini %1x%2 ga özgartiriş katta miqdorda xotira talab "
+"qilişi mumkin. Bu tizim tezkorligini pasaytirişi va boşqa ilova resurslari "
+"bilan muammolarga olib kelişi mumkin.</p><p>Tasvir ölçamini özgartirişga "
+"işonçingiz komilmi?</p></qt>"
 
 #: dialogs/imagelib/transforms/kpTransformResizeScaleDialog.cpp:659
 #: mainWindow/kpMainWindow_Tools.cpp:571
-#, fuzzy, kde-format
-#| msgid "R&esize Image"
+#, kde-format
 msgctxt "@title:window"
 msgid "Resize Image?"
-msgstr "Oʻlchami&ni oʻzgartirish"
+msgstr "Tasvir ölçamini özgartirasizmi?"
 
 #: dialogs/imagelib/transforms/kpTransformResizeScaleDialog.cpp:660
 #: mainWindow/kpMainWindow_Tools.cpp:572
 #, kde-format
 msgid "R&esize Image"
-msgstr "Oʻlchami&ni oʻzgartirish"
+msgstr "Tasvir ölçamini ö&zgartiriş"
 
 #: dialogs/imagelib/transforms/kpTransformResizeScaleDialog.cpp:668
 #, kde-format
@@ -582,18 +612,21 @@ msgid ""
 "This can reduce system responsiveness and cause other application resource "
 "problems.</p><p>Are you sure you want to scale the image?</p></qt>"
 msgstr ""
+"<qt><p>Tasvirni %1x%2 ga miqyoslaş katta miqdorda xotira talab qilişi "
+"mumkin. Bu tizim tezkorligini pasaytirişi va boşqa ilova resurslari bilan "
+"muammolarga olib kelişi mumkin.</p><p>Tasvirni miqyoslaşga işonçingiz "
+"komilmi?</p></qt>"
 
 #: dialogs/imagelib/transforms/kpTransformResizeScaleDialog.cpp:676
-#, fuzzy, kde-format
-#| msgid "Skew Image"
+#, kde-format
 msgctxt "@title:window"
 msgid "Scale Image?"
-msgstr "Rasmni egish"
+msgstr "Tasvirni miqyoslaysizmi?"
 
 #: dialogs/imagelib/transforms/kpTransformResizeScaleDialog.cpp:677
 #, kde-format
 msgid "Scal&e Image"
-msgstr ""
+msgstr "Tasvirni &miqyoslaş"
 
 #: dialogs/imagelib/transforms/kpTransformResizeScaleDialog.cpp:680
 #, kde-format
@@ -603,18 +636,21 @@ msgid ""
 "resource problems.</p><p>Are you sure you want to scale the selection?</p></"
 "qt>"
 msgstr ""
+"<qt><p>Tanlovni %1x%2 ga miqyoslaş katta miqdorda xotira talab qilişi "
+"mumkin. Bu tizim tezkorligini pasaytirişi va boşqa ilova resurslari bilan "
+"muammolarga olib kelişi mumkin.</p><p>Tanlovni miqyoslaşga işonçingiz "
+"komilmi?</p></qt>"
 
 #: dialogs/imagelib/transforms/kpTransformResizeScaleDialog.cpp:688
-#, fuzzy, kde-format
-#| msgid "Skew Selection"
+#, kde-format
 msgctxt "@title:window"
 msgid "Scale Selection?"
-msgstr "Tanlanganni egish"
+msgstr "Tanlovni miqyoslaysizmi?"
 
 #: dialogs/imagelib/transforms/kpTransformResizeScaleDialog.cpp:689
 #, kde-format
 msgid "Scal&e Selection"
-msgstr ""
+msgstr "Tanlovni &miqyoslaş"
 
 #: dialogs/imagelib/transforms/kpTransformResizeScaleDialog.cpp:697
 #, kde-format
@@ -624,18 +660,21 @@ msgid ""
 "resource problems.</p><p>Are you sure you want to smooth scale the image?</"
 "p></qt>"
 msgstr ""
+"<qt><p>Tasvirni %1x%2 ga silliq miqyoslaş katta miqdorda xotira talab qilişi "
+"mumkin. Bu tizim tezkorligini pasaytirişi va boşqa ilova resurslari bilan "
+"muammolarga olib kelişi mumkin.</p><p>Tasvirni silliq miqyoslaşga işonçingiz "
+"komilmi?</p></qt>"
 
 #: dialogs/imagelib/transforms/kpTransformResizeScaleDialog.cpp:705
-#, fuzzy, kde-format
-#| msgid "Rotate Image"
+#, kde-format
 msgctxt "@title:window"
 msgid "Smooth Scale Image?"
-msgstr "Rasmni burish"
+msgstr "Tasvirni silliq miqyoslaysizmi?"
 
 #: dialogs/imagelib/transforms/kpTransformResizeScaleDialog.cpp:706
 #, kde-format
 msgid "Smooth Scal&e Image"
-msgstr ""
+msgstr "Tasvirni &silliq miqyoslaş"
 
 #: dialogs/imagelib/transforms/kpTransformResizeScaleDialog.cpp:709
 #, kde-format
@@ -645,78 +684,79 @@ msgid ""
 "resource problems.</p><p>Are you sure you want to smooth scale the selection?"
 "</p></qt>"
 msgstr ""
+"<qt><p>Tanlovni %1x%2 ga silliq miqyoslaş katta miqdorda xotira talab qilişi "
+"mumkin. Bu tizim tezkorligini pasaytirişi va boşqa ilova resurslari bilan "
+"muammolarga olib kelişi mumkin.</p><p>Tanlovni silliq miqyoslaşga işonçingiz "
+"komilmi?</p></qt>"
 
 #: dialogs/imagelib/transforms/kpTransformResizeScaleDialog.cpp:717
-#, fuzzy, kde-format
-#| msgid "Rotate Selection"
+#, kde-format
 msgctxt "@title:window"
 msgid "Smooth Scale Selection?"
-msgstr "Tanlanganni burish"
+msgstr "Tanlovni silliq miqyoslaysizmi?"
 
 #: dialogs/imagelib/transforms/kpTransformResizeScaleDialog.cpp:718
 #, kde-format
 msgid "Smooth Scal&e Selection"
-msgstr ""
+msgstr "Tanlovni &silliq miqyoslaş"
 
 #: dialogs/imagelib/transforms/kpTransformRotateDialog.cpp:40
-#, fuzzy, kde-format
-#| msgid "Rotate Selection"
+#, kde-format
 msgctxt "@title:window"
 msgid "Rotate Selection"
-msgstr "Tanlanganni burish"
+msgstr "Tanlovni buriş"
 
 #: dialogs/imagelib/transforms/kpTransformRotateDialog.cpp:40
-#, fuzzy, kde-format
-#| msgid "Rotate Image"
+#, kde-format
 msgctxt "@title:window"
 msgid "Rotate Image"
-msgstr "Rasmni burish"
+msgstr "Tasvirni buriş"
 
 #: dialogs/imagelib/transforms/kpTransformRotateDialog.cpp:41
 #, kde-format
 msgid "After rotate:"
-msgstr ""
+msgstr "Burişdan keyin:"
 
 #: dialogs/imagelib/transforms/kpTransformRotateDialog.cpp:68
 #, kde-format
 msgid "Direction"
-msgstr "Yoʻnalish"
+msgstr "Yönaliş"
 
 #: dialogs/imagelib/transforms/kpTransformRotateDialog.cpp:94
 #, kde-format
 msgid "Cou&nterclockwise"
-msgstr "Soat &koʻrsatgichiga qarshi"
+msgstr "Soat &miliga qarşi"
 
 #: dialogs/imagelib/transforms/kpTransformRotateDialog.cpp:95
 #, kde-format
 msgid "C&lockwise"
-msgstr "&Soat koʻrsatgichi boʻyicha"
+msgstr "Soat &mili böyiça"
 
 #: dialogs/imagelib/transforms/kpTransformRotateDialog.cpp:114
 #: dialogs/imagelib/transforms/kpTransformSkewDialog.cpp:66
 #, kde-format
 msgid "Angle"
-msgstr "Burchak"
+msgstr "Burçak"
 
 #: dialogs/imagelib/transforms/kpTransformRotateDialog.cpp:117
 #, kde-format
 msgid "90 &degrees"
-msgstr "&90 daraja"
+msgstr "90 &daraja"
 
 #: dialogs/imagelib/transforms/kpTransformRotateDialog.cpp:118
 #, kde-format
 msgid "180 d&egrees"
-msgstr "&180 daraja"
+msgstr "180 d&araja"
 
 #: dialogs/imagelib/transforms/kpTransformRotateDialog.cpp:119
 #, kde-format
 msgid "270 de&grees"
-msgstr "&270 daraja"
+msgstr "270 da&raja"
 
 #: dialogs/imagelib/transforms/kpTransformRotateDialog.cpp:121
 #, kde-format
 msgid "C&ustom:"
-msgstr "&Boshqa:"
+msgstr "B&oşqa:"
 
 #: dialogs/imagelib/transforms/kpTransformRotateDialog.cpp:126
 #: dialogs/imagelib/transforms/kpTransformSkewDialog.cpp:78
@@ -733,18 +773,20 @@ msgid ""
 "resource problems.</p><p>Are you sure you want to rotate the selection?</p></"
 "qt>"
 msgstr ""
+"<qt><p>Tanlovni %1x%2 ga buriş katta miqdorda xotira talab qilişi mumkin. Bu "
+"tizim tezkorligini pasaytirişi va boşqa ilova resurslari bilan muammolarga "
+"olib kelişi mumkin.</p><p>Tanlovni burişga işonçingiz komilmi?</p></qt>"
 
 #: dialogs/imagelib/transforms/kpTransformRotateDialog.cpp:238
-#, fuzzy, kde-format
-#| msgid "Rotate Selection"
+#, kde-format
 msgctxt "@title:window"
 msgid "Rotate Selection?"
-msgstr "Tanlanganni burish"
+msgstr "Tanlovni burasizmi?"
 
 #: dialogs/imagelib/transforms/kpTransformRotateDialog.cpp:239
 #, kde-format
 msgid "Rotat&e Selection"
-msgstr "Tanlanganni &burish"
+msgstr "Tanlovni &buriş"
 
 #: dialogs/imagelib/transforms/kpTransformRotateDialog.cpp:243
 #, kde-format
@@ -753,47 +795,47 @@ msgid ""
 "This can reduce system responsiveness and cause other application resource "
 "problems.</p><p>Are you sure you want to rotate the image?</p></qt>"
 msgstr ""
+"<qt><p>Tasvirni %1x%2 ga buriş katta miqdorda xotira talab qilişi mumkin. Bu "
+"tizim tezkorligini pasaytirişi va boşqa ilova resurslari bilan muammolarga "
+"olib kelişi mumkin.</p><p>Tasvirni burişga işonçingiz komilmi?</p></qt>"
 
 #: dialogs/imagelib/transforms/kpTransformRotateDialog.cpp:251
-#, fuzzy, kde-format
-#| msgid "Rotate Image"
+#, kde-format
 msgctxt "@title:window"
 msgid "Rotate Image?"
-msgstr "Rasmni burish"
+msgstr "Tasvirni burasizmi?"
 
 #: dialogs/imagelib/transforms/kpTransformRotateDialog.cpp:252
 #, kde-format
 msgid "Rotat&e Image"
-msgstr "Rasmni &burish"
+msgstr "Tasvirni &buriş"
 
 #: dialogs/imagelib/transforms/kpTransformSkewDialog.cpp:37
-#, fuzzy, kde-format
-#| msgid "Skew Selection"
+#, kde-format
 msgctxt "@title:window"
 msgid "Skew Selection"
-msgstr "Tanlanganni egish"
+msgstr "Tanlovni qiyşaytiriş"
 
 #: dialogs/imagelib/transforms/kpTransformSkewDialog.cpp:37
-#, fuzzy, kde-format
-#| msgid "Skew Image"
+#, kde-format
 msgctxt "@title:window"
 msgid "Skew Image"
-msgstr "Rasmni egish"
+msgstr "Tasvirni qiyşaytiriş"
 
 #: dialogs/imagelib/transforms/kpTransformSkewDialog.cpp:38
 #, kde-format
 msgid "After skew:"
-msgstr ""
+msgstr "Qiyşaytirişdan keyin:"
 
 #: dialogs/imagelib/transforms/kpTransformSkewDialog.cpp:72
 #, kde-format
 msgid "&Horizontal:"
-msgstr "&Eniga:"
+msgstr "&Gorizontal:"
 
 #: dialogs/imagelib/transforms/kpTransformSkewDialog.cpp:83
 #, kde-format
 msgid "&Vertical:"
-msgstr "&Boʻyiga:"
+msgstr "&Vertikal:"
 
 #: dialogs/imagelib/transforms/kpTransformSkewDialog.cpp:199
 #, kde-format
@@ -803,18 +845,21 @@ msgid ""
 "resource problems.</p><p>Are you sure you want to skew the selection?</p></"
 "qt>"
 msgstr ""
+"<qt><p>Tanlovni %1x%2 ga qiyşaytiriş katta miqdorda xotira talab qilişi "
+"mumkin. Bu tizim tezkorligini pasaytirişi va boşqa ilova resurslari bilan "
+"muammolarga olib kelişi mumkin.</p><p>Tanlovni qiyşaytirişga işonçingiz "
+"komilmi?</p></qt>"
 
 #: dialogs/imagelib/transforms/kpTransformSkewDialog.cpp:207
-#, fuzzy, kde-format
-#| msgid "Skew Selection"
+#, kde-format
 msgctxt "@title:window"
 msgid "Skew Selection?"
-msgstr "Tanlanganni egish"
+msgstr "Tanlovni qiyşaytirasizmi?"
 
 #: dialogs/imagelib/transforms/kpTransformSkewDialog.cpp:208
 #, kde-format
 msgid "Sk&ew Selection"
-msgstr "Tanlanganni e&gish"
+msgstr "Tanlovni &qiyşaytiriş"
 
 #: dialogs/imagelib/transforms/kpTransformSkewDialog.cpp:212
 #, kde-format
@@ -823,59 +868,61 @@ msgid ""
 "This can reduce system responsiveness and cause other application resource "
 "problems.</p><p>Are you sure you want to skew the image?</p></qt>"
 msgstr ""
+"<qt><p>Tasvirni %1x%2 ga qiyşaytiriş katta miqdorda xotira talab qilişi "
+"mumkin. Bu tizim tezkorligini pasaytirişi va boşqa ilova resurslari bilan "
+"muammolarga olib kelişi mumkin.</p><p>Tasvirni qiyşaytirişga işonçingiz "
+"komilmi?</p></qt>"
 
 #: dialogs/imagelib/transforms/kpTransformSkewDialog.cpp:220
-#, fuzzy, kde-format
-#| msgid "Skew Image"
+#, kde-format
 msgctxt "@title:window"
 msgid "Skew Image?"
-msgstr "Rasmni egish"
+msgstr "Tasvirni qiyşaytirasizmi?"
 
 #: dialogs/imagelib/transforms/kpTransformSkewDialog.cpp:221
 #, kde-format
 msgid "Sk&ew Image"
-msgstr "Rasmni &egish"
+msgstr "Tasvirni &qiyşaytiriş"
 
 #: dialogs/kpColorSimilarityDialog.cpp:25
-#, fuzzy, kde-format
-#| msgid "Color Similarity"
+#, kde-format
 msgctxt "@title:window"
 msgid "Color Similarity"
-msgstr "Rang oʻxshashligi"
+msgstr "Rang öxşaşligi"
 
 #: dialogs/kpColorSimilarityDialog.cpp:49
 #, kde-format
 msgid "&RGB Color Cube Distance"
-msgstr ""
+msgstr "&RGB rang kubi masofasi"
 
 #: dialogs/kpColorSimilarityDialog.cpp:53
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Exact match"
-msgstr ""
+msgstr "Aniq moslik"
 
 #: dialogs/kpColorSimilarityDialog.cpp:57
 #, kde-format
 msgid "<a href=\"dummy_to_make_link_clickable\">What is Color Similarity?</a>"
-msgstr ""
+msgstr "<a href=\"dummy_to_make_link_clickable\">Rang öxşaşligi nima?</a>"
 
 #: dialogs/kpDocumentSaveOptionsPreviewDialog.cpp:34
-#, fuzzy, kde-format
-#| msgid "Preview"
+#, kde-format
 msgctxt "@title:window"
 msgid "Save Preview"
-msgstr "Koʻrib chiqish"
+msgstr "Oldindan körişni saqlaş"
 
 #: dialogs/kpDocumentSaveOptionsPreviewDialog.cpp:88
-#, fuzzy, kde-format
+#, kde-format
 msgid "1 byte (approx. %2%)"
 msgid_plural "%1 bytes (approx. %2%)"
-msgstr[0] "%1 bayt (tahmin. %2%)"
+msgstr[0] "1 bayt (taxm. %2%)"
+msgstr[1] "%1 bayt (taxm. %2%)"
 
 #: document/kpDocument_Open.cpp:87
 #, kde-format
 msgid "Could not open \"%1\"."
-msgstr "'%1' faylini ochib boʻlmadi."
+msgstr "\"%1\" ni oçib bölmadi."
 
 #: document/kpDocument_Open.cpp:121
 #, kde-format
@@ -883,11 +930,13 @@ msgid ""
 "Could not open \"%1\" - unsupported image format.\n"
 "The file may be corrupt."
 msgstr ""
+"\"%1\" ni oçib bölmadi - qöllab-quvvatlanmaydigan tasvir formati.\n"
+"Fayl buzilgan bölişi mumkin."
 
 #: document/kpDocument_Save.cpp:47
 #, kde-format
 msgid "Could not save image - insufficient information."
-msgstr ""
+msgstr "Tasvirni saqlab bölmadi - maʼlumot yetarli emas."
 
 #: document/kpDocument_Save.cpp:48
 #, kde-format
@@ -896,19 +945,18 @@ msgid ""
 "Mimetype: %2"
 msgstr ""
 "URL: %1\n"
-"MIME-tur: %2"
+"MIME turi: %2"
 
 #: document/kpDocument_Save.cpp:51
 #, kde-format
 msgid "<empty>"
-msgstr "<boʻsh>"
+msgstr "<böş>"
 
 #: document/kpDocument_Save.cpp:52
-#, fuzzy, kde-format
-#| msgid "Internal Error"
+#, kde-format
 msgctxt "@title:window"
 msgid "Internal Error"
-msgstr "Ichki xato"
+msgstr "Içki xato"
 
 #: document/kpDocument_Save.cpp:80
 #, kde-format
@@ -917,12 +965,14 @@ msgid ""
 "color information.</p><p>Are you sure you want to save in this format?</p></"
 "qt>"
 msgstr ""
+"<qt><p><b>%1</b> formati tasvirning barça rang maʼlumotlarini saqlab qola "
+"olmasligi mumkin.</p><p>Uşbu formatda saqlaşga işonçingiz komilmi?</p></qt>"
 
 #: document/kpDocument_Save.cpp:87
 #, kde-format
 msgctxt "@title:window"
 msgid "Lossy File Format"
-msgstr ""
+msgstr "Yöqotişli fayl formati"
 
 #: document/kpDocument_Save.cpp:93
 #, kde-format
@@ -931,53 +981,56 @@ msgid ""
 "loss of color information. Any transparency might also be removed.</p><p>Are "
 "you sure you want to save at this color depth?</p></qt>"
 msgstr ""
+"<qt><p>Tasvirni %1-bitli past rang çuqurligida saqlaş rang maʼlumotlarining "
+"yöqolişiga olib kelişi mumkin. Şuningdek, har qanday şaffoflik ham olib "
+"taşlanişi mumkin.</p><p>Uşbu rang çuqurligida saqlaşga işonçingiz komilmi?</"
+"p></qt>"
 
 #: document/kpDocument_Save.cpp:103
 #, kde-format
 msgctxt "@title:window"
 msgid "Low Color Depth"
-msgstr ""
+msgstr "Past rang çuqurligi"
 
 #: document/kpDocument_Save.cpp:212
 #, kde-format
 msgid "Could not save image - unable to create temporary file."
-msgstr ""
+msgstr "Tasvirni saqlab bölmadi - vaqtinçalik fayl yaratib bölmadi."
 
 #: document/kpDocument_Save.cpp:219
-#, fuzzy, kde-format
-#| msgid "Could not open \"%1\"."
+#, kde-format
 msgid "Could not save as \"%1\": %2"
-msgstr "'%1' faylini ochib boʻlmadi."
+msgstr "\"%1\" sifatida saqlab bölmadi: %2"
 
 #: document/kpDocument_Save.cpp:277 document/kpDocument_Save.cpp:312
 #, kde-format
 msgid "Error saving image"
-msgstr ""
+msgstr "Tasvirni saqlaşda xatolik"
 
 #: document/kpDocument_Save.cpp:341
 #, kde-format
 msgid "Could not save image - failed to upload."
-msgstr ""
+msgstr "Tasvirni saqlab bölmadi - yuklab bölmadi."
 
 #: imagelib/transforms/kpTransformAutoCrop.cpp:334
 #, kde-format
 msgid "Remove Internal B&order"
-msgstr ""
+msgstr "Içki çe&garani olib taşlaş"
 
 #: imagelib/transforms/kpTransformAutoCrop.cpp:337
 #, kde-format
 msgid "Remove Internal Border"
-msgstr ""
+msgstr "Içki çegarani olib taşlaş"
 
 #: imagelib/transforms/kpTransformAutoCrop.cpp:341
 #, kde-format
 msgid "Autocr&op"
-msgstr ""
+msgstr "Avto&qirqiş"
 
 #: imagelib/transforms/kpTransformAutoCrop.cpp:343
 #, kde-format
 msgid "Autocrop"
-msgstr ""
+msgstr "Avtoqirqiş"
 
 #: imagelib/transforms/kpTransformAutoCrop.cpp:518
 #, kde-format
@@ -985,12 +1038,13 @@ msgid ""
 "KolourPaint cannot remove the selection's internal border as it could not be "
 "located."
 msgstr ""
+"KolourPaint tanlovning içki çegarasini olib taşlay olmadi, çunki u topilmadi."
 
 #: imagelib/transforms/kpTransformAutoCrop.cpp:520
 #, kde-format
 msgctxt "@title:window"
 msgid "Cannot Remove Internal Border"
-msgstr ""
+msgstr "Içki çegarani olib taşlab bölmadi"
 
 #: imagelib/transforms/kpTransformAutoCrop.cpp:524
 #, kde-format
@@ -998,229 +1052,222 @@ msgid ""
 "KolourPaint cannot automatically crop the image as its border could not be "
 "located."
 msgstr ""
+"KolourPaint tasvirni avtomatik qirqa olmadi, çunki uning çegarasi topilmadi."
 
 #: imagelib/transforms/kpTransformAutoCrop.cpp:526
-#, fuzzy, kde-format
-#| msgid "Cannot Paste"
+#, kde-format
 msgctxt "@title:window"
 msgid "Cannot Autocrop"
-msgstr "Qoʻyib boʻlmaydi"
+msgstr "Avtoqirqişni bajarib bölmadi"
 
 #: imagelib/transforms/kpTransformCrop.cpp:43
 #: imagelib/transforms/kpTransformCrop.cpp:45
 #, kde-format
 msgid "Set as Image"
-msgstr ""
+msgstr "Tasvir sifatida belgilaş"
 
 #: imagelib/transforms/kpTransformCrop_ImageSelection.cpp:201
 #: mainWindow/kpMainWindow_Edit.cpp:312 mainWindow/kpMainWindow_Image.cpp:282
 #: tools/selection/image/kpAbstractImageSelectionTool.cpp:52
 #, kde-format
 msgid "Selection: Create"
-msgstr "Tanlangan: Yaratish"
+msgstr "Tanlov: Yaratiş"
 
 #: kolourpaint.cpp:30
-#, fuzzy, kde-format
-#| msgid "KolourPaint"
+#, kde-format
 msgid "KolourPaint"
 msgstr "KolourPaint"
 
 #: kolourpaint.cpp:32
-#, fuzzy, kde-format
-#| msgid "Paint Program for KDE"
+#, kde-format
 msgid "Paint Program by KDE"
-msgstr "KDE uchun chizish dasturi"
+msgstr "KDE dan rasm çiziş dasturi"
 
 #: kolourpaint.cpp:46
 #, kde-format
 msgid "Clarence Dang"
-msgstr ""
+msgstr "Clarence Dang"
 
 #: kolourpaint.cpp:46
 #, kde-format
 msgid "Project Founder"
-msgstr ""
+msgstr "Loyiha asosçisi"
 
 #: kolourpaint.cpp:48
 #, kde-format
 msgid "Thurston Dang"
-msgstr ""
+msgstr "Thurston Dang"
 
 #: kolourpaint.cpp:48
 #, kde-format
 msgid "Chief Investigator"
-msgstr ""
+msgstr "Boş tadqiqotçi"
 
 #: kolourpaint.cpp:50
-#, fuzzy, kde-format
+#, kde-format
 msgid "Martin Koller"
-msgstr "Matn paneli"
+msgstr "Martin Koller"
 
 #: kolourpaint.cpp:50
 #, kde-format
 msgid "Scanning Support, Alpha Support, Current Maintainer"
 msgstr ""
+"Skanerlaşni qöllab-quvvatlaş, alfa-kanalni qöllab-quvvatlaş, joriy kuzatuvçi"
 
 #: kolourpaint.cpp:52
 #, kde-format
 msgid "Kristof Borrey"
-msgstr ""
+msgstr "Kristof Borrey"
 
 #: kolourpaint.cpp:52 kolourpaint.cpp:55 kolourpaint.cpp:56
 #, kde-format
 msgid "Icons"
-msgstr "Nishonchalar"
+msgstr "Belgilar"
 
 #: kolourpaint.cpp:53
 #, kde-format
 msgid "Tasuku Suzuki"
-msgstr ""
+msgstr "Tasuku Suzuki"
 
 #: kolourpaint.cpp:53 kolourpaint.cpp:54
 #, kde-format
 msgid "InputMethod Support"
-msgstr ""
+msgstr "Kiritiş usulini qöllab-quvvatlaş"
 
 #: kolourpaint.cpp:54
 #, kde-format
 msgid "Kazuki Ohta"
-msgstr ""
+msgstr "Kazuki Ohta"
 
 #: kolourpaint.cpp:55
 #, kde-format
 msgid "Nuno Pinheiro"
-msgstr ""
+msgstr "Nuno Pinheiro"
 
 #: kolourpaint.cpp:56
 #, kde-format
 msgid "Danny Allen"
-msgstr ""
+msgstr "Danny Allen"
 
 #: kolourpaint.cpp:57
 #, kde-format
 msgid "Mike Gashler"
-msgstr ""
+msgstr "Mike Gashler"
 
 #: kolourpaint.cpp:57
-#, fuzzy, kde-format
-#| msgid "More Image Effects"
+#, kde-format
 msgid "Image Effects"
-msgstr "Boshqa effektlar"
+msgstr "Tasvir effektlari"
 
 #: kolourpaint.cpp:59
 #, kde-format
 msgid "Laurent Montel"
-msgstr ""
+msgstr "Laurent Montel"
 
 #: kolourpaint.cpp:59
 #, kde-format
 msgid "KDE 4 Porting"
-msgstr ""
+msgstr "KDE 4 ga köçiriş"
 
 #: kolourpaint.cpp:60
 #, kde-format
 msgid "Christoph Feck"
-msgstr ""
+msgstr "Christoph Feck"
 
 #: kolourpaint.cpp:60
 #, kde-format
 msgid "KF 5 Porting"
-msgstr ""
+msgstr "KF 5 ga köçiriş"
 
 #: kolourpaint.cpp:62
 #, kde-format
 msgid ""
 "Thanks to the many others who have helped to make this program possible."
-msgstr ""
+msgstr "Uşbu dasturni yaratişga yordam bergan köplab boşqa insonlarga rahmat."
 
 #: kolourpaint.cpp:68
 #, kde-format
 msgid "Image files to open, optionally"
-msgstr ""
+msgstr "Oçiladigan tasvir fayllari, ixtiyoriy"
 
 #: kolourpaint.cpp:71
 #, kde-format
 msgid "List all readable image MIME types"
-msgstr ""
+msgstr "Barça öqiladigan tasvir MIME turlari röyxati"
 
 #: kolourpaint.cpp:72
 #, kde-format
 msgid "Start with new image using given size"
-msgstr ""
+msgstr "Berilgan ölçamda yangi tasvir bilan boşlaş"
 
 #: kolourpaint.cpp:72
 #, kde-format
 msgid "[width]x[height]"
-msgstr ""
+msgstr "[eni]x[böyi]"
 
 #. i18n: ectx: Menu (view)
 #: kolourpaintui.rc:36
-#, fuzzy, kde-format
+#, kde-format
 msgid "&View"
-msgstr "&Koʻrib chiqish"
+msgstr "&Köriniş"
 
 #. i18n: ectx: Menu (image)
 #: kolourpaintui.rc:71 kolourpaintui.rc:207
 #, kde-format
 msgid "&Image"
-msgstr "&Rasm"
+msgstr "&Tasvir"
 
 #. i18n: ectx: Menu (colors)
 #: kolourpaintui.rc:99
-#, fuzzy, kde-format
-#| msgid "Colors"
+#, kde-format
 msgid "&Colors"
-msgstr "Ranglar"
+msgstr "&Ranglar"
 
 #. i18n: ectx: ToolBar (mainToolBar)
 #: kolourpaintui.rc:147
-#, fuzzy, kde-format
+#, kde-format
 msgid "Main Toolbar"
-msgstr "Matn paneli"
+msgstr "Asosiy asboblar paneli"
 
 #. i18n: ectx: ToolBar (textToolBar)
 #: kolourpaintui.rc:162
 #, kde-format
 msgid "Text Toolbar"
-msgstr "Matn paneli"
+msgstr "Matn asboblar paneli"
 
 #. i18n: ectx: Menu (selectionToolRMBMenu)
 #: kolourpaintui.rc:172
-#, fuzzy, kde-format
-#| msgid "Selection: Move"
+#, kde-format
 msgid "Selection Tool RMB Menu"
-msgstr "Tanlangan: Koʻchirish"
+msgstr "Tanlov vositasi öng tugma menyusi"
 
 #. i18n: ectx: Menu (edit)
 #: kolourpaintui.rc:174
 #, kde-format
 msgid "&Edit"
-msgstr ""
+msgstr "&Tahrirlaş"
 
 #: kpThumbnail.cpp:94
-#, fuzzy, kde-format
-#| msgid "Thumbnail"
+#, kde-format
 msgctxt "@title:window"
 msgid "Thumbnail"
-msgstr "Miniatyura"
+msgstr "Eskiz"
 
 #: kpViewScrollableContainer.cpp:132 kpViewScrollableContainer.cpp:763
 #: kpViewScrollableContainer.cpp:765 kpViewScrollableContainer.cpp:767
 #, kde-format
 msgid "Left drag the handle to resize the image."
-msgstr ""
+msgstr "Tasvir ölçamini özgartiriş uçun tutqiçni çep tugma bilan sudrang."
 
 #: kpViewScrollableContainer.cpp:171
 #, kde-format
 msgid "Resize Image: Let go of all the mouse buttons."
-msgstr ""
+msgstr "Tasvir ölçamini özgartiriş: Barça siçqonça tugmalarini qöyib yuboring."
 
 #: kpViewScrollableContainer.cpp:199
 #, kde-format
 msgid "Resize Image: Right click to cancel."
-msgstr ""
-"Rasmning oʻlchamini oʻzgartirish: Bekor qilish uchun oʻng sichqonchani "
-"bosing."
+msgstr "Tasvir ölçamini özgartiriş: Bekor qiliş uçun öng tugmani bosing."
 
 #: layers/selections/text/kpTextSelection.cpp:106
 #: tools/selection/text/kpToolText.cpp:34
@@ -1229,10 +1276,9 @@ msgid "Text"
 msgstr "Matn"
 
 #: lgpl/generic/kpColorCollection.cpp:109
-#, fuzzy, kde-format
-#| msgid "Could not open \"%1\"."
+#, kde-format
 msgid "Could not open color palette \"%1\"."
-msgstr "'%1' faylini ochib boʻlmadi."
+msgstr "\"%1\" ranglar palitrasini oçib bölmadi."
 
 #: lgpl/generic/kpColorCollection.cpp:138
 #, kde-format
@@ -1240,124 +1286,109 @@ msgid ""
 "Could not open color palette \"%1\" - unsupported format.\n"
 "The file may be corrupt."
 msgstr ""
+"\"%1\" ranglar palitrasini oçib bölmadi - qöllab-quvvatlanmaydigan format.\n"
+"Fayl buzilgan bölişi mumkin."
 
 #: lgpl/generic/kpColorCollection.cpp:192
-#, fuzzy, kde-format
-#| msgid "Could not open \"%1\"."
+#, kde-format
 msgid "Could not open KDE color palette \"%1\"."
-msgstr "'%1' faylini ochib boʻlmadi."
+msgstr "\"%1\" KDE ranglar palitrasini oçib bölmadi."
 
 #: lgpl/generic/kpColorCollection.cpp:236
-#, fuzzy, kde-format
-#| msgid "Could not open \"%1\"."
+#, kde-format
 msgid "Could not save color palette as \"%1\"."
-msgstr "'%1' faylini ochib boʻlmadi."
+msgstr "Ranglar palitrasini \"%1\" sifatida saqlab bölmadi."
 
 #: lgpl/generic/kpUrlFormatter.cpp:19 lgpl/generic/kpUrlFormatter.cpp:31
 #: widgets/toolbars/kpColorToolBar.cpp:268
 #, kde-format
 msgid "Untitled"
-msgstr ""
+msgstr "Nomsiz"
 
 #: mainWindow/kpMainWindow_Colors.cpp:39
-#, fuzzy, kde-format
-#| msgid "KolourPaint"
+#, kde-format
 msgid "Use KolourPaint Defaults"
-msgstr "KolourPaint"
+msgstr "KolourPaint standartlaridan foydalaniş"
 
 #: mainWindow/kpMainWindow_Colors.cpp:43
 #, kde-format
 msgctxt "@item:inmenu colors"
 msgid "Use KDE's"
-msgstr ""
+msgstr "KDE nikidan foydalaniş"
 
 #: mainWindow/kpMainWindow_Colors.cpp:53
-#, fuzzy, kde-format
-#| msgid "S&kew..."
+#, kde-format
 msgctxt "@item:inmenu colors"
 msgid "&Open..."
-msgstr "&Egish"
+msgstr "&Oçiş..."
 
 #: mainWindow/kpMainWindow_Colors.cpp:57
-#, fuzzy, kde-format
-#| msgid "Reloa&d"
+#, kde-format
 msgctxt "@item:inmenu colors"
 msgid "Reloa&d"
-msgstr "&Qaytadan yuklash"
+msgstr "&Qaytadan yuklaş"
 
 #: mainWindow/kpMainWindow_Colors.cpp:61
 #, kde-format
 msgctxt "@item:inmenu colors"
 msgid "&Save"
-msgstr ""
+msgstr "&Saqlaş"
 
 #: mainWindow/kpMainWindow_Colors.cpp:65
-#, fuzzy, kde-format
-#| msgid "Save Image As"
+#, kde-format
 msgctxt "@item:inmenu colors"
 msgid "Save &As..."
-msgstr "Rasmni saqlash"
+msgstr "&Boşqa nom bilan saqlaş..."
 
 #: mainWindow/kpMainWindow_Colors.cpp:69
 #, kde-format
 msgctxt "@item:inmenu colors"
 msgid "Add Row"
-msgstr ""
+msgstr "Qator qöşiş"
 
 #: mainWindow/kpMainWindow_Colors.cpp:73
-#, fuzzy, kde-format
-#| msgid "&Delete Selection"
+#, kde-format
 msgctxt "@item:inmenu colors"
 msgid "Delete Last Row"
-msgstr "Tanlanganni oʻ&chirish"
+msgstr "Oxirgi qatorni öçiriş"
 
 #: mainWindow/kpMainWindow_Colors.cpp:84
-#, fuzzy, kde-format
+#, kde-format
 msgid "Color Box"
-msgstr "Ranglar"
+msgstr "Rang qutisi"
 
 #: mainWindow/kpMainWindow_Colors.cpp:162
-#, fuzzy, kde-format
-#| msgid ""
-#| "The document \"%1\" has been modified.\n"
-#| "Do you want to save it?"
+#, kde-format
 msgid ""
 "The color palette \"%1\" has been modified.\n"
 "Do you want to save it?"
 msgstr ""
-"'%1' hujjatiga oʻzgarishlar kiritildi.\n"
-"Uni saqlashni istaysizmi?"
+"\"%1\" ranglar palitrasi özgartirilgan.\n"
+"Uni saqlaşni xohlaysizmi?"
 
 #: mainWindow/kpMainWindow_Colors.cpp:172
-#, fuzzy, kde-format
-#| msgid ""
-#| "The document \"%1\" has been modified.\n"
-#| "Do you want to save it?"
+#, kde-format
 msgid ""
 "The KDE color palette \"%1\" has been modified.\n"
 "Do you want to save it to a file?"
 msgstr ""
-"'%1' hujjatiga oʻzgarishlar kiritildi.\n"
-"Uni saqlashni istaysizmi?"
+"\"%1\" KDE ranglar palitrasi özgartirilgan.\n"
+"Uni faylga saqlaşni xohlaysizmi?"
 
 #: mainWindow/kpMainWindow_Colors.cpp:180
-#, fuzzy, kde-format
-#| msgid ""
-#| "The document \"%1\" has been modified.\n"
-#| "Do you want to save it?"
+#, kde-format
 msgid ""
 "The default color palette has been modified.\n"
 "Do you want to save it to a file?"
 msgstr ""
-"'%1' hujjatiga oʻzgarishlar kiritildi.\n"
-"Uni saqlashni istaysizmi?"
+"Standart ranglar palitrasi özgartirilgan.\n"
+"Uni faylga saqlaşni xohlaysizmi?"
 
 #: mainWindow/kpMainWindow_Colors.cpp:293
-#, fuzzy, kde-format
-#| msgid "Colors"
+#, kde-format
 msgctxt "@title:window"
 msgid "Open Color Palette"
-msgstr "Ranglar"
+msgstr "Ranglar palitrasini oçiş"
 
 #: mainWindow/kpMainWindow_Colors.cpp:319
 #, kde-format
@@ -1366,77 +1397,76 @@ msgid ""
 "Reloading will lose all changes since you last saved it.\n"
 "Are you sure?"
 msgstr ""
+"\"%1\" ranglar palitrasi özgartirilgan.\n"
+"Qayta yuklaş oxirgi marta saqlaganingizdan beri qilingan barça özgarişlarni "
+"yöqotadi.\n"
+"Işonçingiz komilmi?"
 
 #: mainWindow/kpMainWindow_Colors.cpp:324
 #: mainWindow/kpMainWindow_Colors.cpp:334
 #: mainWindow/kpMainWindow_Colors.cpp:341 mainWindow/kpMainWindow_File.cpp:967
 #: mainWindow/kpMainWindow_File.cpp:975
-#, fuzzy, kde-format
+#, kde-format
 msgid "&Reload"
-msgstr "&Qaytadan yuklash"
+msgstr "&Qayta yuklaş"
 
 #: mainWindow/kpMainWindow_Colors.cpp:329
-#, fuzzy, kde-format
-#| msgid ""
-#| "The document \"%1\" has been modified.\n"
-#| "Do you want to save it?"
+#, kde-format
 msgid ""
 "The KDE color palette \"%1\" has been modified.\n"
 "Reloading will lose all changes.\n"
 "Are you sure?"
 msgstr ""
-"'%1' hujjatiga oʻzgarishlar kiritildi.\n"
-"Uni saqlashni istaysizmi?"
+"\"%1\" KDE ranglar palitrasi özgartirilgan.\n"
+"Qayta yuklaş barça özgarişlarni yöqotadi.\n"
+"Işonçingiz komilmi?"
 
 #: mainWindow/kpMainWindow_Colors.cpp:337
-#, fuzzy, kde-format
-#| msgid ""
-#| "The document \"%1\" has been modified.\n"
-#| "Do you want to save it?"
+#, kde-format
 msgid ""
 "The default color palette has been modified.\n"
 "Reloading will lose all changes.\n"
 "Are you sure?"
 msgstr ""
-"'%1' hujjatiga oʻzgarishlar kiritildi.\n"
-"Uni saqlashni istaysizmi?"
+"Standart ranglar palitrasi özgartirilgan.\n"
+"Qayta yuklaş barça özgarişlarni yöqotadi.\n"
+"Işonçingiz komilmi?"
 
 #: mainWindow/kpMainWindow_Colors.cpp:390
-#, fuzzy, kde-format
-#| msgid "Invert Colors"
+#, kde-format
 msgid "Save Color Palette As"
-msgstr "Teskari ranglar"
+msgstr "Ranglar palitrasini boşqa nom bilan saqlaş"
 
 #: mainWindow/kpMainWindow_Edit.cpp:72
 #, kde-format
 msgid "Paste in &New Window"
-msgstr "Yangi &oynaga qoʻyish"
+msgstr "&Yangi oynaga qöyiş"
 
 #: mainWindow/kpMainWindow_Edit.cpp:78
 #, kde-format
 msgid "&Delete Selection"
-msgstr "Tanlanganni oʻ&chirish"
+msgstr "Tanlovni ö&çiriş"
 
 #: mainWindow/kpMainWindow_Edit.cpp:85
 #, kde-format
 msgid "C&opy to File..."
-msgstr "&Faylga nusxa olish"
+msgstr "Faylga &nusxalaş..."
 
 #: mainWindow/kpMainWindow_Edit.cpp:89
 #, kde-format
 msgid "Paste &From File..."
-msgstr "Fay&ldan qoʻyish"
+msgstr "&Fayldan qöyiş..."
 
 #: mainWindow/kpMainWindow_Edit.cpp:312 mainWindow/kpMainWindow_Edit.cpp:368
 #: mainWindow/kpMainWindow_Image.cpp:284 tools/selection/text/kpToolText.cpp:60
 #, kde-format
 msgid "Text: Create Box"
-msgstr ""
+msgstr "Matn: Quti yaratiş"
 
 #: mainWindow/kpMainWindow_Edit.cpp:372
 #, kde-format
 msgid "Text: Paste"
-msgstr "Matn: Qoʻyish"
+msgstr "Matn: Qöyiş"
 
 #: mainWindow/kpMainWindow_Edit.cpp:500
 #, kde-format
@@ -1444,57 +1474,57 @@ msgid ""
 "<qt>KolourPaint cannot paste the contents of the clipboard as it has an "
 "unknown format.</qt>"
 msgstr ""
+"<qt>KolourPaint vaqtinçalik xotira tarkibini qöya olmaydi, çunki u nomaʼlum "
+"formatda.</qt>"
 
 #: mainWindow/kpMainWindow_Edit.cpp:502
 #, kde-format
 msgid "Cannot Paste"
-msgstr "Qoʻyib boʻlmaydi"
+msgstr "Qöyib bölmadi"
 
 #: mainWindow/kpMainWindow_Edit.cpp:576
 #, kde-format
 msgid "Text: Delete Box"
-msgstr ""
+msgstr "Matn: Qutini öçiriş"
 
 #. i18n ("Text: Delete")
 #: mainWindow/kpMainWindow_Edit.cpp:578
 #, kde-format
 msgid "Selection: Delete"
-msgstr "Tanlangan: Oʻchirish"
+msgstr "Tanlov: Öçiriş"
 
 #: mainWindow/kpMainWindow_Edit.cpp:642
 #, kde-format
 msgid "Text: Finish"
-msgstr "Matn: Tugatish"
+msgstr "Matn: Tugatiş"
 
 #: mainWindow/kpMainWindow_Edit.cpp:642
 #, kde-format
 msgid "Selection: Deselect"
-msgstr ""
+msgstr "Tanlov: Tanlovni bekor qiliş"
 
 #: mainWindow/kpMainWindow_Edit.cpp:713
-#, fuzzy, kde-format
-#| msgid "Copy to File"
+#, kde-format
 msgctxt "@title:window"
 msgid "Copy to File"
-msgstr "Faylga nusxa olish"
+msgstr "Faylga nusxalaş"
 
 #: mainWindow/kpMainWindow_Edit.cpp:751
-#, fuzzy, kde-format
-#| msgid "Paste From File"
+#, kde-format
 msgctxt "@title:window"
 msgid "Paste From File"
-msgstr "Fayldan qoʻyish"
+msgstr "Fayldan qöyiş"
 
 #: mainWindow/kpMainWindow_File.cpp:83
 #, kde-format
 msgid "E&xport..."
-msgstr "&Eksport qilish"
+msgstr "&Eksport..."
 
 #: mainWindow/kpMainWindow_File.cpp:85
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Export to another file"
-msgstr ""
+msgstr "Boşqa faylga eksport qiliş"
 
 #: mainWindow/kpMainWindow_File.cpp:87
 #, kde-kuit-format
@@ -1505,89 +1535,91 @@ msgid ""
 "can keep the last-used save folder independent from the folder of the "
 "current document."
 msgstr ""
+"Bu hujjatni <interface>Boşqa nom bilan saqlaş</interface> ga öxşaş tarzda "
+"boşqa nom bilan saqlaydi, lekin joriy hujjat özgarmaydi.<nl/>Şu tarzda "
+"oxirgi işlatilgan saqlaş jildini joriy hujjat jildidan mustaqil saqlaşingiz "
+"mumkin."
 
 #: mainWindow/kpMainWindow_File.cpp:93
-#, fuzzy, kde-format
+#, kde-format
 msgid "Scan..."
-msgstr "Tanlash"
+msgstr "Skanerlaş..."
 
 #: mainWindow/kpMainWindow_File.cpp:102
 #, kde-format
 msgid "Acquire Screenshot"
-msgstr ""
+msgstr "Ekran rasmini oliş"
 
 #: mainWindow/kpMainWindow_File.cpp:106
 #, kde-format
 msgid "Properties"
-msgstr ""
+msgstr "Xususiyatlar"
 
 #: mainWindow/kpMainWindow_File.cpp:112
 #, kde-format
 msgid "Reloa&d"
-msgstr "&Qaytadan yuklash"
+msgstr "&Qaytadan yuklaş"
 
 #: mainWindow/kpMainWindow_File.cpp:411
 #, kde-format
 msgid "All Supported Files (%1)"
-msgstr ""
+msgstr "Barça qöllab-quvvatlanadigan fayllar (%1)"
 
 #: mainWindow/kpMainWindow_File.cpp:436
-#, fuzzy, kde-format
-#| msgid "Open Image"
+#, kde-format
 msgctxt "@title:window"
 msgid "Open Image"
-msgstr "Rasmni ochish"
+msgstr "Rasmni oçiş"
 
 #: mainWindow/kpMainWindow_File.cpp:495
 #, kde-format
 msgid "Failed to open scanning dialog."
-msgstr ""
+msgstr "Skanerlaş muloqot oynasini oçib bölmadi."
 
 #: mainWindow/kpMainWindow_File.cpp:495
 #, kde-format
 msgctxt "@title:window"
 msgid "Scanning Failed"
-msgstr ""
+msgstr "Skanerlaş amalga oşmadi"
 
 #: mainWindow/kpMainWindow_File.cpp:605
 #, kde-format
 msgid "Snapshot Delay"
-msgstr ""
+msgstr "Suratga oliş keçikişi"
 
 #: mainWindow/kpMainWindow_File.cpp:608
 #, kde-format
 msgid "%v second"
 msgid_plural "%v seconds"
-msgstr[0] ""
+msgstr[0] "%v soniya"
+msgstr[1] "%v soniya"
 
 #: mainWindow/kpMainWindow_File.cpp:609
 #, kde-format
 msgid "No delay"
-msgstr ""
+msgstr "Keçikişsiz"
 
 #: mainWindow/kpMainWindow_File.cpp:611
-#, fuzzy, kde-format
-#| msgid "Paste in &New Window"
+#, kde-format
 msgid "Hide Main Window"
-msgstr "Yangi &oynaga qoʻyish"
+msgstr "Asosiy oynani yaşiriş"
 
 #: mainWindow/kpMainWindow_File.cpp:662
 #, kde-format
 msgid "Document Properties"
-msgstr ""
+msgstr "Hujjat xossalari"
 
 #: mainWindow/kpMainWindow_File.cpp:866
-#, fuzzy, kde-format
-#| msgid "Save Image As"
+#, kde-format
 msgctxt "@title:window"
 msgid "Save Image As"
-msgstr "Rasmni saqlash"
+msgstr "Rasmni boşqa nom bilan saqlaş"
 
 #: mainWindow/kpMainWindow_File.cpp:909
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@title:window"
 msgid "Export"
-msgstr "&Eksport qilish"
+msgstr "Eksport qiliş"
 
 #: mainWindow/kpMainWindow_File.cpp:962
 #, kde-format
@@ -1596,6 +1628,10 @@ msgid ""
 "Reloading will lose all changes since you last saved it.\n"
 "Are you sure?"
 msgstr ""
+"\"%1\" hujjati özgartirilgan.\n"
+"Qayta yuklaş oxirgi marta saqlaganingizdan beri qilingan barça özgarişlarni "
+"yöqotadi.\n"
+"Işonçingiz komilmi?"
 
 #: mainWindow/kpMainWindow_File.cpp:970
 #, kde-format
@@ -1604,13 +1640,15 @@ msgid ""
 "Reloading will lose all changes.\n"
 "Are you sure?"
 msgstr ""
+"\"%1\" hujjati özgartirilgan.\n"
+"Qayta yuklaş barça özgarişlarni yöqotadi.\n"
+"Işonçingiz komilmi?"
 
 #: mainWindow/kpMainWindow_File.cpp:1177
-#, fuzzy, kde-format
-#| msgid "Entire Image"
+#, kde-format
 msgctxt "@title:window"
 msgid "Print Image"
-msgstr "Butun rasm"
+msgstr "Tasvirni çop etiş"
 
 #: mainWindow/kpMainWindow_File.cpp:1250
 #, kde-format
@@ -1618,8 +1656,8 @@ msgid ""
 "You must save this image before sending it.\n"
 "Do you want to save it?"
 msgstr ""
-"Rasmni joʻnatishdan oldin uni saqlash kerak.\n"
-"Uni saqlashni istaysizmi?"
+"Uşbu tasvirni yuborişdan oldin uni saqlaşingiz kerak.\n"
+"Uni saqlaşni xohlaysizmi?"
 
 #: mainWindow/kpMainWindow_File.cpp:1285
 #, kde-format
@@ -1627,129 +1665,126 @@ msgid ""
 "The document \"%1\" has been modified.\n"
 "Do you want to save it?"
 msgstr ""
-"'%1' hujjatiga oʻzgarishlar kiritildi.\n"
-"Uni saqlashni istaysizmi?"
+"\"%1\" hujjati özgartirilgan.\n"
+"Uni saqlaşni xohlaysizmi?"
 
 #: mainWindow/kpMainWindow_Image.cpp:94
 #, kde-format
 msgid "R&esize / Scale..."
-msgstr ""
+msgstr "Ölçamni ö&zgartiriş / Miqyoslaş..."
 
 #: mainWindow/kpMainWindow_Image.cpp:100
 #, kde-format
 msgid "Se&t as Image (Crop)"
-msgstr ""
+msgstr "Tasvir sifatida &belgilaş (Qirqiş)"
 
 #: mainWindow/kpMainWindow_Image.cpp:110
 #, kde-format
 msgid "&Flip (upside down)"
-msgstr ""
+msgstr "&Aks ettiriş (ostin-ustun)"
 
 #: mainWindow/kpMainWindow_Image.cpp:115
 #, kde-format
 msgid "Mirror (horizontally)"
-msgstr ""
+msgstr "Közgu (gorizontal)"
 
 #: mainWindow/kpMainWindow_Image.cpp:120
 #, kde-format
 msgid "&Rotate..."
-msgstr "&Burish..."
+msgstr "&Buriş..."
 
 #: mainWindow/kpMainWindow_Image.cpp:126
-#, fuzzy, kde-format
-#| msgid "Rotate Image"
+#, kde-format
 msgid "Rotate &Left"
-msgstr "Rasmni burish"
+msgstr "&Çapga buriş"
 
 #: mainWindow/kpMainWindow_Image.cpp:132
-#, fuzzy, kde-format
-#| msgid "Rotate Image"
+#, kde-format
 msgid "Rotate Righ&t"
-msgstr "Rasmni burish"
+msgstr "Ö&ngga buriş"
 
 #: mainWindow/kpMainWindow_Image.cpp:138
 #, kde-format
 msgid "S&kew..."
-msgstr "&Egish"
+msgstr "Qiy&şaytiriş..."
 
 #: mainWindow/kpMainWindow_Image.cpp:143
 #, kde-format
 msgid "Reduce to Mo&nochrome (Dithered)"
-msgstr ""
+msgstr "Mo&noxromga qisqartiriş (dizerlangan)"
 
 #: mainWindow/kpMainWindow_Image.cpp:147
 #, kde-format
 msgid "Reduce to &Grayscale"
-msgstr ""
+msgstr "&Kulrang tuslarga ötkaziş"
 
 #: mainWindow/kpMainWindow_Image.cpp:151
 #, kde-format
 msgid "&Invert Colors"
-msgstr "&Teskari ranglar"
+msgstr "Ranglarni &teskari qiliş"
 
 #: mainWindow/kpMainWindow_Image.cpp:156
 #, kde-format
 msgid "C&lear"
-msgstr "T&ozalash"
+msgstr "&Tozalaş"
 
 #: mainWindow/kpMainWindow_Image.cpp:161
 #, kde-format
 msgid "Make Confidential"
-msgstr ""
+msgstr "Maxfiy qiliş"
 
 #: mainWindow/kpMainWindow_Image.cpp:165
 #, kde-format
 msgid "&More Effects..."
-msgstr "&Boshqa effektlar"
+msgstr "&Köproq effektlar..."
 
 #: mainWindow/kpMainWindow_Image.cpp:205
-#, fuzzy, kde-format
+#, kde-format
 msgctxt ""
 "Image/Selection Menu caption - make sure the translation has the same accel "
 "as the Select&ion translation"
 msgid "&Image"
-msgstr "&Rasm"
+msgstr "&Tasvir"
 
 #: mainWindow/kpMainWindow_Image.cpp:209
-#, fuzzy, kde-format
+#, kde-format
 msgctxt ""
 "Image/Selection Menu caption - make sure that translation has the same accel "
 "as the &Image translation"
 msgid "Select&ion"
-msgstr "&Tanlangan"
+msgstr "&Tanlov"
 
 #: mainWindow/kpMainWindow_Settings.cpp:41
 #, kde-format
 msgid "Show &Path"
-msgstr "Yoʻlni &koʻrsatish"
+msgstr "&Yölni körsatiş"
 
 #: mainWindow/kpMainWindow_Settings.cpp:46
 #, kde-format
 msgid "Draw Anti-Aliased"
-msgstr ""
+msgstr "Silliqlab çiziş"
 
 #: mainWindow/kpMainWindow_StatusBar.cpp:69
 #: mainWindow/kpMainWindow_StatusBar.cpp:155
 #: mainWindow/kpMainWindow_StatusBar.cpp:179
 #, kde-format
 msgid "%1 × %2"
-msgstr ""
+msgstr "%1 × %2"
 
 #: mainWindow/kpMainWindow_StatusBar.cpp:121
 #, kde-format
 msgid "%1, %2"
-msgstr ""
+msgstr "%1, %2"
 
 #: mainWindow/kpMainWindow_StatusBar.cpp:123
-#, fuzzy, kde-format
-#| msgid "%1,%2 - %3,%4"
+#, kde-format
 msgid "%1, %2 — %3, %4"
-msgstr "%1,%2 - %3,%4"
+msgstr "%1, %2 — %3, %4"
 
 #: mainWindow/kpMainWindow_StatusBar.cpp:200
 #, kde-format
 msgid "%1bpp"
-msgstr ""
+msgstr "%1bpp"
 
 #: mainWindow/kpMainWindow_StatusBar.cpp:221
 #: mainWindow/kpMainWindow_View_Zoom.cpp:67
@@ -1760,150 +1795,148 @@ msgstr "%1%"
 #: mainWindow/kpMainWindow_Text.cpp:34
 #, kde-format
 msgid "Font Family"
-msgstr "Shrift oilasi"
+msgstr "Şrift oilasi"
 
 #: mainWindow/kpMainWindow_Text.cpp:38
-#, fuzzy, kde-format
+#, kde-format
 msgid "Font Size"
-msgstr "Matn: Shriftning oʻlchami"
+msgstr "Şrift ölçami"
 
 #: mainWindow/kpMainWindow_Text.cpp:43
 #, kde-format
 msgid "Bold"
-msgstr "Qalin"
+msgstr "Qalin (Bold)"
 
 #: mainWindow/kpMainWindow_Text.cpp:48
-#, fuzzy, kde-format
+#, kde-format
 msgid "Italic"
-msgstr "Matn: Qiya"
+msgstr "Kursiv (Italic)"
 
 #: mainWindow/kpMainWindow_Text.cpp:53
 #, kde-format
 msgid "Underline"
-msgstr "Tagini chizish"
+msgstr "Tagini çiziş"
 
 #: mainWindow/kpMainWindow_Text.cpp:58
 #, kde-format
 msgid "Strike Through"
-msgstr "Ustini chizish"
+msgstr "Ustidan çiziş"
 
 #: mainWindow/kpMainWindow_Tools.cpp:111
 #, kde-format
 msgid "Previous Tool Option (Group #1)"
-msgstr ""
+msgstr "Oldingi vosita parametri (1-guruh)"
 
 #: mainWindow/kpMainWindow_Tools.cpp:116
 #, kde-format
 msgid "Next Tool Option (Group #1)"
-msgstr ""
+msgstr "Keyingi vosita parametri (1-guruh)"
 
 #: mainWindow/kpMainWindow_Tools.cpp:121
 #, kde-format
 msgid "Previous Tool Option (Group #2)"
-msgstr ""
+msgstr "Oldingi vosita parametri (2-guruh)"
 
 #: mainWindow/kpMainWindow_Tools.cpp:126
 #, kde-format
 msgid "Next Tool Option (Group #2)"
-msgstr ""
+msgstr "Keyingi vosita parametri (2-guruh)"
 
 #: mainWindow/kpMainWindow_Tools.cpp:136
 #, kde-format
 msgid "&Draw Opaque"
-msgstr ""
+msgstr "&Şaffofsiz çiziş"
 
 #: mainWindow/kpMainWindow_Tools.cpp:140
-#, fuzzy, kde-format
-#| msgid "Color Similarity"
+#, kde-format
 msgid "Draw With Color Similarity..."
-msgstr "Rang oʻxshashligi"
+msgstr "Rang öxşaşligi bilan çiziş..."
 
 #: mainWindow/kpMainWindow_Tools.cpp:150
 #, kde-format
 msgid "Tool Box"
-msgstr ""
+msgstr "Asboblar qutisi"
 
 #: mainWindow/kpMainWindow_View.cpp:41
 #, kde-format
 msgid "Show &Grid"
-msgstr "Toʻrni &koʻrsatish"
+msgstr "&Törni körsatiş"
 
 #: mainWindow/kpMainWindow_View_Thumbnail.cpp:40
 #, kde-format
 msgid "Show T&humbnail"
-msgstr "&Miniatyurani koʻrsatish"
+msgstr "&Eskizni körsatiş"
 
 #: mainWindow/kpMainWindow_View_Thumbnail.cpp:50
 #, kde-format
 msgid "Zoo&med Thumbnail Mode"
-msgstr ""
+msgstr "&Kattalaştirilgan eskiz rejimi"
 
 #: mainWindow/kpMainWindow_View_Thumbnail.cpp:59
 #, kde-format
 msgid "Enable Thumbnail &Rectangle"
-msgstr "Kichik miniatyu&ra"
+msgstr "Eskiz &törtburçagini yoqiş"
 
 #: mainWindow/kpMainWindow_View_Zoom.cpp:86
 #, kde-format
 msgid "&Zoom"
-msgstr ""
+msgstr "&Maştab"
 
 #: scan/sanedialog.cpp:27
-#, fuzzy, kde-format
-#| msgid "Entire Image"
+#, kde-format
 msgctxt "@title:window"
 msgid "Acquire Image"
-msgstr "Butun rasm"
+msgstr "Tasvirni oliş"
 
 #: scan/sanedialog.cpp:57
 #, kde-format
 msgid "Opening the selected scanner failed."
-msgstr ""
+msgstr "Tanlangan skanerni oçib bölmadi."
 
 #: tools/flow/kpToolBrush.cpp:15
 #, kde-format
 msgid "Brush"
-msgstr "Boʻyoq"
+msgstr "Möyqalam"
 
 #: tools/flow/kpToolBrush.cpp:15
 #, kde-format
 msgid "Draw using brushes of different shapes and sizes"
-msgstr ""
+msgstr "Turli şakl va ölçamdagi möyqalamlar yordamida çiziş"
 
 #: tools/flow/kpToolBrush.cpp:24 tools/flow/kpToolPen.cpp:33
 #, kde-format
 msgid "Click to draw dots or drag to draw strokes."
-msgstr ""
+msgstr "Nuqtalar çiziş uçun bosing yoki ştrixlar çiziş uçun sudrang."
 
 #: tools/flow/kpToolColorEraser.cpp:28 tools/flow/kpToolColorEraser.cpp:57
 #, kde-format
 msgid "Color Eraser"
-msgstr "Rangni oʻchiruvchi"
+msgstr "Rang öçirgiç"
 
 #: tools/flow/kpToolColorEraser.cpp:29
 #, kde-format
 msgid "Replaces pixels of the foreground color with the background color"
-msgstr ""
+msgstr "Old fon rangidagi piksellarni orqa fon rangi bilan almaştiradi"
 
 #: tools/flow/kpToolColorEraser.cpp:93
 #, kde-format
 msgid "Click or drag to erase pixels of the foreground color."
-msgstr ""
+msgstr "Old fon rangidagi piksellarni öçiriş uçun bosing yoki sudrang."
 
 #: tools/flow/kpToolEraser.cpp:21
 #, kde-format
 msgid "Eraser"
-msgstr "Oʻchirgich"
+msgstr "Öçirğiç"
 
 #: tools/flow/kpToolEraser.cpp:21
 #, kde-format
 msgid "Lets you rub out mistakes"
-msgstr ""
+msgstr "Xatolarni öçiriş imkonini beradi"
 
 #: tools/flow/kpToolEraser.cpp:42
 #, kde-format
 msgid "Click or drag to erase."
-msgstr ""
+msgstr "Öçiriş uçun bosing yoki sudrang."
 
 #: tools/flow/kpToolFlowBase.cpp:252 tools/kpToolColorPicker.cpp:78
 #: tools/kpToolFloodFill.cpp:119 tools/kpToolZoom.cpp:176
@@ -1913,77 +1946,77 @@ msgstr ""
 #: tools/selection/kpAbstractSelectionTool.cpp:462
 #, kde-format
 msgid "Let go of all the mouse buttons."
-msgstr ""
+msgstr "Barça siçqonça tugmalarini qöyib yuboring."
 
 #: tools/flow/kpToolPen.cpp:24
 #, kde-format
 msgid "Pen"
-msgstr "Qalam"
+msgstr "Qalam (Stilus)"
 
 #: tools/flow/kpToolPen.cpp:24
 #, kde-format
 msgid "Draws dots and freehand strokes"
-msgstr ""
+msgstr "Nuqtalar va erkin ştrixlar çizadi"
 
 #: tools/flow/kpToolSpraycan.cpp:35
 #, kde-format
 msgid "Spraycan"
-msgstr ""
+msgstr "Purkagiç"
 
 #: tools/flow/kpToolSpraycan.cpp:35
 #, kde-format
 msgid "Sprays graffiti"
-msgstr ""
+msgstr "Graffiti purkaydi"
 
 #: tools/flow/kpToolSpraycan.cpp:48
 #, kde-format
 msgid "Click or drag to spray graffiti."
-msgstr ""
+msgstr "Graffiti purkaş uçun bosing yoki sudrang."
 
 #: tools/kpTool_UserNotifications.cpp:22
 #, kde-format
 msgid "Right click to cancel."
-msgstr "Bekor qilish uchun sichqonchaning oʻng tugmasini bosing."
+msgstr "Bekor qiliş uçun öng tugmani bosing."
 
 #: tools/kpTool_UserNotifications.cpp:25
 #, kde-format
 msgid "Left click to cancel."
-msgstr "Bekor qilish uchun sichqonchaning chap tugmasini bosing."
+msgstr "Bekor qiliş uçun çep tugmani bosing."
 
 #: tools/kpTool_UserNotifications.cpp:54
 #, kde-format
 msgid "%1: "
-msgstr ""
+msgstr "%1: "
 
 #: tools/kpToolColorPicker.cpp:23
 #, kde-format
 msgid "Lets you select a color from the image"
-msgstr ""
+msgstr "Tasvirdan rang tanlaş imkonini beradi"
 
 #: tools/kpToolColorPicker.cpp:42
 #, kde-format
 msgid "Click to select a color."
-msgstr "Rangni tanlash uchun bosing."
+msgstr "Rang tanlaş uçun bosing."
 
 #: tools/kpToolFloodFill.cpp:32
 #, kde-format
 msgid "Fills regions in the image"
-msgstr ""
+msgstr "Tasvirdagi sohalarni töldiradi"
 
 #: tools/kpToolFloodFill.cpp:50
 #, kde-format
 msgid "Click to fill a region."
-msgstr ""
+msgstr "Sohani töldiriş uçun bosing."
 
 #: tools/kpToolZoom.cpp:51
 #, kde-format
 msgid "Zoom"
-msgstr ""
+msgstr "Massştab"
 
 #: tools/kpToolZoom.cpp:51
 #, kde-format
 msgid "Zooms in and out of the image"
-msgstr ""
+msgstr "Tasvirni yaqinlaştiradi va uzoqlaştiradi"
 
 #: tools/kpToolZoom.cpp:92
 #, kde-kuit-format
@@ -1991,92 +2024,104 @@ msgctxt "@info"
 msgid ""
 "Click to zoom in. Right-click to zoom out. Drag to zoom into a specific area."
 msgstr ""
+"Yaqinlaştiriş uçun bosing. Uzoqlaştiriş uçun öng tugmani bosing. Muayyan "
+"sohani yaqinlaştiriş uçun sudrang."
 
 #: tools/polygonal/kpToolCurve.cpp:74
 #, kde-format
 msgid "Curve"
-msgstr "Egri chiziq"
+msgstr "Egri çiziq"
 
 #: tools/polygonal/kpToolCurve.cpp:74
 #, kde-format
 msgid "Draws curves"
-msgstr "Egri chiziq chizish"
+msgstr "Egri çiziqlar çizadi"
 
 #: tools/polygonal/kpToolCurve.cpp:83
 #, kde-format
 msgid "Drag out the start and end points."
-msgstr ""
+msgstr "Boşlanğiç va tugallaniş nuqtalarini çözing."
 
 #: tools/polygonal/kpToolCurve.cpp:116
 #, kde-format
 msgid "Left drag to set the first control point or right click to finish."
 msgstr ""
+"Birinçi boşqaruv nuqtasini belgilaş uçun çep tugma bilan sudrang yoki "
+"tugatiş uçun öng tugmani bosing."
 
 #: tools/polygonal/kpToolCurve.cpp:118
 #, kde-format
 msgid "Right drag to set the first control point or left click to finish."
 msgstr ""
+"Birinçi boşqaruv nuqtasini belgilaş uçun öng tugma bilan sudrang yoki "
+"tugatiş uçun çep tugmani bosing."
 
 #: tools/polygonal/kpToolCurve.cpp:126
 #, kde-format
 msgid "Left drag to set the last control point or right click to finish."
 msgstr ""
+"Oxirgi boşqaruv nuqtasini belgilaş uçun çep tugma bilan sudrang yoki tugatiş "
+"uçun öng tugmani bosing."
 
 #: tools/polygonal/kpToolCurve.cpp:128
 #, kde-format
 msgid "Right drag to set the last control point or left click to finish."
 msgstr ""
+"Oxirgi boşqaruv nuqtasini belgilaş uçun öng tugma bilan sudrang yoki tugatiş "
+"uçun çep tugmani bosing."
 
 #: tools/polygonal/kpToolLine.cpp:18
 #, kde-format
 msgid "Line"
-msgstr "Chiziq"
+msgstr "Qator"
 
 #: tools/polygonal/kpToolLine.cpp:18
 #, kde-format
 msgid "Draws lines"
-msgstr "Toʻgri chiziq chizish"
+msgstr "Çiziqlar çizadi"
 
 #: tools/polygonal/kpToolLine.cpp:27
 #: tools/rectangular/kpToolRectangularBase.cpp:94
 #, kde-format
 msgid "Drag to draw."
-msgstr ""
+msgstr "Çiziş uçun sudrang."
 
 #: tools/polygonal/kpToolPolygon.cpp:63
 #, kde-format
 msgid "Polygon"
-msgstr "Koʻpburchak"
+msgstr "Köpburçak"
 
 #: tools/polygonal/kpToolPolygon.cpp:63
 #, kde-format
 msgid "Draws polygons"
-msgstr "Koʻpburchak chizish"
+msgstr "Köpburçaklar çizadi"
 
 #: tools/polygonal/kpToolPolygon.cpp:76 tools/polygonal/kpToolPolyline.cpp:32
 #, kde-format
 msgid "Drag to draw the first line."
-msgstr ""
+msgstr "Birinçi çiziqni çiziş uçun sudrang."
 
 #: tools/polygonal/kpToolPolygon.cpp:137 tools/polygonal/kpToolPolyline.cpp:81
 #, kde-format
 msgid "Left drag another line or right click to finish."
 msgstr ""
+"Boşqa çiziqni çep tugma bilan sudrang yoki tugatiş uçun öng tugmani bosing."
 
 #: tools/polygonal/kpToolPolygon.cpp:139 tools/polygonal/kpToolPolyline.cpp:83
 #, kde-format
 msgid "Right drag another line or left click to finish."
 msgstr ""
+"Boşqa çiziqni öng tugma bilan sudrang yoki tugatiş uçun çep tugmani bosing."
 
 #: tools/polygonal/kpToolPolyline.cpp:23
 #, kde-format
 msgid "Connected Lines"
-msgstr "Ulangan chiziqlar"
+msgstr "Ulangan çiziqlar"
 
 #: tools/polygonal/kpToolPolyline.cpp:23
 #, kde-format
 msgid "Draws connected lines"
-msgstr "Ulangan chiziqlar chizish"
+msgstr "Ulangan çiziqlar çizadi"
 
 #: tools/rectangular/kpToolEllipse.cpp:21
 #, kde-format
@@ -2086,172 +2131,172 @@ msgstr "Ellips"
 #: tools/rectangular/kpToolEllipse.cpp:22
 #, kde-format
 msgid "Draws ellipses and circles"
-msgstr "Ellips va aylana chizish"
+msgstr "Ellipslar va aylanalar çizadi"
 
 #: tools/rectangular/kpToolRectangle.cpp:22
 #, kde-format
 msgid "Rectangle"
-msgstr "Toʻgʻri burchak"
+msgstr "Töğri törtburçak"
 
 #: tools/rectangular/kpToolRectangle.cpp:23
 #, kde-format
 msgid "Draws rectangles and squares"
-msgstr "Toʻrtburchak va toʻgʻri burchak chizish"
+msgstr "Törtburçaklar va kvadratlar çizadi"
 
 #: tools/rectangular/kpToolRoundedRectangle.cpp:22
 #, kde-format
 msgid "Rounded Rectangle"
-msgstr ""
+msgstr "Yumaloqlangan törtburçak"
 
 #: tools/rectangular/kpToolRoundedRectangle.cpp:23
 #, kde-format
 msgid "Draws rectangles and squares with rounded corners"
-msgstr ""
+msgstr "Burçaklari yumaloqlangan törtburçaklar va kvadratlar çizadi"
 
 #: tools/selection/image/kpAbstractImageSelectionTool.cpp:61
 #, kde-format
 msgid "Left drag to create selection."
-msgstr ""
+msgstr "Tanlov yaratiş uçun çep tugma bilan sudrang."
 
 #: tools/selection/image/kpAbstractImageSelectionTool.cpp:69
 #, kde-format
 msgid "Left drag to move selection."
-msgstr ""
+msgstr "Tanlovni siljitiş uçun çep tugma bilan sudrang."
 
 #: tools/selection/image/kpAbstractImageSelectionTool.cpp:77
 #, kde-format
 msgid "Left drag to scale selection."
-msgstr ""
+msgstr "Tanlovni miqyoslaş uçun çep tugma bilan sudrang."
 
 #: tools/selection/image/kpAbstractImageSelectionTool_Transparency.cpp:129
 #, kde-format
 msgid "Selection: Opaque"
-msgstr ""
+msgstr "Tanlov: Şaffofsiz"
 
 #: tools/selection/image/kpAbstractImageSelectionTool_Transparency.cpp:129
 #, kde-format
 msgid "Selection: Transparent"
-msgstr "Tanlangan: Shaffof"
+msgstr "Tanlov: Şaffof"
 
 #: tools/selection/image/kpAbstractImageSelectionTool_Transparency.cpp:148
 #, kde-format
 msgid "Selection: Transparency Color"
-msgstr ""
+msgstr "Tanlov: Şaffoflik rangi"
 
 #: tools/selection/image/kpAbstractImageSelectionTool_Transparency.cpp:167
 #, kde-format
 msgid "Selection: Transparency Color Similarity"
-msgstr ""
+msgstr "Tanlov: Şaffoflik rangi öxşaşligi"
 
 #: tools/selection/image/kpToolEllipticalSelection.cpp:20
 #, kde-format
 msgid "Selection (Elliptical)"
-msgstr "Tanlash (elleptik)"
+msgstr "Tanlov (Elliptik)"
 
 #: tools/selection/image/kpToolEllipticalSelection.cpp:21
 #, kde-format
 msgid "Makes an elliptical or circular selection"
-msgstr ""
+msgstr "Elliptik yoki aylana tanlov yaratadi"
 
 #: tools/selection/image/kpToolFreeFormSelection.cpp:22
 #, kde-format
 msgid "Selection (Free-Form)"
-msgstr ""
+msgstr "Tanlov (Erkin şaklli)"
 
 #: tools/selection/image/kpToolFreeFormSelection.cpp:23
 #, kde-format
 msgid "Makes a free-form selection"
-msgstr ""
+msgstr "Erkin şaklli tanlov yaratadi"
 
 #: tools/selection/image/kpToolRectSelection.cpp:19
 #, kde-format
 msgid "Selection (Rectangular)"
-msgstr "Tanlash (toʻgʻri burchak)"
+msgstr "Tanlov (Törtburçak)"
 
 #: tools/selection/image/kpToolRectSelection.cpp:20
 #, kde-format
 msgid "Makes a rectangular selection"
-msgstr ""
+msgstr "Törtburçak tanlov yaratadi"
 
 #: tools/selection/kpAbstractSelectionTool_Move.cpp:279
 #, kde-format
 msgid "Selection: Move"
-msgstr "Tanlangan: Koʻchirish"
+msgstr "Tanlov: Siljitiş"
 
 #: tools/selection/kpAbstractSelectionTool_Move.cpp:301
 #, kde-format
 msgid "%1: Smear"
-msgstr ""
+msgstr "%1: Surkaş"
 
 #: tools/selection/text/kpToolText.cpp:34
 #, kde-format
 msgid "Writes text"
-msgstr "Matn yozish"
+msgstr "Matn yozadi"
 
 #: tools/selection/text/kpToolText_Commands.cpp:46
 #, kde-format
 msgid "Text: Backspace"
-msgstr ""
+msgstr "Matn: Backspace"
 
 #: tools/selection/text/kpToolText_Commands.cpp:63
 #, kde-format
 msgid "Text: Delete"
-msgstr "Matn: Oʻchirish"
+msgstr "Matn: Öçiriş"
 
 #: tools/selection/text/kpToolText_Commands.cpp:80
 #, kde-format
 msgid "Text: New Line"
-msgstr "Matn: Yangi satr"
+msgstr "Matn: Yangi qator"
 
 #: tools/selection/text/kpToolText_Commands.cpp:97
 #, kde-format
 msgid "Text: Write"
-msgstr "Matn: Yozish"
+msgstr "Matn: Yoziş"
 
 #: tools/selection/text/kpToolText_Create.cpp:26
 #, kde-format
 msgid "Left drag to create text box."
-msgstr ""
+msgstr "Matn qutisini yaratiş uçun çep tugma bilan sudrang."
 
 #: tools/selection/text/kpToolText_Move.cpp:20
 #, kde-format
 msgid "Left drag to move text box."
-msgstr ""
+msgstr "Matn qutisini siljitiş uçun çep tugma bilan sudrang."
 
 #: tools/selection/text/kpToolText_Move.cpp:37
 #, kde-format
 msgid "Text: Move Box"
-msgstr ""
+msgstr "Matn: Qutini siljitiş"
 
 #: tools/selection/text/kpToolText_ResizeScale.cpp:20
 #, kde-format
 msgid "Left drag to resize text box."
-msgstr ""
+msgstr "Matn qutisi ölçamini özgartiriş uçun çep tugma bilan sudrang."
 
 #: tools/selection/text/kpToolText_SelectText.cpp:34
 #, kde-format
 msgid "Left click to change cursor position."
-msgstr ""
+msgstr "Kursor joylaşuvini özgartiriş uçun çep tugmani bosing."
 
 #: tools/selection/text/kpToolText_TextStyle.cpp:80
 #, kde-format
 msgid "Text: Opaque Background"
-msgstr ""
+msgstr "Matn: Şaffofsiz fon"
 
 #: tools/selection/text/kpToolText_TextStyle.cpp:80
 #, kde-format
 msgid "Text: Transparent Background"
-msgstr ""
+msgstr "Matn: Şaffof fon"
 
 #: tools/selection/text/kpToolText_TextStyle.cpp:100
 #, kde-format
 msgid "Text: Swap Colors"
-msgstr ""
+msgstr "Matn: Ranglarni almaştiriş"
 
 #: tools/selection/text/kpToolText_TextStyle.cpp:119
 #, kde-format
 msgid "Text: Foreground Color"
-msgstr "Matn: Oldin fon rangi"
+msgstr "Matn: Old fon rangi"
 
 #: tools/selection/text/kpToolText_TextStyle.cpp:138
 #, kde-format
@@ -2261,12 +2306,12 @@ msgstr "Matn: Orqa fon rangi"
 #: tools/selection/text/kpToolText_TextStyle.cpp:167
 #, kde-format
 msgid "Text: Font"
-msgstr "Matn: Shrift"
+msgstr "Matn: Şrift"
 
 #: tools/selection/text/kpToolText_TextStyle.cpp:189
 #, kde-format
 msgid "Text: Font Size"
-msgstr "Matn: Shriftning oʻlchami"
+msgstr "Matn: Şrift ölçami"
 
 #: tools/selection/text/kpToolText_TextStyle.cpp:209
 #, kde-format
@@ -2276,27 +2321,27 @@ msgstr "Matn: Qalin"
 #: tools/selection/text/kpToolText_TextStyle.cpp:229
 #, kde-format
 msgid "Text: Italic"
-msgstr "Matn: Qiya"
+msgstr "Matn: Kursiv"
 
 #: tools/selection/text/kpToolText_TextStyle.cpp:249
 #, kde-format
 msgid "Text: Underline"
-msgstr "Matn: Tagini chizish"
+msgstr "Matn: Tagiga çiziş"
 
 #: tools/selection/text/kpToolText_TextStyle.cpp:269
 #, kde-format
 msgid "Text: Strike Through"
-msgstr "Matn: Ustini chizish"
+msgstr "Matn: Ustidan çiziş"
 
 #: views/kpUnzoomedThumbnailView.cpp:56
-#, fuzzy, kde-format
+#, kde-format
 msgid "Unzoomed Mode - Thumbnail"
-msgstr "Miniatyurani be&kitish"
+msgstr "Kattalaştirilmagan rejim - Eskiz"
 
 #: views/kpZoomedThumbnailView.cpp:38
-#, fuzzy, kde-format
+#, kde-format
 msgid "%1% — Thumbnail"
-msgstr "Miniatyura"
+msgstr "%1% — Eskiz"
 
 #: widgets/colorSimilarity/kpColorSimilarityHolder.cpp:42
 #, kde-format
@@ -2323,6 +2368,28 @@ msgid ""
 "similar (e.g. if <b>Flood Fill</b> is changing too many pixels), you should "
 "decrease this setting.</p><p>To configure it, click on the cube.</p></qt>"
 msgstr ""
+"<qt><p><b>Rang öxşaşligi</b> — amallar turli piksellarning ranglarini bir "
+"xil deb hisoblaşi uçun ular qançalik <i>öxşaş</i> bölişi kerakligini "
+"bildiradi.</p><p>Agar uni <b>Aniq moslik</b> dan boşqa qiymatga qöysangiz, "
+"dizerlangan tasvirlar va fotosuratlar bilan boşqa rasm çiziş dasturlaridagi "
+"\"Sehrli tayoqça\" funksiyasiga öxşaş tarzda samaraliroq işlaşingiz mumkin.</"
+"p><p>Uşbu funksiya quyidagilarga qöllaniladi:</p><ul><li><b>Tanlovlar</b>: "
+"<b>Şaffof</b> rejimida tanlovdagi fon rangiga <i>öxşaş</i> bölgan har qanday "
+"rang şaffof qilinadi.</li><li><b>Yoppasiga töldiriş</b>: Rangi <i>öxşaş</i> "
+"— ammo bir xil bölmas — pikselli sohalar uçun yuqoriroq sozlama köproq "
+"piksellarni töldiradi.</li><li><b>Rang öçirgiç</b>: Rangi old fon rangiga "
+"<i>öxşaş</i> bölgan har qanday piksel orqa fon rangi bilan almaştiriladi.</"
+"li><li><b>Avtoqirqiş</b> va <b>Içki çegarani olib taşlaş</b>: Rangi "
+"<i>öxşaş</i> — ammo bir xil bölmas — pikselli çegaralar uçun yuqoriroq "
+"sozlama butun çegarani qirqiş ehtimolini oşiradi.</li></ul><p>Yuqoriroq "
+"sozlamalar amallar ranglarning kengroq diapazonini bir xil deb hisoblaş uçun "
+"yetarliça <i>öxşaş</i> deb qabul qilişini anglatadi. Şu sababli, agar "
+"yuqoridagi amallar siz yetarliça öxşaş deb hisoblagan rangli piksellarga "
+"taʼsir qilmayotgan bölsa, sozlamani oşirişingiz kerak.</p><p>Biroq, agar "
+"ular haddan taşqari kuçli taʼsir qilsa va siz öxşaş deb hisoblamaydigan "
+"rangli piksellarni özgartirsa (masalan, agar <b>Yoppasiga töldiriş</b> juda "
+"köp piksellarni özgartirsa), uşbu sozlamani kamaytirişingiz kerak.</p><p>Uni "
+"sozlaş uçun kubga bosing.</p></qt>"
 
 #: widgets/colorSimilarity/kpColorSimilarityHolder.cpp:93
 #, kde-format
@@ -2349,11 +2416,32 @@ msgid ""
 "similar (e.g. if <b>Flood Fill</b> is changing too many pixels), you should "
 "decrease this setting.</p></qt>"
 msgstr ""
+"<qt><p><b>Rang öxşaşligi</b> — amallar turli piksellarning ranglarini bir "
+"xil deb hisoblaşi uçun ular qançalik <i>öxşaş</i> bölişi kerakligini "
+"bildiradi.</p><p>Agar uni <b>Aniq moslik</b> dan boşqa qiymatga qöysangiz, "
+"dizerlangan tasvirlar va fotosuratlar bilan boşqa rasm çiziş dasturlaridagi "
+"\"Sehrli tayoqça\" funksiyasiga öxşaş tarzda samaraliroq işlaşingiz mumkin.</"
+"p><p>Uşbu funksiya quyidagilarga qöllaniladi:</p><ul><li><b>Tanlovlar</b>: "
+"<b>Şaffof</b> rejimida tanlovdagi fon rangiga <i>öxşaş</i> bölgan har qanday "
+"rang şaffof qilinadi.</li><li><b>Yoppasiga töldiriş</b>: Rangi <i>öxşaş</i> "
+"— ammo bir xil bölmas — pikselli sohalar uçun yuqoriroq sozlama köproq "
+"piksellarni töldiradi.</li><li><b>Rang öçirgiç</b>: Rangi old fon rangiga "
+"<i>öxşaş</i> bölgan har qanday piksel orqa fon rangi bilan almaştiriladi.</"
+"li><li><b>Avtoqirqiş</b> va <b>Içki çegarani olib taşlaş</b>: Rangi "
+"<i>öxşaş</i> — ammo bir xil bölmas — pikselli çegaralar uçun yuqoriroq "
+"sozlama butun çegarani qirqiş ehtimolini oşiradi.</li></ul><p>Yuqoriroq "
+"sozlamalar amallar ranglarning kengroq diapazonini bir xil deb hisoblaş uçun "
+"yetarliça <i>öxşaş</i> deb qabul qilişini anglatadi. Şu sababli, agar "
+"yuqoridagi amallar siz yetarliça öxşaş deb hisoblagan rangli piksellarga "
+"taʼsir qilmayotgan bölsa, sozlamani oşirişingiz kerak.</p><p>Biroq, agar "
+"ular haddan taşqari kuçli taʼsir qilsa va siz öxşaş deb hisoblamaydigan "
+"rangli piksellarni özgartirsa (masalan, agar <b>Yoppasiga töldiriş</b> juda "
+"köp piksellarni özgartirsa), uşbu sozlamani kamaytirişingiz kerak.</p></qt>"
 
 #: widgets/colorSimilarity/kpColorSimilarityToolBarItem.cpp:199
 #, kde-format
 msgid "<p>Color similarity: %1%</p><p align=\"center\">Click to configure.</p>"
-msgstr ""
+msgstr "<p>Rang öxşaşligi: %1%</p><p align=\"center\">Sozlaş uçun bosing.</p>"
 
 #: widgets/colorSimilarity/kpColorSimilarityToolBarItem.cpp:204
 #, kde-format
@@ -2361,21 +2449,22 @@ msgid ""
 "<p>Color similarity: Exact match</p><p align=\"center\">Click to configure.</"
 "p>"
 msgstr ""
+"<p>Rang öxşaşligi: Aniq moslik</p><p align=\"center\">Sozlaş uçun bosing.</p>"
 
 #: widgets/imagelib/effects/kpEffectBalanceWidget.cpp:36
 #, kde-format
 msgid "&Brightness:"
-msgstr "&Yorugʻlik:"
+msgstr "&Yorqinlik:"
 
 #: widgets/imagelib/effects/kpEffectBalanceWidget.cpp:39
 #, kde-format
 msgid "Re&set"
-msgstr "&Tiklash"
+msgstr "&Tiklaş"
 
 #: widgets/imagelib/effects/kpEffectBalanceWidget.cpp:41
 #, kde-format
 msgid "Co&ntrast:"
-msgstr "Kon&trast:"
+msgstr "Ko&ntrast:"
 
 #: widgets/imagelib/effects/kpEffectBalanceWidget.cpp:46
 #, kde-format
@@ -2385,7 +2474,7 @@ msgstr "&Gamma:"
 #: widgets/imagelib/effects/kpEffectBalanceWidget.cpp:55
 #, kde-format
 msgid "Rese&t"
-msgstr "&Tiklash"
+msgstr "Tik&laş"
 
 #: widgets/imagelib/effects/kpEffectBalanceWidget.cpp:60
 #, kde-format
@@ -2405,34 +2494,34 @@ msgstr "Qizil"
 #: widgets/imagelib/effects/kpEffectBalanceWidget.cpp:64
 #, kde-format
 msgid "Green"
-msgstr "Yashil"
+msgstr "Yaşil"
 
 #: widgets/imagelib/effects/kpEffectBalanceWidget.cpp:65
 #, kde-format
 msgid "Blue"
-msgstr "Koʻk"
+msgstr "Kök"
 
 #: widgets/imagelib/effects/kpEffectBalanceWidget.cpp:67
 #, kde-format
 msgid "Reset &All Values"
-msgstr ""
+msgstr "&Barça qiymatlarni tiklaş"
 
 #: widgets/imagelib/effects/kpEffectBalanceWidget.cpp:120
 #, kde-format
 msgid "Settings"
-msgstr "Moslamalar"
+msgstr "Sozlamalar"
 
 #: widgets/imagelib/effects/kpEffectBlurSharpenWidget.cpp:27
 #: widgets/imagelib/effects/kpEffectToneEnhanceWidget.cpp:34
 #, kde-format
 msgid "&Amount:"
-msgstr "&Miqdori:"
+msgstr "&Miqdor:"
 
 #: widgets/imagelib/effects/kpEffectEmbossWidget.cpp:27
 #: widgets/imagelib/effects/kpEffectFlattenWidget.cpp:46
 #, kde-format
 msgid "E&nable"
-msgstr "Yoq&ish"
+msgstr "Yo&qiş"
 
 #: widgets/imagelib/effects/kpEffectFlattenWidget.cpp:98
 #, kde-format
@@ -2440,42 +2529,40 @@ msgid "Colors"
 msgstr "Ranglar"
 
 #: widgets/imagelib/effects/kpEffectHSVWidget.cpp:25
-#, fuzzy, kde-format
-#| msgid "&New:"
+#, kde-format
 msgid "&Hue:"
-msgstr "&Yangi:"
+msgstr "&Tus:"
 
 #: widgets/imagelib/effects/kpEffectHSVWidget.cpp:26
 #, kde-format
 msgid "&Saturation:"
-msgstr ""
+msgstr "&Töyinganlik:"
 
 #: widgets/imagelib/effects/kpEffectHSVWidget.cpp:27
-#, fuzzy, kde-format
-#| msgid "&Blue"
+#, kde-format
 msgctxt "The V of HSV"
 msgid "&Value:"
-msgstr "&Koʻk"
+msgstr "&Yorqinlik:"
 
 #: widgets/imagelib/effects/kpEffectInvertWidget.cpp:34
 #, kde-format
 msgid "&Red"
-msgstr "Qizi&l"
+msgstr "&Qizil"
 
 #: widgets/imagelib/effects/kpEffectInvertWidget.cpp:35
 #, kde-format
 msgid "&Green"
-msgstr "&Yashil"
+msgstr "&Yaşil"
 
 #: widgets/imagelib/effects/kpEffectInvertWidget.cpp:36
 #, kde-format
 msgid "&Blue"
-msgstr "&Koʻk"
+msgstr "&Kök"
 
 #: widgets/imagelib/effects/kpEffectInvertWidget.cpp:41
 #, kde-format
 msgid "&All"
-msgstr "Ham&masi"
+msgstr "&Barçasi"
 
 #: widgets/imagelib/effects/kpEffectInvertWidget.cpp:105
 #, kde-format
@@ -2490,32 +2577,32 @@ msgstr "&Monoxrom"
 #: widgets/imagelib/effects/kpEffectReduceColorsWidget.cpp:33
 #, kde-format
 msgid "Mo&nochrome (dithered)"
-msgstr ""
+msgstr "Mo&noxrom (dizerlangan)"
 
 #: widgets/imagelib/effects/kpEffectReduceColorsWidget.cpp:35
 #, kde-format
 msgid "256 co&lor"
-msgstr "256 ran&g"
+msgstr "256 &rang"
 
 #: widgets/imagelib/effects/kpEffectReduceColorsWidget.cpp:37
 #, kde-format
 msgid "256 colo&r (dithered)"
-msgstr ""
+msgstr "256 ran&g (dizerlangan)"
 
 #: widgets/imagelib/effects/kpEffectReduceColorsWidget.cpp:39
 #, kde-format
 msgid "24-&bit color"
-msgstr "24-bi&t rang"
+msgstr "24-&bitli rang"
 
 #: widgets/imagelib/effects/kpEffectReduceColorsWidget.cpp:107
 #, kde-format
 msgid "Reduce To"
-msgstr "Kamaytirish"
+msgstr "Qisqartiriş"
 
 #: widgets/imagelib/effects/kpEffectToneEnhanceWidget.cpp:32
 #, kde-format
 msgid "&Granularity:"
-msgstr ""
+msgstr "&Donadorlik:"
 
 #: widgets/kpColorCells.cpp:153
 #, kde-format
@@ -2528,21 +2615,29 @@ msgid ""
 "destination cell's color will be overwritten, instead of being swapped with "
 "the color of the source cell.</p></qt>"
 msgstr ""
+"<qt><p>Asboblar çiziş uçun işlatadigan old fon rangini tanlaş uçun "
+"töldirilgan rang katagiga çep tugma bilan bosing. Orqa fon rangini tanlaş "
+"uçun esa öng tugma bilan bosing.</p><p>Rang katagining öz rangini özgartiriş "
+"uçun unga ikki marta bosing.</p><p>Şuningdek, töldirilgan katak rangini "
+"sudrab taşlaş orqali boşqa har qanday katak bilan almaştirişingiz mumkin. "
+"Bundan taşqari, agar <b>Ctrl</b> tugmasini bosib tursangiz, maqsad "
+"katagining rangi manba katagining rangi bilan almaştiriliş örniga ustidan "
+"yoziladi.</p></qt>"
 
 #: widgets/kpDocumentSaveOptionsWidget.cpp:62
 #, kde-format
 msgid "Convert &to:"
-msgstr "&Aylantirish:"
+msgstr "&Özgartiriş:"
 
 #: widgets/kpDocumentSaveOptionsWidget.cpp:67
 #, kde-format
 msgid "Quali&ty:"
-msgstr "&Sifati:"
+msgstr "&Sifat:"
 
 #: widgets/kpDocumentSaveOptionsWidget.cpp:76
 #, kde-format
 msgid "&Preview"
-msgstr "&Koʻrib chiqish"
+msgstr "&Oldindan köriş"
 
 #: widgets/kpDocumentSaveOptionsWidget.cpp:173
 #, kde-format
@@ -2552,7 +2647,7 @@ msgstr "Monoxrom"
 #: widgets/kpDocumentSaveOptionsWidget.cpp:174
 #, kde-format
 msgid "Monochrome (Dithered)"
-msgstr ""
+msgstr "Monoxrom (Dizerlangan)"
 
 #: widgets/kpDocumentSaveOptionsWidget.cpp:177
 #, kde-format
@@ -2562,46 +2657,46 @@ msgstr "256 rang"
 #: widgets/kpDocumentSaveOptionsWidget.cpp:178
 #, kde-format
 msgid "256 Color (Dithered)"
-msgstr ""
+msgstr "256 rang (Dizerlangan)"
 
 #: widgets/kpDocumentSaveOptionsWidget.cpp:182
 #, kde-format
 msgid "24-bit Color"
-msgstr "24-bit rang"
+msgstr "24-bitli rang"
 
 #: widgets/kpPrintDialogPage.cpp:33
 #, kde-format
 msgctxt "@title:tab"
 msgid "I&mage Position"
-msgstr ""
+msgstr "&Tasvir joylaşuvi"
 
 #: widgets/kpPrintDialogPage.cpp:35
 #, kde-format
 msgid "&Center of the page"
-msgstr ""
+msgstr "Sahifa &markazi"
 
 #: widgets/kpPrintDialogPage.cpp:36
 #, kde-format
 msgid "Top-&left of the page"
-msgstr ""
+msgstr "Sahifaning &yuqori çep qismi"
 
 #: widgets/kpTransparentColorCell.cpp:30
 #: widgets/toolbars/options/kpToolWidgetOpaqueOrTransparent.cpp:22
 #, kde-format
 msgid "Transparent"
-msgstr "Shaffof"
+msgstr "Şaffof"
 
 #: widgets/toolbars/kpColorToolBar.cpp:87
 #, kde-format
 msgctxt "@action:inmenu Panels"
 msgid "Unlock Panels"
-msgstr ""
+msgstr "Panellarni qulfdan çiqariş"
 
 #: widgets/toolbars/kpColorToolBar.cpp:89
 #, kde-format
 msgctxt "@action:inmenu Panels"
 msgid "Lock Panels"
-msgstr ""
+msgstr "Panellarni qulflaş"
 
 #: widgets/toolbars/kpColorToolBar.cpp:92
 #, kde-kuit-format
@@ -2612,25 +2707,27 @@ msgid ""
 "other side of the window and have a close button.<nl/>Locked panels are "
 "embedded more cleanly."
 msgstr ""
+"Bu panellarni <emphasis>qulflangan</emphasis> yoki <emphasis>qulfdan "
+"çiqarilgan</emphasis> holatga ötkazadi.<nl/>Qulfdan çiqarilgan panellarni "
+"oynaning boşqa tomoniga sudrab ötkaziş mumkin va ularda yopiş tugmasi böladi."
+"<nl/>Qulflangan panellar esa tartibliroq joylaştiriladi."
 
 #: widgets/toolbars/kpColorToolBar.cpp:263
-#, fuzzy, kde-format
-#| msgid "KolourPaint"
+#, kde-format
 msgid "KolourPaint Defaults"
-msgstr "KolourPaint"
+msgstr "KolourPaint standartlari"
 
 #: widgets/toolbars/kpColorToolBar.cpp:274
-#, fuzzy, kde-format
-#| msgid "Colors"
+#, kde-format
 msgctxt "Colors: name_or_url_of_color_palette"
 msgid "Colors: %1"
-msgstr "Ranglar"
+msgstr "Ranglar: %1"
 
 #: widgets/toolbars/kpColorToolBar.cpp:276
 #, kde-format
 msgctxt "Colors: name_or_url_of_color_palette [modified]"
 msgid "Colors: %1 [modified]"
-msgstr ""
+msgstr "Ranglar: %1 [özgartirilgan]"
 
 #: widgets/toolbars/options/kpToolWidgetBrush.cpp:148
 #, kde-format
@@ -2640,22 +2737,22 @@ msgstr "1x1"
 #: widgets/toolbars/options/kpToolWidgetBrush.cpp:156
 #, kde-format
 msgid "Circle"
-msgstr "Aylana"
+msgstr "Doira"
 
 #: widgets/toolbars/options/kpToolWidgetBrush.cpp:159
 #, kde-format
 msgid "Square"
-msgstr "Toʻrtburchak"
+msgstr "Kvadrat"
 
 #: widgets/toolbars/options/kpToolWidgetBrush.cpp:163
 #, kde-format
 msgid "Slash"
-msgstr "Slesh"
+msgstr "Qiya çiziq"
 
 #: widgets/toolbars/options/kpToolWidgetBrush.cpp:167
 #, kde-format
 msgid "Backslash"
-msgstr "Teskari slesh"
+msgstr "Teskari sleş"
 
 #: widgets/toolbars/options/kpToolWidgetBrush.cpp:175
 #, kde-format
@@ -2666,155 +2763,24 @@ msgstr "%1x%2 %3"
 #: widgets/toolbars/options/kpToolWidgetSpraycanSize.cpp:66
 #, kde-format
 msgid "%1x%2"
-msgstr "%1x%2"
+msgstr "%1×%2"
 
 #: widgets/toolbars/options/kpToolWidgetFillStyle.cpp:87
 #, kde-format
 msgid "No Fill"
-msgstr ""
+msgstr "Töldirişsiz"
 
 #: widgets/toolbars/options/kpToolWidgetFillStyle.cpp:90
 #, kde-format
 msgid "Fill with Background Color"
-msgstr "Orqa fon rangi bilan toʻldirish"
+msgstr "Orqa fon rangi bilan töldiriş"
 
 #: widgets/toolbars/options/kpToolWidgetFillStyle.cpp:93
 #, kde-format
 msgid "Fill with Foreground Color"
-msgstr "Oldin fon rangi bilan toʻldirish"
+msgstr "Old fon rangi bilan töldiriş"
 
 #: widgets/toolbars/options/kpToolWidgetOpaqueOrTransparent.cpp:20
 #, kde-format
 msgid "Opaque"
-msgstr ""
-
-#, fuzzy
-#~| msgid "%1 x %2"
-#~ msgctxt "Horizontal DPI 'x' Vertical DPI"
-#~ msgid " x "
-#~ msgstr "%1 x %2"
-
-#~ msgid "x"
-#~ msgstr "x"
-
-#~ msgid "%"
-#~ msgstr "%"
-
-#~ msgid "%1,%2"
-#~ msgstr "%1,%2"
-
-#~ msgctxt "<Tool Name> (<Single Accel Key>)"
-#~ msgid "%1 (%2)"
-#~ msgstr "%1 (%2)"
-
-#~ msgid ""
-#~ "A document called \"%1\" already exists.\n"
-#~ "Do you want to overwrite it?"
-#~ msgstr ""
-#~ "'%1' nomli hujjat allaqachon mavjud.\n"
-#~ "Uni almashtirishni istaysizmi?"
-
-#, fuzzy
-#~| msgid ""
-#~| "A document called \"%1\" already exists.\n"
-#~| "Do you want to overwrite it?"
-#~ msgid ""
-#~ "A color palette called \"%1\" already exists.\n"
-#~ "Do you want to overwrite it?"
-#~ msgstr ""
-#~ "'%1' nomli hujjat allaqachon mavjud.\n"
-#~ "Uni almashtirishni istaysizmi?"
-
-#~ msgid "None"
-#~ msgstr "Yoʻq"
-
-#~ msgid "Overwrite"
-#~ msgstr "Almashtirish"
-
-#~ msgid "Could not open \"%1\" - unknown mimetype."
-#~ msgstr "'%1' faylini ochib boʻlmadi - nomaʼlum MIME-turi."
-
-#~ msgid "Set as Wa&llpaper (Centered)"
-#~ msgstr "Ish stoliga qoʻyish (&markazda)"
-
-#~ msgid "Set as Wallpaper (&Tiled)"
-#~ msgstr "Ish stoliga qoʻyish (&kafel)"
-
-#~ msgid ""
-#~ "Before this image can be set as the wallpaper, you must save it as a "
-#~ "local file.\n"
-#~ "Do you want to save it?"
-#~ msgstr ""
-#~ "Rasmni ish stoliga qoʻyishdan oldin uni saqlash kerak.\n"
-#~ "Uni saqlashni istaysizmi?"
-
-#~ msgid ""
-#~ "Before this image can be set as the wallpaper, you must save it.\n"
-#~ "Do you want to save it?"
-#~ msgstr ""
-#~ "Rasmni ish stoliga qoʻyishdan oldin uni saqlash kerak.\n"
-#~ "Uni saqlashni istaysizmi?"
-
-#~ msgid "Could not change wallpaper."
-#~ msgstr "Rasmni ish stoliga qoʻyib boʻlmadi."
-
-#~ msgid "..."
-#~ msgstr "Tanlash"
-
-#~ msgid "Selection: Transparency"
-#~ msgstr "Tanlangan: Shaffoflik"
-
-#~ msgid "Hide &Path"
-#~ msgstr "Yoʻlni &bekitish"
-
-#~ msgid "Hide &Grid"
-#~ msgstr "Toʻrni &bekitish"
-
-#~ msgid "Hide T&humbnail"
-#~ msgstr "Miniatyurani be&kitish"
-
-#, fuzzy
-#~| msgid "Reduce Colors"
-#~ msgid "Reload Colors"
-#~ msgstr "Ranglarni kamaytirish"
-
-#, fuzzy
-#~| msgid "Paste &From File..."
-#~ msgid "Use File..."
-#~ msgstr "Fay&ldan qoʻyish"
-
-#~ msgid "Maintainer"
-#~ msgstr "Taʼminlovchi"
-
-#, fuzzy
-#~| msgid "Circle"
-#~ msgid "Michele"
-#~ msgstr "Aylana"
-
-#, fuzzy
-#~ msgid "Rotate 90 Degrees Counterclockwise"
-#~ msgstr "Soat &koʻrsatgichiga qarshi"
-
-#~ msgid "%1 bytes"
-#~ msgstr "%1 bayt"
-
-#~ msgid "%1 bytes (%2%)"
-#~ msgstr "%1 bayt (%2%)"
-
-#~ msgid "%1 B"
-#~ msgstr "%1 B"
-
-#~ msgid "%1 B (%2%)"
-#~ msgstr "%1 B (%2%)"
-
-#~ msgid "%1 B (approx. %2%)"
-#~ msgstr "%1 B (tahmin. %2%)"
-
-#~ msgid "%1B"
-#~ msgstr "%1 B"
-
-#~ msgid "%1B (%2%)"
-#~ msgstr "%1B (%2%)"
-
-#~ msgid "%1B (approx. %2%)"
-#~ msgstr "%1 B (tahmin. %2%)"
+msgstr "Noş Favqulodda / Xira"
