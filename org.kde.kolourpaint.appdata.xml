@@ -50,6 +50,7 @@
   <name xml:lang="tok">ilo KolourPaint</name>
   <name xml:lang="tr">KolourPaint</name>
   <name xml:lang="uk">KolourPaint</name>
+  <name xml:lang="uz">KolourPaint</name>
   <name xml:lang="zh-CN">KolourPaint 画图工具</name>
   <name xml:lang="zh-TW">KolourPaint</name>
   <summary>Paint Program</summary>
@@ -96,6 +97,7 @@
   <summary xml:lang="tr">Resim yapma programı</summary>
   <summary xml:lang="ug">سىزىش پىروگراممىسى</summary>
   <summary xml:lang="uk">Програма для малювання</summary>
+  <summary xml:lang="uz">Rasm çiziş dasturi</summary>
   <summary xml:lang="zh-CN">画图程序</summary>
   <summary xml:lang="zh-TW">繪圖程式</summary>
   <description>
@@ -132,6 +134,7 @@
     <p xml:lang="sv">KolourPaint är ett enkelt ritprogram för att snabbt skapa punktavbildningar. Det är användbart som förbättringsverktyg och för enkla bildredigeringsuppgifter.</p>
     <p xml:lang="tr">KolourPaint, tez raster görseller oluşturabileceğiniz basit bir boyama programıdır. Bir rötuş aracı ve basit görsel düzenleme görevleri için kullanışlıdır.</p>
     <p xml:lang="uk">KolourPaint — проста програма для малювання, за допомогою якої можна швидко створювати растрові зображення. Ця програма може бути корисною для виконання простих завдань з редагування зображень.</p>
+    <p xml:lang="uz">KolourPaint — rastrli rasmlarni tez yaratiş uçun oddiy rasm çiziş dasturi. U rasmni tuzatiş va oddiy tahrirlaş vazifalari uçun qulay.</p>
     <p xml:lang="zh-CN">KolourPaint 是一款简易画图程序，能够快速绘制栅格图像。您也可以将它用作简易修图工具。</p>
     <p xml:lang="zh-TW">KolourPaint 是一套類似小畫家的簡易繪圖程式。它適合拿來進行簡單的修飾與影像編輯。</p>
     <p>Features:</p>
@@ -179,6 +182,7 @@
     <p xml:lang="tr">Özellikler:</p>
     <p xml:lang="ug">ئىقتىدار:</p>
     <p xml:lang="uk">Можливості:</p>
+    <p xml:lang="uz">Xususiyatlari:</p>
     <p xml:lang="zh-CN">功能：</p>
     <p xml:lang="zh-TW">功能：</p>
     <ul>
@@ -224,6 +228,7 @@
       <li xml:lang="tok">ona li ken sitelen e ni: linja, sike, leko en sijelo ante</li>
       <li xml:lang="tr">Çeşitli şekiller, çizgiler, dörtgenler, yuvarlatılmış dörtgenler, ovaller ve çokgenler desteği</li>
       <li xml:lang="uk">Підтримка малювання різноманітних форм: прямих, прямокутників, прямокутників із заокругленими кутами, овалів та багатокутників.</li>
+      <li xml:lang="uz">Turli şakllarni çizişni qöllab-quvvatlaş — çiziqlar, töğri törtburçaklar, yumaloqlangan törtburçaklar, ovallar va köpburçaklar</li>
       <li xml:lang="zh-CN">能够绘制各种几何图形 - 直线、矩形、圆角矩形、椭圆和多边形等</li>
       <li xml:lang="zh-TW">支援繪出不同的形狀 -- 線條、矩形、圓角矩形、橢圓與多邊形等</li>
       <li>Curves, lines and text</li>
@@ -269,6 +274,7 @@
       <li xml:lang="tok">ona li ken sitelen e linja sike</li>
       <li xml:lang="tr">Eğriler, çizgiler ve metin</li>
       <li xml:lang="uk">Можливість малювання кривих, прямих та тексту.</li>
+      <li xml:lang="uz">Egriliklar, çiziqlar va matn</li>
       <li xml:lang="zh-CN">曲线、直线和文本</li>
       <li xml:lang="zh-TW">曲線、線條與文字</li>
       <li>Color picker</li>
@@ -304,6 +310,7 @@
       <li xml:lang="sv">Färgväljare</li>
       <li xml:lang="tr">Renk seçicisi</li>
       <li xml:lang="uk">Піпетка</li>
+      <li xml:lang="uz">Rang tanlagiç</li>
       <li xml:lang="zh-CN">拾色器</li>
       <li xml:lang="zh-TW">取色工具</li>
       <li>Selections</li>
@@ -349,6 +356,7 @@
       <li xml:lang="tok">wile sitelen</li>
       <li xml:lang="tr">Seçimler</li>
       <li xml:lang="uk">Можливість позначення ділянок зображення.</li>
+      <li xml:lang="uz">Tanlovlar</li>
       <li xml:lang="zh-CN">选区</li>
       <li xml:lang="zh-TW">選取區</li>
       <li>Rotation, monochrome and other advanced effects</li>
@@ -392,6 +400,7 @@
       <li xml:lang="sv">Rotation, svartvitt och andra avancerade effekter</li>
       <li xml:lang="tr">Döndürme, tek renkli resim ve diğer gelişmiş efektler</li>
       <li xml:lang="uk">Можливість обертання частин зображення, перетворення зображення на чорно-біле, різноманітні ефекти перетворення зображення.</li>
+      <li xml:lang="uz">Buriş, monoxrom va boşqa ilğor effektlar</li>
       <li xml:lang="zh-CN">旋转、纯黑白和其他高级效果</li>
       <li xml:lang="zh-TW">旋轉、單色與其他進階效果</li>
     </ul>
@@ -441,6 +450,7 @@
       <caption xml:lang="tok">sitelen lon ilo KolourPaint</caption>
       <caption xml:lang="tr">KolourPaint’te boyama</caption>
       <caption xml:lang="uk">Малювання у KolourPaint</caption>
+      <caption xml:lang="uz">KolourPaint'da rasm çiziş</caption>
       <caption xml:lang="zh-CN">使用 KolourPaint 绘画</caption>
       <caption xml:lang="zh-TW">在 KolourPaint 繪圖</caption>
       <image>https://kde.org/images/screenshots/kolourpaint.png</image>
