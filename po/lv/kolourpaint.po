@@ -8,13 +8,14 @@
 # Viesturs Zariņš <viesturs.zarins@mii.lu.lv>, 2009.
 # Einars Sprugis <einars8@gmail.com>, 2011.
 # SPDX-FileCopyrightText: 2024, 2025 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kolourpaint\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-07-03 00:43+0000\n"
-"PO-Revision-Date: 2025-03-22 09:24+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-13 10:32+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -79,7 +80,7 @@ msgstr "Placināt"
 #: commands/imagelib/effects/kpEffectGrayscaleCommand.cpp:17
 #, kde-format
 msgid "Reduce to Grayscale"
-msgstr "Pārveidot uz pelēktoņu"
+msgstr "Pārveidot uz pelēktoņiem"
 
 #: commands/imagelib/effects/kpEffectHSVCommand.cpp:15
 #: dialogs/imagelib/effects/kpEffectsDialog.cpp:84
@@ -204,7 +205,7 @@ msgstr "A&tatsaukt: %1"
 #: commands/kpCommandHistoryBase.cpp:384
 #, kde-format
 msgid "&Redo"
-msgstr "&Atatsaukt"
+msgstr "&Atkārtot"
 
 #: commands/kpCommandHistoryBase.cpp:392
 #, kde-format
@@ -219,12 +220,12 @@ msgstr "Atsaukt"
 #: commands/kpCommandHistoryBase.cpp:400
 #, kde-format
 msgid "Redo: %1"
-msgstr "Atatsaukt: %1"
+msgstr "Atkārtot: %1"
 
 #: commands/kpCommandHistoryBase.cpp:400 commands/kpCommandHistoryBase.cpp:572
 #, kde-format
 msgid "Redo"
-msgstr "Atatsaukt"
+msgstr "Atkārtot"
 
 #: commands/kpCommandHistoryBase.cpp:519
 #, kde-format
@@ -327,16 +328,16 @@ msgid ""
 "the format you save in does not support them, they will not be saved.</p></"
 "qt>"
 msgstr ""
-"<qt><p><b>Punkti uz collu</b> (DPI) norāda pikseļu skaitu, ko izdrukāt, "
-"vienā collā (2,54 cm).</p><p>Jo augstāks ir attēla DPI, jo mazāks būs "
-"izdrukātais attēls. Ņemiet vērā ka jūsu drukas ierīce var nespēt nodrošināt "
-"augstas kvalitātes druku, ja palielināsiet šo vērtību uz vairāk par 300 vai "
-"600 DPI, atkarībā no drukas ierīces.</p><p>Ja vēlaties izdrukāt attēlu tādā "
-"izmērā, kādā tas ir redzams ekrānā, attēla DPI norādiet tādu pašu, kāds ir "
-"ekrānam.</p><p>Ja kāda no DPI vērtībām ir <b>Nenorādīts</b>, attēls arī tiks "
-"izdrukāts tādā pašā izmērā, kāds tas ir ekrānā.</p><p>Ne visi attēlu formāti "
-"atbalsta DPI vērtības. Ja jūsu lietotais formāts tās neatbalsta, šeit "
-"norādītā vērtība netiks saglabāta.</p></qt>"
+"<qt><p><b>Punkti uz collu</b> (DPI) norāda pikseļu skaitu, ko izdrukāt vienā "
+"collā (2,54 cm).</p><p>Jo augstāks ir attēla DPI, jo mazāks būs izdrukātais "
+"attēls. Ņemiet vērā, ka jūsu drukas ierīce var nespēt nodrošināt augstas "
+"kvalitātes druku, ja palielināsiet šo vērtību uz vairāk par 300 vai 600 DPI, "
+"atkarībā no drukas ierīces.</p><p>Ja vēlaties izdrukāt attēlu tādā izmērā, "
+"kādā tas ir redzams ekrānā, attēla DPI norādiet tādu pašu, kāds ir ekrānam.</"
+"p><p>Ja kāda no DPI vērtībām ir <b>Nenorādīts</b>, attēls arī tiks izdrukāts "
+"tādā pašā izmērā, kāds tas ir ekrānā.</p><p>Ne visi attēlu formāti atbalsta "
+"DPI vērtības. Ja jūsu lietotais formāts tās neatbalsta, šeit norādītā "
+"vērtība netiks saglabāta.</p></qt>"
 
 #: dialogs/imagelib/kpDocumentMetaInfoDialog.cpp:165
 #, kde-format
@@ -351,7 +352,7 @@ msgid ""
 "<b>Offset</b> feature. If the format you save in does not support it, the "
 "values specified here will not be saved.</p></qt>"
 msgstr ""
-"<qt><p><b>Nobīde</b> ir relatīvā pozīcija, kas norāda kā attēls būtu "
+"<qt><p><b>Nobīde</b> ir relatīvā pozīcija, kas norāda, kā attēls būtu "
 "jānovieto attiecībā pret citiem attēliem.</p><p>Ne visi attēlu formāti "
 "atbalsta <b>nobīdes</b> vērtību. Ja jūsu lietotais formāts to neatbalsta, "
 "šeit norādītā vērtība netiks saglabāta.</p></qt>"
@@ -500,9 +501,9 @@ msgid ""
 msgstr ""
 "<qt><ul><li><b>Izmēra mainīšana</b>: attēla izmēru programma palielinās, "
 "izveidojot tukšu zonu attēla labajā pusē un/vai apakšā (aizpildot to ar fona "
-"krāsu), vai samazināts, nogriežot nost no labās puses un/vai apakšas.</"
+"krāsu), vai samazinās, nogriežot nost no labās puses un/vai apakšas.</"
 "li><li><b>Mērogošana</b>: attēlu programma palielinās, dublējot pikseļus, "
-"vai saspiests, pikseļus izmetot.</li><li><b>Gluda mērogošana</b>: notiek tas "
+"vai saspiedīs, pikseļus izmetot.</li><li><b>Gluda mērogošana</b>: notiek tas "
 "pats, kas <i>mērogošanas</i> gadījumā, bet sapludina kaimiņu pikseļus un "
 "izveido gludāku attēlu.</li></ul></qt>"
 
@@ -560,7 +561,7 @@ msgstr "%v %"
 #: dialogs/imagelib/transforms/kpTransformResizeScaleDialog.cpp:278
 #, kde-format
 msgid "Keep &aspect ratio"
-msgstr "Saglabāt &attiecību"
+msgstr "Saglabāt &malu attiecību"
 
 #: dialogs/imagelib/transforms/kpTransformResizeScaleDialog.cpp:639
 #, kde-format
@@ -640,9 +641,9 @@ msgid ""
 "resource problems.</p><p>Are you sure you want to scale the selection?</p></"
 "qt>"
 msgstr ""
-"<qt><p>Iezīmētā laika mērogošana uz %1×%2 var aizņemt daudz atmiņas. Tas var "
-"padarīt sistēmu lēnu un radīt resursu problēmas citām programmām.</p><p>Vai "
-"tiešām vēlaties turpināt?</p></qt>"
+"<qt><p>Iezīmētā laukuma mērogošana uz %1×%2 var aizņemt daudz atmiņas. Tas "
+"var padarīt sistēmu lēnu un radīt resursu problēmas citām programmām.</"
+"p><p>Vai tiešām vēlaties turpināt?</p></qt>"
 
 #: dialogs/imagelib/transforms/kpTransformResizeScaleDialog.cpp:688
 #, kde-format
@@ -1037,7 +1038,7 @@ msgid ""
 "KolourPaint cannot remove the selection's internal border as it could not be "
 "located."
 msgstr ""
-"„KolourPaint“ nevar noņemt iezīmētā iekšējo robežo, jo to neizdevās atrast."
+"„KolourPaint“ nevar noņemt iezīmētā iekšējo robežu, jo to neizdevās atrast."
 
 #: imagelib/transforms/kpTransformAutoCrop.cpp:520
 #, kde-format
@@ -1057,13 +1058,13 @@ msgstr ""
 #, kde-format
 msgctxt "@title:window"
 msgid "Cannot Autocrop"
-msgstr "Neizdevās automātiski kadret"
+msgstr "Nevar automātiski kadrēt"
 
 #: imagelib/transforms/kpTransformCrop.cpp:43
 #: imagelib/transforms/kpTransformCrop.cpp:45
 #, kde-format
 msgid "Set as Image"
-msgstr "Uzlikt kā attēlu"
+msgstr "Iestatīt kā attēlu"
 
 #: imagelib/transforms/kpTransformCrop_ImageSelection.cpp:201
 #: mainWindow/kpMainWindow_Edit.cpp:312 mainWindow/kpMainWindow_Image.cpp:282
@@ -1175,7 +1176,7 @@ msgstr "Christoph Feck"
 #: kolourpaint.cpp:60
 #, kde-format
 msgid "KF 5 Porting"
-msgstr "KDE 5 portēšana"
+msgstr "KF 5 portēšana"
 
 #: kolourpaint.cpp:62
 #, kde-format
@@ -1186,17 +1187,17 @@ msgstr "Paldies daudziem citiem, kas palīdzēja tapt šai programmai."
 #: kolourpaint.cpp:68
 #, kde-format
 msgid "Image files to open, optionally"
-msgstr "Atveramā attēla datne (nav obligāti)"
+msgstr "Atveramās attēlu datnes (neobligāti)"
 
 #: kolourpaint.cpp:71
 #, kde-format
 msgid "List all readable image MIME types"
-msgstr "Uzskaitīt visus lasāmos MIMTE tipus"
+msgstr "Uzskaitīt visus lasāmos attēlu MIME tipus"
 
 #: kolourpaint.cpp:72
 #, kde-format
 msgid "Start with new image using given size"
-msgstr "Sākt ar attēlu, izmantojot doto izmēru"
+msgstr "Sākt ar jaunu attēlu ar norādīto izmēru"
 
 #: kolourpaint.cpp:72
 #, kde-format
@@ -1265,7 +1266,7 @@ msgstr "Izmēra mainīšana: atlaidiet visas peles pogas."
 #: kpViewScrollableContainer.cpp:199
 #, kde-format
 msgid "Resize Image: Right click to cancel."
-msgstr "Izmēra mainīšana: labais klikšķis, lai atceltu."
+msgstr "Izmēra mainīšana: noklikšķiniet ar labo pogu, lai atceltu."
 
 #: layers/selections/text/kpTextSelection.cpp:106
 #: tools/selection/text/kpToolText.cpp:34
@@ -1379,7 +1380,7 @@ msgid ""
 "The default color palette has been modified.\n"
 "Do you want to save it to a file?"
 msgstr ""
-"Noklusētā krāsu palete ir mainīta.\n"
+"Noklusējuma krāsu palete ir mainīta.\n"
 "Vai vēlaties to saglabāt datnē?"
 
 #: mainWindow/kpMainWindow_Colors.cpp:293
@@ -1425,7 +1426,7 @@ msgid ""
 "Reloading will lose all changes.\n"
 "Are you sure?"
 msgstr ""
-"Noklusētā krāsu palete ir mainīta.\n"
+"Noklusējuma krāsu palete ir mainīta.\n"
 "Pārlādēšana atcels visas izmaiņas.\n"
 "Vai vēlaties turpināt?"
 
@@ -1498,7 +1499,7 @@ msgstr "Teksts: pabeigt"
 #: mainWindow/kpMainWindow_Edit.cpp:642
 #, kde-format
 msgid "Selection: Deselect"
-msgstr "Iezīmētais: Noņemt iezīmējumu"
+msgstr "Iezīmētais: noņemt iezīmējumu"
 
 #: mainWindow/kpMainWindow_Edit.cpp:713
 #, kde-format
@@ -1545,7 +1546,7 @@ msgstr "Skenēt..."
 #: mainWindow/kpMainWindow_File.cpp:102
 #, kde-format
 msgid "Acquire Screenshot"
-msgstr "Ekrānattēlu iegūšana"
+msgstr "Iegūt ekrānattēlu"
 
 #: mainWindow/kpMainWindow_File.cpp:106
 #, kde-format
@@ -1560,7 +1561,7 @@ msgstr "Pārlā&dēt"
 #: mainWindow/kpMainWindow_File.cpp:411
 #, kde-format
 msgid "All Supported Files (%1)"
-msgstr "Visas atbalstītās datne (%1)"
+msgstr "Visas atbalstītās datnes (%1)"
 
 #: mainWindow/kpMainWindow_File.cpp:436
 #, kde-format
@@ -1571,7 +1572,7 @@ msgstr "Atvērt attēlu"
 #: mainWindow/kpMainWindow_File.cpp:495
 #, kde-format
 msgid "Failed to open scanning dialog."
-msgstr "Neizdevās atvērt skenēšanas lodziņu."
+msgstr "Neizdevās atvērt skenēšanas dialoglodziņu."
 
 #: mainWindow/kpMainWindow_File.cpp:495
 #, kde-format
@@ -1673,7 +1674,7 @@ msgstr "&Mainīt izmēru / mērogot..."
 #: mainWindow/kpMainWindow_Image.cpp:100
 #, kde-format
 msgid "Se&t as Image (Crop)"
-msgstr "Uzlik&t par attēlu (kadrēt)"
+msgstr "Iestatī&t kā attēlu (kadrēt)"
 
 #: mainWindow/kpMainWindow_Image.cpp:110
 #, kde-format
@@ -1693,12 +1694,12 @@ msgstr "Pag&riezt..."
 #: mainWindow/kpMainWindow_Image.cpp:126
 #, kde-format
 msgid "Rotate &Left"
-msgstr "Griezt pa &kreisi"
+msgstr "Pagriezt pa &kreisi"
 
 #: mainWindow/kpMainWindow_Image.cpp:132
 #, kde-format
 msgid "Rotate Righ&t"
-msgstr "Griezt pa &labi"
+msgstr "Pagriezt pa &labi"
 
 #: mainWindow/kpMainWindow_Image.cpp:138
 #, kde-format
@@ -1713,7 +1714,7 @@ msgstr "Pārveidot uz mel&nbaltu (tonēts)"
 #: mainWindow/kpMainWindow_Image.cpp:147
 #, kde-format
 msgid "Reduce to &Grayscale"
-msgstr "Pārveidot uz &pelēktoņu"
+msgstr "Pārveidot uz &pelēktoņiem"
 
 #: mainWindow/kpMainWindow_Image.cpp:151
 #, kde-format
@@ -1759,7 +1760,7 @@ msgstr "&Rādīt ceļu"
 #: mainWindow/kpMainWindow_Settings.cpp:46
 #, kde-format
 msgid "Draw Anti-Aliased"
-msgstr "Zīmēt ar kropļojumnovērsi"
+msgstr "Zīmēt ar nogludināšanu"
 
 #: mainWindow/kpMainWindow_StatusBar.cpp:69
 #: mainWindow/kpMainWindow_StatusBar.cpp:155
@@ -1852,7 +1853,7 @@ msgstr "Zīmēt ar krāsu līdzību..."
 #: mainWindow/kpMainWindow_Tools.cpp:150
 #, kde-format
 msgid "Tool Box"
-msgstr "Rīku kaste"
+msgstr "Rīkkopa"
 
 #: mainWindow/kpMainWindow_View.cpp:41
 #, kde-format
@@ -1918,7 +1919,7 @@ msgstr "Aizstāj priekšplāna krāsas pikseļus ar fona krāsu"
 #: tools/flow/kpToolColorEraser.cpp:93
 #, kde-format
 msgid "Click or drag to erase pixels of the foreground color."
-msgstr "Nospiediet un velciet, lai dzēstu priekšplāna krāsas pikseļus."
+msgstr "Noklikšķiniet vai velciet, lai dzēstu priekšplāna krāsas pikseļus."
 
 #: tools/flow/kpToolEraser.cpp:21
 #, kde-format
@@ -1933,7 +1934,7 @@ msgstr "Ļauj izdzēst kļūdas"
 #: tools/flow/kpToolEraser.cpp:42
 #, kde-format
 msgid "Click or drag to erase."
-msgstr "Nospiediet un velciet, lai dzēstu."
+msgstr "Noklikšķiniet vai velciet, lai dzēstu."
 
 #: tools/flow/kpToolFlowBase.cpp:252 tools/kpToolColorPicker.cpp:78
 #: tools/kpToolFloodFill.cpp:119 tools/kpToolZoom.cpp:176
@@ -1968,17 +1969,17 @@ msgstr "Pūš grafiti"
 #: tools/flow/kpToolSpraycan.cpp:48
 #, kde-format
 msgid "Click or drag to spray graffiti."
-msgstr "Nospiediet un velciet, lai pūstu grafiti."
+msgstr "Noklikšķiniet vai velciet, lai pūstu grafiti."
 
 #: tools/kpTool_UserNotifications.cpp:22
 #, kde-format
 msgid "Right click to cancel."
-msgstr "Atceliet ar labo klikšķi"
+msgstr "Lai atceltu, noklikšķiniet ar labo pogu."
 
 #: tools/kpTool_UserNotifications.cpp:25
 #, kde-format
 msgid "Left click to cancel."
-msgstr "Atceliet ar kreiso klikšķi"
+msgstr "Lai atceltu, noklikšķiniet ar kreiso pogu."
 
 #: tools/kpTool_UserNotifications.cpp:54
 #, kde-format
@@ -1988,7 +1989,7 @@ msgstr "%1: "
 #: tools/kpToolColorPicker.cpp:23
 #, kde-format
 msgid "Lets you select a color from the image"
-msgstr "Ļauj atlasītu krāsu no attēla"
+msgstr "Ļauj atlasīt krāsu no attēla"
 
 #: tools/kpToolColorPicker.cpp:42
 #, kde-format
@@ -2008,7 +2009,7 @@ msgstr "Spiediet, lai aizkrāsotu reģionu."
 #: tools/kpToolZoom.cpp:51
 #, kde-format
 msgid "Zoom"
-msgstr "Tuvinājums"
+msgstr "Tālummaiņa"
 
 #: tools/kpToolZoom.cpp:51
 #, kde-format
@@ -2021,8 +2022,8 @@ msgctxt "@info"
 msgid ""
 "Click to zoom in. Right-click to zoom out. Drag to zoom into a specific area."
 msgstr ""
-"Klikšķiniet, lai tuvinātu. Veiciet labo klikšķi, lai tālinātu. Velciet, lai "
-"mērogotu noteiktā reģionā."
+"Noklikšķiniet, lai tuvinātu. Noklikšķiniet ar labo pogu, lai tālinātu. "
+"Velciet, lai tuvinātu noteiktu apgabalu."
 
 #: tools/polygonal/kpToolCurve.cpp:74
 #, kde-format
@@ -2081,7 +2082,7 @@ msgstr "Zīmē līnijas"
 #: tools/rectangular/kpToolRectangularBase.cpp:94
 #, kde-format
 msgid "Drag to draw."
-msgstr "Velciet lai zīmētu."
+msgstr "Velciet, lai zīmētu."
 
 #: tools/polygonal/kpToolPolygon.cpp:63
 #, kde-format
@@ -2102,8 +2103,8 @@ msgstr "Velciet, lai uzzīmētu pirmo līniju."
 #, kde-format
 msgid "Left drag another line or right click to finish."
 msgstr ""
-"Velciet ar peles kreiso pogu, lai zīmētu vēl vienu līniju,vai spiediet peles "
-"labo pogu, lai pabeigtu."
+"Velciet ar peles kreiso pogu, lai zīmētu vēl vienu līniju, vai spiediet "
+"peles labo pogu, lai pabeigtu."
 
 #: tools/polygonal/kpToolPolygon.cpp:139 tools/polygonal/kpToolPolyline.cpp:83
 #, kde-format
@@ -2155,7 +2156,7 @@ msgstr "Zīmē taisnstūrus un kvadrātus ar apaļiem stūriem"
 #: tools/selection/image/kpAbstractImageSelectionTool.cpp:61
 #, kde-format
 msgid "Left drag to create selection."
-msgstr "Velciet ar peles kreiso pogu, lai iezīmētu"
+msgstr "Velciet ar peles kreiso pogu, lai iezīmētu."
 
 #: tools/selection/image/kpAbstractImageSelectionTool.cpp:69
 #, kde-format
@@ -2165,7 +2166,7 @@ msgstr "Velciet ar peles kreiso pogu, lai pārvietotu iezīmēto."
 #: tools/selection/image/kpAbstractImageSelectionTool.cpp:77
 #, kde-format
 msgid "Left drag to scale selection."
-msgstr "Velciet ar peles kreiso pogu, lai mērogotu iezīmēto"
+msgstr "Velciet ar peles kreiso pogu, lai mērogotu iezīmēto."
 
 #: tools/selection/image/kpAbstractImageSelectionTool_Transparency.cpp:129
 #, kde-format
@@ -2180,7 +2181,7 @@ msgstr "Iezīmētais: caurspīdīgs"
 #: tools/selection/image/kpAbstractImageSelectionTool_Transparency.cpp:148
 #, kde-format
 msgid "Selection: Transparency Color"
-msgstr "Iezīmētais: caurspīdīgā krāsa"
+msgstr "Iezīmētais: caurspīdīguma krāsa"
 
 #: tools/selection/image/kpAbstractImageSelectionTool_Transparency.cpp:167
 #, kde-format
@@ -2215,7 +2216,7 @@ msgstr "Iezīmēšana (taisnstūris)"
 #: tools/selection/image/kpToolRectSelection.cpp:20
 #, kde-format
 msgid "Makes a rectangular selection"
-msgstr "Ļauj iezīmēt taisnstūraina formas laukumu"
+msgstr "Ļauj iezīmēt taisnstūra formas laukumu"
 
 #: tools/selection/kpAbstractSelectionTool_Move.cpp:279
 #, kde-format
@@ -2225,7 +2226,7 @@ msgstr "Iezīmētais: pārvietot"
 #: tools/selection/kpAbstractSelectionTool_Move.cpp:301
 #, kde-format
 msgid "%1: Smear"
-msgstr "%1: Smērējums"
+msgstr "%1: smērējums"
 
 #: tools/selection/text/kpToolText.cpp:34
 #, kde-format
@@ -2260,7 +2261,7 @@ msgstr "Velciet ar peles kreiso pogu, lai izveidotu tekstlodziņu."
 #: tools/selection/text/kpToolText_Move.cpp:20
 #, kde-format
 msgid "Left drag to move text box."
-msgstr "Velciet ar peles kreiso pogu, lai pārvietotu tekstlodziņu"
+msgstr "Velciet ar peles kreiso pogu, lai pārvietotu tekstlodziņu."
 
 #: tools/selection/text/kpToolText_Move.cpp:37
 #, kde-format
@@ -2295,7 +2296,7 @@ msgstr "Teksts: samainīt krāsas"
 #: tools/selection/text/kpToolText_TextStyle.cpp:119
 #, kde-format
 msgid "Text: Foreground Color"
-msgstr "Teksts: teksta krāsa"
+msgstr "Teksts: priekšplāna krāsa"
 
 #: tools/selection/text/kpToolText_TextStyle.cpp:138
 #, kde-format
@@ -2376,18 +2377,18 @@ msgstr ""
 "krāsas iezīmētajā apgabalā, kas ir <i>līdzīgas</i> fona krāsai, tiks "
 "padarītas caurspīdīgas.</li><li><b>Aizkrāsošanu</b>: rajoni, kas ir "
 "<i>līdzīgā</i>, bet ne vienādā krāsā — augstāka vērtība aizpildīs vairāk "
-"pikseļu nekā zemāka.</li><li><b>Krāsu dzēšgumija</b>: visas krāsas, kas ir "
+"pikseļu nekā zemāka.</li><li><b>Krāsu dzēšgumiju</b>: visas krāsas, kas ir "
 "<i>līdzīgas</i> priekšplāna krāsai, tiks aizstātas ar fona krāsu.</"
-"li><li><b>Automātiskā kadrēšana</b> un <b>iekšējās robežas noņemšana</b>: "
+"li><li><b>Automātisko kadrēšanu</b> un <b>iekšējās robežas noņemšanu</b>: "
 "robežām ar <i>līdzīgas</i>, bet ne vienādas krāsas pikseļiem — augstāka "
-"vērtība palielina iespēju ka tiks kadrēta visa robeža.</li></ul><p>Augstākas "
-"vērtības atzīs vairāk krāsu par pietiekami <i>līdzīgām</i> lai tās uzskatītu "
-"par vienādām. Līdz ar to būtu vēlams palielināt vērtību, ja minētās darbības "
-"neņem vērā pikseļus, kuri jūsuprāt ir gana līdzīgi.</p><p>Bet, ja tas "
-"izraisa pārāk lielu efektu un sāk mainīt pikseļus, kuri, jūsuprāt, nav "
-"līdzīgi (piemēram, ja <b>aizkrāsošana</b> maina pārāk daudz pikseļu), jums "
-"vajadzētu samazināt šo vērtību.</p><p>Lai konfigurētu, nospiediet uz kuba.</"
-"p></qt>"
+"vērtība palielina iespēju, ka tiks kadrēta visa robeža.</li></"
+"ul><p>Augstākas vērtības atzīs vairāk krāsu par pietiekami <i>līdzīgām</i>, "
+"lai tās uzskatītu par vienādām. Līdz ar to būtu vēlams palielināt vērtību, "
+"ja minētās darbības neņem vērā pikseļus, kuri, jūsuprāt, ir gana līdzīgi.</"
+"p><p>Bet, ja tas izraisa pārāk lielu efektu un sāk mainīt pikseļus, kuri, "
+"jūsuprāt, nav līdzīgi (piemēram, ja <b>aizkrāsošana</b> maina pārāk daudz "
+"pikseļu), jums vajadzētu samazināt šo vērtību.</p><p>Lai konfigurētu, "
+"noklikšķiniet uz kuba.</p></qt>"
 
 #: widgets/colorSimilarity/kpColorSimilarityHolder.cpp:93
 #, kde-format
@@ -2423,17 +2424,17 @@ msgstr ""
 "krāsas iezīmētajā apgabalā, kas ir <i>līdzīgas</i> fona krāsai, tiks "
 "padarītas caurspīdīgas.</li><li><b>Aizkrāsošanu</b>: rajoni, kas ir "
 "<i>līdzīgā</i>, bet ne vienādā krāsā — augstāka vērtība aizpildīs vairāk "
-"pikseļu nekā zemāka.</li><li><b>Krāsu dzēšgumija</b>: visas krāsas, kas ir "
+"pikseļu nekā zemāka.</li><li><b>Krāsu dzēšgumiju</b>: visas krāsas, kas ir "
 "<i>līdzīgas</i> priekšplāna krāsai, tiks aizstātas ar fona krāsu.</"
-"li><li><b>Automātiskā kadrēšana</b> un <b>iekšējās robežas noņemšana</b>: "
+"li><li><b>Automātisko kadrēšanu</b> un <b>iekšējās robežas noņemšanu</b>: "
 "robežām ar <i>līdzīgas</i>, bet ne vienādas krāsas pikseļiem — augstāka "
-"vērtība palielina iespēju ka tiks kadrēta visa robeža.</li></ul><p>Augstākas "
-"vērtības atzīs vairāk krāsu par pietiekami <i>līdzīgām</i> lai tās uzskatītu "
-"par vienādām. Līdz ar to būtu vēlams palielināt vērtību, ja minētās darbības "
-"neņem vērā pikseļus, kuri jūsuprāt ir gana līdzīgi.</p><p>Bet, ja tas "
-"izraisa pārāk lielu efektu un sāk mainīt pikseļus, kuri, jūsuprāt, nav "
-"līdzīgi (piemēram, ja <b>aizkrāsošana</b> maina pārāk daudz pikseļu), jums "
-"vajadzētu samazināt šo vērtību.</p></qt>"
+"vērtība palielina iespēju, ka tiks kadrēta visa robeža.</li></"
+"ul><p>Augstākas vērtības atzīs vairāk krāsu par pietiekami <i>līdzīgām</i>, "
+"lai tās uzskatītu par vienādām. Līdz ar to būtu vēlams palielināt vērtību, "
+"ja minētās darbības neņem vērā pikseļus, kuri, jūsuprāt, ir gana līdzīgi.</"
+"p><p>Bet, ja tas izraisa pārāk lielu efektu un sāk mainīt pikseļus, kuri, "
+"jūsuprāt, nav līdzīgi (piemēram, ja <b>aizkrāsošana</b> maina pārāk daudz "
+"pikseļu), jums vajadzētu samazināt šo vērtību.</p></qt>"
 
 #: widgets/colorSimilarity/kpColorSimilarityToolBarItem.cpp:199
 #, kde-format
@@ -2454,7 +2455,7 @@ msgstr ""
 #: widgets/imagelib/effects/kpEffectBalanceWidget.cpp:36
 #, kde-format
 msgid "&Brightness:"
-msgstr "&Gaišums:"
+msgstr "&Spilgtums:"
 
 #: widgets/imagelib/effects/kpEffectBalanceWidget.cpp:39
 #, kde-format
@@ -2547,17 +2548,17 @@ msgstr "&Vērtība:"
 #: widgets/imagelib/effects/kpEffectInvertWidget.cpp:34
 #, kde-format
 msgid "&Red"
-msgstr "Sa&rkans:"
+msgstr "Sa&rkans"
 
 #: widgets/imagelib/effects/kpEffectInvertWidget.cpp:35
 #, kde-format
 msgid "&Green"
-msgstr "Z&aļš:"
+msgstr "Z&aļš"
 
 #: widgets/imagelib/effects/kpEffectInvertWidget.cpp:36
 #, kde-format
 msgid "&Blue"
-msgstr "Z&ils:"
+msgstr "Z&ils"
 
 #: widgets/imagelib/effects/kpEffectInvertWidget.cpp:41
 #, kde-format
@@ -2620,8 +2621,8 @@ msgstr ""
 "ar labo peles pogu.</p><p>Lai nomainītu krāsu šūnas krāsu, veiciet "
 "dubultklikšķi uz tās.</p><p>Jūs varat arī samainīt šūnu krāsas vietām, "
 "velkot un nometot aizpildītu šūnu uz jebkuras citas šūnas. Ja pieturēsiet "
-"<b>„Ctrl“</b> taustiņu, krāsa tiks tikai iekopēta mērķa šūnā, bet ne tās "
-"samainītas vietām.</p></qt>"
+"<b>„Ctrl“</b> taustiņu, krāsa tiks tikai iekopēta galamērķa šūnā, nevis "
+"samainīta vietām.</p></qt>"
 
 #: widgets/kpDocumentSaveOptionsWidget.cpp:62
 #, kde-format
@@ -2706,9 +2707,9 @@ msgid ""
 "other side of the window and have a close button.<nl/>Locked panels are "
 "embedded more cleanly."
 msgstr ""
-"Pārslēdzas starp paneļu<emphasis>slēgšanu</emphasis> un "
-"<emphasis>atslēgšanu</emphasis>.<nl/>Atslēgt paneli varat vilkt uz loga otru "
-"pusi un arī aizvērt.<nl/>Slēgti paneļi programmā ir iegulti daudz nemanāmāk."
+"Pārslēdz starp paneļu <emphasis>slēgšanu</emphasis> un <emphasis>atslēgšanu</"
+"emphasis>.<nl/>Atslēgtus paneļus var pārvilkt uz loga otru pusi, un tiem ir "
+"aizvēršanas poga.<nl/>Slēgti paneļi ir iegulti nemanāmāk."
 
 #: widgets/toolbars/kpColorToolBar.cpp:263
 #, kde-format
@@ -2750,7 +2751,7 @@ msgstr "Slīpsvītra"
 #: widgets/toolbars/options/kpToolWidgetBrush.cpp:167
 #, kde-format
 msgid "Backslash"
-msgstr "Apgriezta slīpsvītra"
+msgstr "Atpakaļvērstā slīpsvītra"
 
 #: widgets/toolbars/options/kpToolWidgetBrush.cpp:175
 #, kde-format
