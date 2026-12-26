@@ -14,7 +14,7 @@ msgstr ""
 "Project-Id-Version: kolourpaint\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-07-03 00:43+0000\n"
-"PO-Revision-Date: 2026-12-13 10:32+0200\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -102,7 +102,7 @@ msgstr "Invertēt"
 #: commands/imagelib/effects/kpEffectReduceColorsCommand.cpp:32
 #, kde-format
 msgid "Reduce to Monochrome (Dithered)"
-msgstr "Pārveidot uz melnbaltu (tonēts)"
+msgstr "Pārveidot uz melnbaltu (rastrēts)"
 
 #: commands/imagelib/effects/kpEffectReduceColorsCommand.cpp:34
 #, kde-format
@@ -112,7 +112,7 @@ msgstr "Pārveidot uz melnbaltu"
 #: commands/imagelib/effects/kpEffectReduceColorsCommand.cpp:38
 #, kde-format
 msgid "Reduce to 256 Color (Dithered)"
-msgstr "Pārveidot uz 256 krāsām (tonēts)"
+msgstr "Pārveidot uz 256 krāsām (rastrēts)"
 
 #: commands/imagelib/effects/kpEffectReduceColorsCommand.cpp:40
 #, kde-format
@@ -572,7 +572,7 @@ msgid ""
 "qt>"
 msgstr ""
 "<qt><p>Teksta laukuma izmēra mainīšana uz %1×%2 var aizņemt daudz atmiņas. "
-"Tas var padarīt sistēmu lēnu un radīt resursu problēmas citām programmām.</"
+"Tas var padarīt sistēmu lēnu un radīt resursu problēmas citām lietotnēm.</"
 "p><p>Vai tiešām vēlaties turpināt?</p></qt>"
 
 #: dialogs/imagelib/transforms/kpTransformResizeScaleDialog.cpp:647
@@ -595,7 +595,7 @@ msgid ""
 "problems.</p><p>Are you sure you want to resize the image?</p></qt>"
 msgstr ""
 "<qt><p>Attēla izmēra mainīšana uz %1×%2 var aizņemt daudz atmiņas. Tas var "
-"padarīt sistēmu lēnu un radīt resursu problēmas citām programmām.</p><p>Vai "
+"padarīt sistēmu lēnu un radīt resursu problēmas citām lietotnēm.</p><p>Vai "
 "tiešām vēlaties turpināt?</p></qt>"
 
 #: dialogs/imagelib/transforms/kpTransformResizeScaleDialog.cpp:659
@@ -619,7 +619,7 @@ msgid ""
 "problems.</p><p>Are you sure you want to scale the image?</p></qt>"
 msgstr ""
 "<qt><p>Attēla mērogošana uz %1×%2 var aizņemt daudz atmiņas. Tas var padarīt "
-"sistēmu lēnu un radīt resursu problēmas citām programmām.</p><p>Vai tiešām "
+"sistēmu lēnu un radīt resursu problēmas citām lietotnēm.</p><p>Vai tiešām "
 "vēlaties turpināt?</p></qt>"
 
 #: dialogs/imagelib/transforms/kpTransformResizeScaleDialog.cpp:676
@@ -642,7 +642,7 @@ msgid ""
 "qt>"
 msgstr ""
 "<qt><p>Iezīmētā laukuma mērogošana uz %1×%2 var aizņemt daudz atmiņas. Tas "
-"var padarīt sistēmu lēnu un radīt resursu problēmas citām programmām.</"
+"var padarīt sistēmu lēnu un radīt resursu problēmas citām lietotnēm.</"
 "p><p>Vai tiešām vēlaties turpināt?</p></qt>"
 
 #: dialogs/imagelib/transforms/kpTransformResizeScaleDialog.cpp:688
@@ -665,7 +665,7 @@ msgid ""
 "p></qt>"
 msgstr ""
 "<qt><p>Attēla gludā mērogošana uz %1×%2 var aizņemt daudz atmiņas. Tas var "
-"padarīt sistēmu lēnu un radīt resursu problēmas citām programmām.</p><p>Vai "
+"padarīt sistēmu lēnu un radīt resursu problēmas citām lietotnēm.</p><p>Vai "
 "tiešām vēlaties turpināt?</p></qt>"
 
 #: dialogs/imagelib/transforms/kpTransformResizeScaleDialog.cpp:705
@@ -688,7 +688,7 @@ msgid ""
 "</p></qt>"
 msgstr ""
 "<qt><p>Iezīmētā lauka gludā mērogošana uz %1×%2 var aizņemt daudz atmiņas. "
-"Tas var padarīt sistēmu lēnu un radīt resursu problēmas citām programmām.</"
+"Tas var padarīt sistēmu lēnu un radīt resursu problēmas citām lietotnēm.</"
 "p><p>Vai tiešām vēlaties turpināt?</p></qt>"
 
 #: dialogs/imagelib/transforms/kpTransformResizeScaleDialog.cpp:717
@@ -776,7 +776,7 @@ msgid ""
 "qt>"
 msgstr ""
 "<qt><p>Iezīmētā lauka pagriešana uz %1×%2 var aizņemt daudz atmiņas. Tas var "
-"padarīt sistēmu lēnu un radīt resursu problēmas citām programmām.</p><p>Vai "
+"padarīt sistēmu lēnu un radīt resursu problēmas citām lietotnēm.</p><p>Vai "
 "tiešām vēlaties turpināt?</p></qt>"
 
 #: dialogs/imagelib/transforms/kpTransformRotateDialog.cpp:238
@@ -798,7 +798,7 @@ msgid ""
 "problems.</p><p>Are you sure you want to rotate the image?</p></qt>"
 msgstr ""
 "<qt><p>Attēla pagriešana uz %1×%2 var aizņemt daudz atmiņas. Tas var padarīt "
-"sistēmu lēnu un radīt resursu problēmas citām programmām.</p><p>Vai tiešām "
+"sistēmu lēnu un radīt resursu problēmas citām lietotnēm.</p><p>Vai tiešām "
 "vēlaties turpināt?</p></qt>"
 
 #: dialogs/imagelib/transforms/kpTransformRotateDialog.cpp:251
@@ -848,7 +848,7 @@ msgid ""
 "qt>"
 msgstr ""
 "<qt><p>Iezīmētā lauka sašķiebšana uz %1×%2 var aizņemt daudz atmiņas. Tas "
-"var padarīt sistēmu lēnu un radīt resursu problēmas citām programmām.</"
+"var padarīt sistēmu lēnu un radīt resursu problēmas citām lietotnēm.</"
 "p><p>Vai tiešām vēlaties turpināt?</p></qt>"
 
 #: dialogs/imagelib/transforms/kpTransformSkewDialog.cpp:207
@@ -870,7 +870,7 @@ msgid ""
 "problems.</p><p>Are you sure you want to skew the image?</p></qt>"
 msgstr ""
 "<qt><p>Attēla sašķiebšana uz %1×%2 var aizņemt daudz atmiņas. Tas var "
-"padarīt sistēmu lēnu un radīt resursu problēmas citām programmām.</p><p>Vai "
+"padarīt sistēmu lēnu un radīt resursu problēmas citām lietotnēm.</p><p>Vai "
 "tiešām vēlaties turpināt?</p></qt>"
 
 #: dialogs/imagelib/transforms/kpTransformSkewDialog.cpp:220
@@ -1302,7 +1302,7 @@ msgstr "Neizdevās saglabāt krāsu paleti kā „%1“."
 #: widgets/toolbars/kpColorToolBar.cpp:268
 #, kde-format
 msgid "Untitled"
-msgstr "Nenosaukts"
+msgstr "Bez nosaukuma"
 
 #: mainWindow/kpMainWindow_Colors.cpp:39
 #, kde-format
@@ -1709,7 +1709,7 @@ msgstr "Sašķie&bt..."
 #: mainWindow/kpMainWindow_Image.cpp:143
 #, kde-format
 msgid "Reduce to Mo&nochrome (Dithered)"
-msgstr "Pārveidot uz mel&nbaltu (tonēts)"
+msgstr "Pārveidot uz mel&nbaltu (rastrēts)"
 
 #: mainWindow/kpMainWindow_Image.cpp:147
 #, kde-format
@@ -2371,11 +2371,11 @@ msgstr ""
 "<qt><p><b>Krāsu līdzība</b> nosaka, cik <i>līdzīgām</i> ir jābūt dažādu "
 "pikseļu krāsām, lai darbības tās uzskatītu par vienādām.</p><p>Ja jūs to "
 "noteiksiet kā kaut ko atšķirīgu no <b>precīzas sakritības</b>, jums būs "
-"vieglāk strādāt ar tonētiem attēliem un fotogrāfijām, līdzīgi kā izmantojot "
-"„Burvju nūjiņas“ iespēju citās zīmēšanas programmās.</p><p>Šī iespēja "
-"darbojas ar:</p><ul><li><b>Iezīmēšanu</b>: <b>caurspīdīgajā</b> režīmā visas "
-"krāsas iezīmētajā apgabalā, kas ir <i>līdzīgas</i> fona krāsai, tiks "
-"padarītas caurspīdīgas.</li><li><b>Aizkrāsošanu</b>: rajoni, kas ir "
+"vieglāk strādāt ar rastrētiem attēliem un fotogrāfijām, līdzīgi kā "
+"izmantojot „Burvju nūjiņas“ iespēju citās zīmēšanas programmās.</p><p>Šī "
+"iespēja darbojas ar:</p><ul><li><b>Iezīmēšanu</b>: <b>caurspīdīgajā</b> "
+"režīmā visas krāsas iezīmētajā apgabalā, kas ir <i>līdzīgas</i> fona krāsai, "
+"tiks padarītas caurspīdīgas.</li><li><b>Aizkrāsošanu</b>: rajoni, kas ir "
 "<i>līdzīgā</i>, bet ne vienādā krāsā — augstāka vērtība aizpildīs vairāk "
 "pikseļu nekā zemāka.</li><li><b>Krāsu dzēšgumiju</b>: visas krāsas, kas ir "
 "<i>līdzīgas</i> priekšplāna krāsai, tiks aizstātas ar fona krāsu.</"
@@ -2418,11 +2418,11 @@ msgstr ""
 "<qt><p><b>Krāsu līdzība</b> nosaka, cik <i>līdzīgām</i> ir jābūt dažādu "
 "pikseļu krāsām, lai darbības tās uzskatītu par vienādām.</p><p>Ja jūs to "
 "noteiksiet kā kaut ko atšķirīgu no <b>precīzas sakritības</b>, jums būs "
-"vieglāk strādāt ar tonētiem attēliem un fotogrāfijām, līdzīgi kā izmantojot "
-"„Burvju nūjiņas“ iespēju citās zīmēšanas programmās.</p><p>Šī iespēja "
-"darbojas ar:</p><ul><li><b>Iezīmēšanu</b>: <b>caurspīdīgajā</b> režīmā visas "
-"krāsas iezīmētajā apgabalā, kas ir <i>līdzīgas</i> fona krāsai, tiks "
-"padarītas caurspīdīgas.</li><li><b>Aizkrāsošanu</b>: rajoni, kas ir "
+"vieglāk strādāt ar rastrētiem attēliem un fotogrāfijām, līdzīgi kā "
+"izmantojot „Burvju nūjiņas“ iespēju citās zīmēšanas programmās.</p><p>Šī "
+"iespēja darbojas ar:</p><ul><li><b>Iezīmēšanu</b>: <b>caurspīdīgajā</b> "
+"režīmā visas krāsas iezīmētajā apgabalā, kas ir <i>līdzīgas</i> fona krāsai, "
+"tiks padarītas caurspīdīgas.</li><li><b>Aizkrāsošanu</b>: rajoni, kas ir "
 "<i>līdzīgā</i>, bet ne vienādā krāsā — augstāka vērtība aizpildīs vairāk "
 "pikseļu nekā zemāka.</li><li><b>Krāsu dzēšgumiju</b>: visas krāsas, kas ir "
 "<i>līdzīgas</i> priekšplāna krāsai, tiks aizstātas ar fona krāsu.</"
@@ -2578,7 +2578,7 @@ msgstr "&Melnbalts"
 #: widgets/imagelib/effects/kpEffectReduceColorsWidget.cpp:33
 #, kde-format
 msgid "Mo&nochrome (dithered)"
-msgstr "M&elnbalts (tonēts)"
+msgstr "M&elnbalts (rastrēts)"
 
 #: widgets/imagelib/effects/kpEffectReduceColorsWidget.cpp:35
 #, kde-format
@@ -2588,7 +2588,7 @@ msgstr "256 &krāsas"
 #: widgets/imagelib/effects/kpEffectReduceColorsWidget.cpp:37
 #, kde-format
 msgid "256 colo&r (dithered)"
-msgstr "256 k&rāsas (tonēts)"
+msgstr "256 k&rāsas (rastrēts)"
 
 #: widgets/imagelib/effects/kpEffectReduceColorsWidget.cpp:39
 #, kde-format
@@ -2647,7 +2647,7 @@ msgstr "Melnbalts"
 #: widgets/kpDocumentSaveOptionsWidget.cpp:174
 #, kde-format
 msgid "Monochrome (Dithered)"
-msgstr "Melnbalts (tonēts)"
+msgstr "Melnbalts (rastrēts)"
 
 #: widgets/kpDocumentSaveOptionsWidget.cpp:177
 #, kde-format
@@ -2657,7 +2657,7 @@ msgstr "256 krāsas"
 #: widgets/kpDocumentSaveOptionsWidget.cpp:178
 #, kde-format
 msgid "256 Color (Dithered)"
-msgstr "256 krāsas (tonēts)"
+msgstr "256 krāsas (rastrēts)"
 
 #: widgets/kpDocumentSaveOptionsWidget.cpp:182
 #, kde-format
