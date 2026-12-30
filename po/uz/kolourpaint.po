@@ -119,7 +119,7 @@ msgstr "Gistogramma ekvalayzeri"
 #: commands/imagelib/transforms/kpTransformFlipCommand.cpp:43
 #, kde-format
 msgid "Flip"
-msgstr "Vertikal aks ettiriş"
+msgstr "Aks ettiriş"
 
 #: commands/imagelib/transforms/kpTransformFlipCommand.cpp:46
 #, kde-format
@@ -507,7 +507,7 @@ msgstr "Ölçamini &özgartiriş"
 #: dialogs/imagelib/transforms/kpTransformResizeScaleDialog.cpp:211
 #, kde-format
 msgid "&Scale"
-msgstr "&Şkala"
+msgstr "&Miqyoslaş"
 
 #: dialogs/imagelib/transforms/kpTransformResizeScaleDialog.cpp:214
 #, kde-format
@@ -1314,7 +1314,7 @@ msgstr "KolourPaint standartlaridan foydalaniş"
 #, kde-format
 msgctxt "@item:inmenu colors"
 msgid "Use KDE's"
-msgstr "KDE nikidan foydalaniş"
+msgstr "KDEnikidan foydalaniş"
 
 #: mainWindow/kpMainWindow_Colors.cpp:53
 #, kde-format
@@ -1880,7 +1880,7 @@ msgstr "Eskiz &törtburçagini yoqiş"
 #: mainWindow/kpMainWindow_View_Zoom.cpp:86
 #, kde-format
 msgid "&Zoom"
-msgstr "&Maştab"
+msgstr "&Masştab"
 
 #: scan/sanedialog.cpp:27
 #, kde-format
@@ -2073,7 +2073,7 @@ msgstr ""
 #: tools/polygonal/kpToolLine.cpp:18
 #, kde-format
 msgid "Line"
-msgstr "Qator"
+msgstr "Çiziq"
 
 #: tools/polygonal/kpToolLine.cpp:18
 #, kde-format
@@ -2783,4 +2783,4 @@ msgstr "Old fon rangi bilan töldiriş"
 #: widgets/toolbars/options/kpToolWidgetOpaqueOrTransparent.cpp:20
 #, kde-format
 msgid "Opaque"
-msgstr "Noş Favqulodda / Xira"
+msgstr "Noşaffof"

@@ -18,7 +18,7 @@ msgstr ""
 "Project-Id-Version: kdegraphics-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-07-03 00:43+0000\n"
-"PO-Revision-Date: 2026-11-23 17:58+0300\n"
+"PO-Revision-Date: 2026-12-29 23:33+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -26,7 +26,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -131,22 +131,22 @@ msgstr "Histogram dengeleyicisi"
 #: commands/imagelib/transforms/kpTransformFlipCommand.cpp:43
 #, kde-format
 msgid "Flip"
-msgstr "Döndür"
+msgstr "Yansıt"
 
 #: commands/imagelib/transforms/kpTransformFlipCommand.cpp:46
 #, kde-format
 msgid "Flip horizontally and vertically"
-msgstr "Dikey ve yatay olarak döndür"
+msgstr "Dikey ve yatay olarak yansıt"
 
 #: commands/imagelib/transforms/kpTransformFlipCommand.cpp:48
 #, kde-format
 msgid "Flip horizontally"
-msgstr "Yatay olarak döndür"
+msgstr "Yatay olarak yansıt"
 
 #: commands/imagelib/transforms/kpTransformFlipCommand.cpp:50
 #, kde-format
 msgid "Flip vertically"
-msgstr "Dikey olarak döndür"
+msgstr "Dikey olarak yansıt"
 
 #: commands/imagelib/transforms/kpTransformResizeScaleCommand.cpp:69
 #: commands/tools/selection/kpToolSelectionResizeScaleCommand.cpp:29
@@ -632,7 +632,7 @@ msgstr ""
 #, kde-format
 msgctxt "@title:window"
 msgid "Scale Image?"
-msgstr "Görseli Ölçeklendir"
+msgstr "Görseli Ölçekle?"
 
 #: dialogs/imagelib/transforms/kpTransformResizeScaleDialog.cpp:677
 #, kde-format
@@ -656,7 +656,7 @@ msgstr ""
 #, kde-format
 msgctxt "@title:window"
 msgid "Scale Selection?"
-msgstr "Seçimi Ölçeklendir"
+msgstr "Seçimi Ölçekle?"
 
 #: dialogs/imagelib/transforms/kpTransformResizeScaleDialog.cpp:689
 #, kde-format
@@ -680,7 +680,7 @@ msgstr ""
 #, kde-format
 msgctxt "@title:window"
 msgid "Smooth Scale Image?"
-msgstr "Görseli Pürüzsüzce Ölçeklendir"
+msgstr "Görseli Yumuşak Ölçekle?"
 
 #: dialogs/imagelib/transforms/kpTransformResizeScaleDialog.cpp:706
 #, kde-format
@@ -704,7 +704,7 @@ msgstr ""
 #, kde-format
 msgctxt "@title:window"
 msgid "Smooth Scale Selection?"
-msgstr "Seçimi Pürüzsüzce Ölçeklendir"
+msgstr "Seçimi Yumuşak Ölçekle?"
 
 #: dialogs/imagelib/transforms/kpTransformResizeScaleDialog.cpp:718
 #, kde-format
@@ -929,8 +929,8 @@ msgstr "Ön İzlemeyi Kaydet"
 #, kde-format
 msgid "1 byte (approx. %2%)"
 msgid_plural "%1 bytes (approx. %2%)"
-msgstr[0] "%1 bayt (en fazla %​%2)"
-msgstr[1] "%1 bayt (en fazla %​%2)"
+msgstr[0] "1 bayt (yaklaşık %​%2)"
+msgstr[1] "%1 bayt (yaklaşık %​%2)"
 
 #: document/kpDocument_Open.cpp:87
 #, kde-format
@@ -1022,7 +1022,7 @@ msgstr "Görsel kaydedilirken hata"
 #: document/kpDocument_Save.cpp:341
 #, kde-format
 msgid "Could not save image - failed to upload."
-msgstr "Görsel kaydedilemedi — gönderim başarısız."
+msgstr "Görsel kaydedilemedi — gönderilemedi."
 
 #: imagelib/transforms/kpTransformAutoCrop.cpp:334
 #, kde-format
@@ -1042,7 +1042,7 @@ msgstr "&Otomatik Kırp"
 #: imagelib/transforms/kpTransformAutoCrop.cpp:343
 #, kde-format
 msgid "Autocrop"
-msgstr "Kendiliğinden Kırp"
+msgstr "Otomatik Kırp"
 
 #: imagelib/transforms/kpTransformAutoCrop.cpp:518
 #, kde-format
@@ -1070,13 +1070,13 @@ msgstr ""
 #, kde-format
 msgctxt "@title:window"
 msgid "Cannot Autocrop"
-msgstr "Kendiliğinden Kırpılamıyor"
+msgstr "Otomatik Kırpılamıyor"
 
 #: imagelib/transforms/kpTransformCrop.cpp:43
 #: imagelib/transforms/kpTransformCrop.cpp:45
 #, kde-format
 msgid "Set as Image"
-msgstr "Görsel Olarak Kaydet"
+msgstr "Görsel Olarak Ayarla"
 
 #: imagelib/transforms/kpTransformCrop_ImageSelection.cpp:201
 #: mainWindow/kpMainWindow_Edit.cpp:312 mainWindow/kpMainWindow_Image.cpp:282
@@ -1560,7 +1560,7 @@ msgstr "Tara…"
 #: mainWindow/kpMainWindow_File.cpp:102
 #, kde-format
 msgid "Acquire Screenshot"
-msgstr "Ekran Görüntüsü Kaydet"
+msgstr "Ekran Görüntüsü Al"
 
 #: mainWindow/kpMainWindow_File.cpp:106
 #, kde-format
@@ -1586,13 +1586,13 @@ msgstr "Görsel Aç"
 #: mainWindow/kpMainWindow_File.cpp:495
 #, kde-format
 msgid "Failed to open scanning dialog."
-msgstr "Tarama penceresi açma başarısız oldu."
+msgstr "Tarama iletişim kutusu açılamadı."
 
 #: mainWindow/kpMainWindow_File.cpp:495
 #, kde-format
 msgctxt "@title:window"
 msgid "Scanning Failed"
-msgstr "Tarama Başarısız Oldu"
+msgstr "Taranamadı"
 
 #: mainWindow/kpMainWindow_File.cpp:605
 #, kde-format
@@ -1872,7 +1872,7 @@ msgstr "Araç Kutusu"
 #: mainWindow/kpMainWindow_View.cpp:41
 #, kde-format
 msgid "Show &Grid"
-msgstr "Kılav&uzu Göster"
+msgstr "I&zgarayı Göster"
 
 #: mainWindow/kpMainWindow_View_Thumbnail.cpp:40
 #, kde-format
@@ -1903,7 +1903,7 @@ msgstr "Görsel Al"
 #: scan/sanedialog.cpp:57
 #, kde-format
 msgid "Opening the selected scanner failed."
-msgstr "Seçili tarayıcıyı açma başarısız oldu."
+msgstr "Seçili tarayıcı açılamadı."
 
 #: tools/flow/kpToolBrush.cpp:15
 #, kde-format
@@ -2132,12 +2132,12 @@ msgstr "Bağlı çizgiler çizer"
 #: tools/rectangular/kpToolEllipse.cpp:21
 #, kde-format
 msgid "Ellipse"
-msgstr "Çember"
+msgstr "Elips"
 
 #: tools/rectangular/kpToolEllipse.cpp:22
 #, kde-format
 msgid "Draws ellipses and circles"
-msgstr "Çemberler ve daireler çizer"
+msgstr "Elipsler ve daireler çizer"
 
 #: tools/rectangular/kpToolRectangle.cpp:22
 #, kde-format
@@ -2152,7 +2152,7 @@ msgstr "Dikdörtgenler ve kareler çizer"
 #: tools/rectangular/kpToolRoundedRectangle.cpp:22
 #, kde-format
 msgid "Rounded Rectangle"
-msgstr "Dairesel Dikdörtgen"
+msgstr "Yuvarlatılmış Dikdörtgen"
 
 #: tools/rectangular/kpToolRoundedRectangle.cpp:23
 #, kde-format
@@ -2197,7 +2197,7 @@ msgstr "Seçim: Saydamlık Rengi Benzerliği"
 #: tools/selection/image/kpToolEllipticalSelection.cpp:20
 #, kde-format
 msgid "Selection (Elliptical)"
-msgstr "Seçim (Dairesel)"
+msgstr "Seçim (Eliptik)"
 
 #: tools/selection/image/kpToolEllipticalSelection.cpp:21
 #, kde-format
