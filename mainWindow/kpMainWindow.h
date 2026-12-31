@@ -20,6 +20,7 @@ class QAction;
 class QActionGroup;
 class QDragEnterEvent;
 class QDropEvent;
+class QImage;
 class QMenu;
 class QMoveEvent;
 class QPoint;
@@ -308,6 +309,7 @@ private Q_SLOTS:
 
     void slotScreenshot();
     void slotMakeScreenshot();
+    void slotScreenshotCaptured(const QImage &image);
 
     void slotProperties();
 
@@ -486,6 +488,7 @@ private:
     void createThumbnailView();
     void destroyThumbnailView();
     void updateThumbnail();
+    QRect defaultThumbnailGeometry() const;
 
     //
     // Image Menu

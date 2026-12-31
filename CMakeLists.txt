@@ -29,6 +29,7 @@ include(FeatureSummary)
 
 find_package(Qt6 ${QT_MIN_VERSION} CONFIG REQUIRED COMPONENTS
     Core
+    DBus
     Widgets
     PrintSupport
 )
@@ -42,6 +43,7 @@ find_package(KF6 ${KF_MIN_VERSION} REQUIRED COMPONENTS
     TextWidgets
     JobWidgets
     Crash
+    WindowSystem
 )
 
 add_definitions(-DQT_USE_QSTRINGBUILDER)
@@ -154,6 +156,7 @@ set(kolourpaint_lib1_SRCS
     ${CMAKE_CURRENT_SOURCE_DIR}/environments/kpEnvironmentBase.cpp
     ${CMAKE_CURRENT_SOURCE_DIR}/environments/tools/kpToolEnvironment.cpp
     ${CMAKE_CURRENT_SOURCE_DIR}/environments/tools/selection/kpToolSelectionEnvironment.cpp
+    ${CMAKE_CURRENT_SOURCE_DIR}/generic/kpScreenshotPortal.cpp
     ${CMAKE_CURRENT_SOURCE_DIR}/generic/kpSetOverrideCursorSaver.cpp
     ${CMAKE_CURRENT_SOURCE_DIR}/generic/kpWidgetMapper.cpp
     ${CMAKE_CURRENT_SOURCE_DIR}/generic/widgets/kpResizeSignallingLabel.cpp
@@ -342,6 +345,8 @@ target_link_libraries(kolourpaint
     KF6::XmlGui
     KF6::KIOFileWidgets
     KF6::Crash
+    KF6::WindowSystem
+    Qt6::DBus
     Qt6::PrintSupport
     kolourpaint_lgpl
 )

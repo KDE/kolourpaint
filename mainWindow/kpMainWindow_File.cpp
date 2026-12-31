@@ -41,11 +41,13 @@
 #include <KSharedConfig>
 #include <KStandardAction>
 #include <KStandardShortcut>
+#include <KWindowSystem>
 
 #include "commands/imagelib/kpDocumentMetaInfoCommand.h"
 #include "commands/kpCommandHistory.h"
 #include "dialogs/imagelib/kpDocumentMetaInfoDialog.h"
 #include "document/kpDocument.h"
+#include "generic/kpScreenshotPortal.h"
 #include "kpDefs.h"
 #include "kpLogCategories.h"
 #include "pixmapfx/kpPixmapFX.h"
@@ -637,10 +639,38 @@ void kpMainWindow::slotScreenshot()
 void kpMainWindow::slotMakeScreenshot()
 {
     QCoreApplication::processEvents();
-    QPixmap pixmap = QGuiApplication::primaryScreen()->grabWindow(0 /* entire screen*/);
 
-    auto *doc = new kpDocument(pixmap.width(), pixmap.height(), documentEnvironment());
-    doc->setImage(pixmap.toImage());
+    if (!KWindowSystem::isPlatformWayland()) {
+        slotScreenshotCaptured(QGuiApplication::primaryScreen()->grabWindow(0 /* entire screen*/).toImage());
+        return;
+    }
+
+    auto *portal = new kpScreenshotPortal(this);
+
+    connect(portal, &kpScreenshotPortal::captured, this, [this, portal](const QImage &image) {
+        portal->deleteLater();
+        slotScreenshotCaptured(image);
+    });
+    connect(portal, &kpScreenshotPortal::cancelled, this, [this, portal] {
+        portal->deleteLater();
+        show();
+    });
+    connect(portal, &kpScreenshotPortal::failed, this, [this, portal](const QString &errorMessage) {
+        portal->deleteLater();
+        show();
+        KMessageBox::detailedError(this, i18n("Failed to take a screenshot."), errorMessage, i18nc("@title:window", "Screenshot Failed"));
+    });
+
+    portal->start();
+}
+
+//---------------------------------------------------------------------
+
+// private slot
+void kpMainWindow::slotScreenshotCaptured(const QImage &image)
+{
+    auto *doc = new kpDocument(image.width(), image.height(), documentEnvironment());
+    doc->setImage(image);
 
     // Send document to current or new window.
     setDocumentChoosingWindow(doc);

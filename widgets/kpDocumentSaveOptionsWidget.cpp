@@ -21,6 +21,7 @@
 #include <KConfigGroup>
 #include <KLocalization>
 #include <KSharedConfig>
+#include <KWindowSystem>
 
 #include <QApplication>
 #include <QBuffer>
@@ -491,6 +492,7 @@ void kpDocumentSaveOptionsWidget::showPreview(bool yes)
                               << QRect(m_previewDialog->x(), m_previewDialog->y(), m_previewDialog->width(), m_previewDialog->height()) << endl;
 #endif
 
+        m_previewDialogLastRelativeGeometry = relativeGeometry;
         updatePreviewDialogLastRelativeGeometry();
 
         connect(m_previewDialog, &kpDocumentSaveOptionsPreviewDialog::moved, this, &kpDocumentSaveOptionsWidget::updatePreviewDialogLastRelativeGeometry);
@@ -583,8 +585,15 @@ void kpDocumentSaveOptionsWidget::updatePreviewDialogLastRelativeGeometry()
 #endif
 
     if (m_previewDialog && m_previewDialog->isVisible()) {
-        m_previewDialogLastRelativeGeometry =
-            kpWidgetMapper::fromGlobal(m_visualParent, QRect(m_previewDialog->x(), m_previewDialog->y(), m_previewDialog->width(), m_previewDialog->height()));
+        if (KWindowSystem::isPlatformWayland()) {
+            // The compositor places the window and doesn't tell us where, so only
+            // the size is meaningful.
+            m_previewDialogLastRelativeGeometry.setSize(m_previewDialog->size());
+        } else {
+            m_previewDialogLastRelativeGeometry =
+                kpWidgetMapper::fromGlobal(m_visualParent,
+                                           QRect(m_previewDialog->x(), m_previewDialog->y(), m_previewDialog->width(), m_previewDialog->height()));
+        }
 #if DEBUG_KP_DOCUMENT_SAVE_OPTIONS_WIDGET
         qCDebug(kpLogWidgets) << "\tcaching pos = " << m_previewDialogLastRelativeGeometry;
 #endif

@@ -16,6 +16,7 @@
 #include <KLocalizedString>
 #include <KSharedConfig>
 #include <KToggleAction>
+#include <KWindowSystem>
 
 #include "document/kpDocument.h"
 #include "generic/kpWidgetMapper.h"
@@ -119,6 +120,15 @@ void kpMainWindow::notifyThumbnailGeometryChanged()
     d->thumbnailSaveConfigTimer->start(500 /*msec*/);
 }
 
+// private
+QRect kpMainWindow::defaultThumbnailGeometry() const
+{
+    const int margin = 20;
+    const int initialWidth = 160, initialHeight = 120;
+
+    return {width() - initialWidth - margin * 2, (d->scrollView ? d->scrollView->y() : 0) + margin, initialWidth, initialHeight};
+}
+
 // private slot
 void kpMainWindow::slotSaveThumbnailGeometry()
 {
@@ -135,7 +145,16 @@ void kpMainWindow::slotSaveThumbnailGeometry()
     qCDebug(kpLogMainWindow) << "\tthumbnail relative geometry=" << rect;
 #endif
 
-    d->configThumbnailGeometry = mapFromGlobal(rect);
+    if (KWindowSystem::isPlatformWayland()) {
+        // The compositor places the window and doesn't tell us where, so only
+        // the size is meaningful.  Don't clobber a position saved under X11.
+        if (d->configThumbnailGeometry.isEmpty()) {
+            d->configThumbnailGeometry = defaultThumbnailGeometry();
+        }
+        d->configThumbnailGeometry.setSize(rect.size());
+    } else {
+        d->configThumbnailGeometry = mapFromGlobal(rect);
+    }
 
 #if DEBUG_KP_MAIN_WINDOW
     qCDebug(kpLogMainWindow) << "\tCONFIG: saving thumbnail geometry " << d->configThumbnailGeometry;
@@ -351,10 +370,7 @@ void kpMainWindow::updateThumbnail()
             d->thumbnail->move(geometry.topLeft());
         } else {
             if (d->scrollView) {
-                const int margin = 20;
-                const int initialWidth = 160, initialHeight = 120;
-
-                QRect geometryRect(width() - initialWidth - margin * 2, d->scrollView->y() + margin, initialWidth, initialHeight);
+                QRect geometryRect = defaultThumbnailGeometry();
 
 #if DEBUG_KP_MAIN_WINDOW
                 qCDebug(kpLogMainWindow) << "\t\tcreating geometry=" << geometryRect;

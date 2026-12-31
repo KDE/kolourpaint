@@ -17,6 +17,7 @@
 #include <KLocalizedString>
 #include <KSelectAction>
 #include <KStandardAction>
+#include <KWindowSystem>
 
 #include "document/kpDocument.h"
 #include "generic/kpWidgetMapper.h"
@@ -284,6 +285,10 @@ void kpMainWindow::zoomTo(int zoomLevel, bool centerUnderCursor)
 
         int viewX, viewY;
 
+        // Where the document point being zoomed should end up in the viewport.
+        // Centered by default.
+        QPoint viewportPoint(-1, -1);
+
         bool targetDocAvail = false;
         double targetDocX = -1, targetDocY = -1;
 
@@ -296,6 +301,13 @@ void kpMainWindow::zoomTo(int zoomLevel, bool centerUnderCursor)
             targetDocX = vuc->transformViewToDocX(viewPoint.x());
             targetDocY = vuc->transformViewToDocY(viewPoint.y());
             targetDocAvail = true;
+
+            // Not all Wayland compositors allow moving the mouse cursor.  So
+            // instead of centering and then moving the cursor along,
+            // keep the document point where the cursor already is.
+            if (vuc == d->mainView && KWindowSystem::isPlatformWayland()) {
+                viewportPoint = d->mainView->mapTo(d->scrollView->viewport(), viewPoint);
+            }
 
             if (vuc != d->mainView) {
                 viewPoint = vuc->transformViewToOtherView(viewPoint, d->mainView);
@@ -319,8 +331,12 @@ void kpMainWindow::zoomTo(int zoomLevel, bool centerUnderCursor)
         qCDebug(kpLogMainWindow) << "\tnewCenterX=" << newCenterX << " newCenterY=" << newCenterY;
 #endif
 
-        d->scrollView->horizontalScrollBar()->setValue(newCenterX - (d->scrollView->viewport()->width() / 2));
-        d->scrollView->verticalScrollBar()->setValue(newCenterY - (d->scrollView->viewport()->height() / 2));
+        if (viewportPoint == QPoint(-1, -1)) {
+            viewportPoint = QPoint(d->scrollView->viewport()->width() / 2, d->scrollView->viewport()->height() / 2);
+        }
+
+        d->scrollView->horizontalScrollBar()->setValue(newCenterX - viewportPoint.x());
+        d->scrollView->verticalScrollBar()->setValue(newCenterY - viewportPoint.y());
 
         if (centerUnderCursor && targetDocAvail && d->viewManager && d->viewManager->viewUnderCursor()) {
             // Move the mouse cursor so that it is still above the same

@@ -719,13 +719,12 @@ void kpMainWindow::dropEvent(QDropEvent *e)
                                                                          QRect(0, 0, d->scrollView->viewport()->width(), d->scrollView->viewport()->height()));
                 }
 #endif
-                if (d->thumbnailView && kpWidgetMapper::toGlobal(d->thumbnailView, d->thumbnailView->rect()).contains(globalPos)) {
-                    // TODO: Code will never get executed.
-                    //       Thumbnail doesn't accept drops.
-                    view = d->thumbnailView;
-                } else if (d->mainView && kpWidgetMapper::toGlobal(d->mainView, d->mainView->rect()).contains(globalPos) && d->scrollView
-                           && kpWidgetMapper::toGlobal(d->scrollView, QRect(0, 0, d->scrollView->viewport()->width(), d->scrollView->viewport()->height()))
-                                  .contains(globalPos)) {
+                // (don't check the thumbnail: it's a separate window that doesn't
+                //  accept drops and on Wayland, global positions in different
+                //  windows can't be compared)
+                if (d->mainView && kpWidgetMapper::toGlobal(d->mainView, d->mainView->rect()).contains(globalPos) && d->scrollView
+                    && kpWidgetMapper::toGlobal(d->scrollView, QRect(0, 0, d->scrollView->viewport()->width(), d->scrollView->viewport()->height()))
+                           .contains(globalPos)) {
                     view = d->mainView;
                 }
             }
