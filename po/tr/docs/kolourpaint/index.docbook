@@ -1,0 +1,1816 @@
+<?xml version="1.0" ?>
+<!DOCTYPE book PUBLIC "-//KDE//DTD DocBook XML V4.5-Based Variant V1.1//EN" "dtd/kdedbx45.dtd" [
+  <!ENTITY Clarence.Dang
+"<personname
+><firstname
+>Clarence</firstname
+><surname
+>Dang</surname
+></personname
+>">
+  <!ENTITY Clarence.Dang.mail "<email
+>dang@kde.org</email
+>">
+  <!ENTITY Thurston.Dang
+"<personname
+><firstname
+>Thurston</firstname
+><surname
+>Dang</surname
+></personname
+>">
+  <!ENTITY Thurston.Dang.mail "<email
+>thurston_dang@users.sourceforge.net</email
+>">
+  <!ENTITY % addindex "IGNORE">
+  <!ENTITY % Turkish "INCLUDE">
+]>
+
+<book id="kolourpaint" lang="&language;">
+
+<bookinfo>
+<title
+>&kolourpaint; El Kitabı</title>
+
+<authorgroup>
+<author
+><personname
+> <firstname
+>Thurston</firstname
+> <surname
+>Dang</surname
+> </personname
+> &Thurston.Dang.mail; </author>
+
+<othercredit role="reviewer">
+<personname
+><firstname
+>Clarence</firstname
+> <surname
+>Dang</surname
+> </personname>
+</othercredit>
+
+<othercredit role="reviewer"
+>&Lauri.Watts; </othercredit>
+<othercredit role="translator"
+><firstname
+>Emir</firstname
+><surname
+>SARI</surname
+><affiliation
+><address
+><email
+>emir_sari@icloud.com</email
+></address
+></affiliation
+><contrib
+>Çeviri</contrib
+></othercredit
+> 
+</authorgroup>
+
+<copyright>
+<year
+>2004</year>
+<year
+>2005</year>
+<holder
+>&Thurston.Dang;</holder>
+</copyright>
+
+<legalnotice>
+&FDLNotice;
+</legalnotice>
+<date
+>2018‒03‒23</date>
+<releaseinfo
+>Uygulamalar 18.04</releaseinfo>
+
+<abstract>
+<para
+>&kolourpaint;, &kde; tarafından geliştirilen özgür ve kullanımı kolay bir resim yapma programıdır. </para>
+</abstract>
+
+<keywordset>
+<keyword
+>KolourPaint</keyword>
+<keyword
+>kdegraphics</keyword>
+</keywordset>
+
+</bookinfo>
+
+<chapter id="introduction">
+<title
+>Giriş</title>
+<para
+>&kolourpaint;, &kde; tarafından geliştirilen özgür ve kullanımı kolay bir resim yapma programıdır. Şunlar gibi günlük işler için biçilmiş kaftandır:</para>
+
+<itemizedlist>
+<listitem>
+<para
+>Boyama: Diyagram çizme ve <quote
+>parmak boyası</quote
+></para>
+</listitem>
+<listitem>
+<para
+>Ekran Görüntülerini İşleme: ekran görüntüsü alma ve düzenleme</para>
+</listitem>
+<listitem>
+<para
+>Görsel İşleme: fotoğrafları ve alınmış görselleri düzenleme, efekt uygulama</para>
+</listitem>
+<listitem>
+<para
+>Simge Düzenleme: saydamlık içeren küçük resimler ve logolar çizme</para>
+</listitem>
+</itemizedlist>
+
+<para>
+<inlinemediaobject>
+<imageobject>
+<imagedata fileref="KolourPaint.png" format="PNG"/>
+</imageobject>
+</inlinemediaobject>
+</para>
+</chapter>
+
+<chapter id="using-kolourpaint">
+<title
+>&kolourpaint; Kullanımı</title>
+
+<para
+>&kolourpaint; uygulamasının yeteneklerini keşfetmek için şu bağlantılara tıklayın:</para>
+
+<itemizedlist>
+<listitem>
+<para
+><link linkend="tools-chapter"
+>Araçlar</link
+></para>
+</listitem>
+<listitem>
+<para
+><link linkend="working-with-color"
+>Renkle Çalışma</link
+></para>
+</listitem>
+<listitem>
+<para
+><link linkend="view-options-chapter"
+>Görünüm Seçenekleri</link
+></para>
+</listitem>
+<listitem>
+<para
+><link linkend="image-effects-chapter"
+>Görsel Efektleri</link
+></para>
+</listitem>
+</itemizedlist>
+</chapter>
+
+<chapter id="tools-chapter">
+<title
+>Araçlar</title>
+
+<para
+><guimenu
+>Ayarlar</guimenu
+> menüsündeki ek bir seçenek, araçların kenar yumuşatmayla çizip çizmeyeceğini (varsayılan olarak çizer) tanımlamanızı sağlar. </para>
+
+<sect1 id="acquiring-screenshots">
+<title
+>Ekran Görüntüsü Alma</title>
+
+<para
+><quote
+>Ekran görüntüsü</quote
+>, bilgisayarınızın ekranında olanların anlık bir görüntüsüdür. Bir sonucu elde etmek için yapılması gereken eylemleri açıklamak veya bulduğunuz sorunu göstermek için yararlı olabilir. </para>
+<para
+>&kolourpaint; penceresinde düzenlemeye hazır bir ekran görüntüsü almak için &kolourpaint; ana menüsündeki <menuchoice
+><guimenu
+>Dosya</guimenu
+> <guimenuitem
+>Ekran Görüntüsü Al</guimenuitem
+></menuchoice
+> ögesini kullanabilirsiniz. </para>
+<para>
+<inlinemediaobject>
+<imageobject>
+<imagedata fileref="screenshot_acquiring.png" format="PNG"/>
+</imageobject>
+</inlinemediaobject>
+</para>
+<para
+>Açılan iletişim kutusunda <guilabel
+>Ekran Görüntüsü Gecikmesi</guilabel
+> değerini (saniye olarak) değiştirebilir ve ekran görüntüsü alınırken <guilabel
+>Ana Pencereyi Gizle</guilabel
+> seçeneğini belirleyebilirsiniz. Ekran görüntüsünü almaya hazır olduğunuzda <guibutton
+>Tamam</guibutton
+> düğmesine tıklamanız yeterlidir. Alınan ekran görüntüsü doğrudan &kolourpaint; düzenleme alanına yerleştirilir. </para>
+</sect1>
+
+<sect1 id="tool-reference">
+<title
+>Araç Başvurusu</title>
+
+<para
+>&kolourpaint; içinde bir aracı seçmenin çabuk bir yolu, onunla ilişkili, aşağıda ve <interface
+>Araç Kutusu</interface
+> araç ipuçlarında belgelenen tek düğmelik kısayola basmaktır. Düğmeye basarken <keycombo action="simul"
+>&Alt;&Shift;</keycombo
+> düğmelerini de basılı tutabilirsiniz; bu, metin yazarken (tek düğmelik kısayollar devre dışı olacağından) gereklidir. Örneğin fırçayı seçmek için <keycombo action="simul"
+>&Alt;&Shift;<keycap
+>B</keycap
+></keycombo
+> veya (metin yazmıyorken) yalnızca B düğmesine basın. </para>
+
+<simplelist>
+<member
+><link linkend="tool-brush"
+><guiicon
+> <inlinemediaobject
+><imageobject
+><imagedata fileref="tool_brush.png" format="PNG"/> </imageobject
+></inlinemediaobject
+> </guiicon
+></link
+> <link linkend="tool-brush"
+>Fırça</link
+> (B)</member>
+
+<member
+><link linkend="tool-eraser-clr"
+><guiicon
+> <inlinemediaobject
+><imageobject
+> <imagedata fileref="tool_color_washer.png" format="PNG"/> </imageobject
+> </inlinemediaobject
+> </guiicon
+> </link
+> <link linkend="tool-eraser-clr"
+>Renk Silgisi</link
+> (O)</member>
+
+<member
+><link linkend="tool-color-picker"
+><guiicon
+> <inlinemediaobject
+> <imageobject
+> <imagedata fileref="tool_color_picker.png" format="PNG"/> </imageobject
+> </inlinemediaobject
+> </guiicon
+> </link
+> <link linkend="tool-color-picker"
+>Renk Seçicisi</link
+> (C) </member>
+
+<member
+><link linkend="tool-polystar"
+> <guiicon
+> <inlinemediaobject
+> <imageobject
+> <imagedata fileref="tool_polyline.png" format="PNG"/> </imageobject
+> </inlinemediaobject
+> </guiicon
+> </link
+> <link linkend="tool-polystar"
+>Bağlı Çizgiler</link
+> (N)</member>
+
+<member
+><link linkend="tool-curve"
+> <guiicon
+> <inlinemediaobject
+> <imageobject
+> <imagedata fileref="tool_curve.png" format="PNG"/> </imageobject
+> </inlinemediaobject
+> </guiicon
+> </link
+> <link linkend="tool-curve"
+>Eğri</link
+> (V) </member>
+
+<member
+><link linkend="tool-ellipse"
+> <guiicon
+> <inlinemediaobject
+> <imageobject
+> <imagedata fileref="tool_ellipse.png" format="PNG"/> </imageobject
+> </inlinemediaobject
+> </guiicon
+> </link
+> <link linkend="tool-ellipse"
+>Elips</link
+> (E) </member>
+
+<member
+><link linkend="tool-eraser-std"
+> <guiicon
+> <inlinemediaobject
+> <imageobject
+> <imagedata fileref="tool_eraser.png" format="PNG"/> </imageobject
+> </inlinemediaobject
+> </guiicon
+> </link
+> <link linkend="tool-eraser-std"
+>Silgi</link
+> (A) </member>
+
+<member
+><link linkend="tool-flood-fill"
+> <guiicon
+> <inlinemediaobject
+> <imageobject
+> <imagedata fileref="tool_flood_fill.png" format="PNG"/> </imageobject
+> </inlinemediaobject
+> </guiicon
+> </link
+> <link linkend="tool-flood-fill"
+>Akıcı Doldur</link
+> (F) </member>
+
+<member
+><link linkend="tool-line"
+> <guiicon
+> <inlinemediaobject
+> <imageobject
+> <imagedata fileref="tool_line.png" format="PNG"/> </imageobject
+> </inlinemediaobject
+> </guiicon
+> </link
+> <link linkend="tool-line"
+>Çizgi</link
+> (L) </member>
+
+<member
+><link linkend="tool-pen"
+> <guiicon
+> <inlinemediaobject
+> <imageobject
+> <imagedata fileref="tool_pen.png" format="PNG"/> </imageobject
+> </inlinemediaobject
+> </guiicon
+> </link
+> <link linkend="tool-pen"
+>Kalem</link
+> (P) </member>
+
+<member
+><link linkend="tool-polystar"
+> <guiicon
+> <inlinemediaobject
+> <imageobject
+> <imagedata fileref="tool_polygon.png" format="PNG"/> </imageobject
+> </inlinemediaobject
+> </guiicon
+> </link
+> <link linkend="tool-polystar"
+>Çokgen</link
+> (G) </member>
+
+<member
+><link linkend="tool-rectangles"
+> <guiicon
+> <inlinemediaobject
+> <imageobject
+> <imagedata fileref="tool_rectangle.png" format="PNG"/> </imageobject
+> </inlinemediaobject
+> </guiicon
+> </link
+> <link linkend="tool-rectangles"
+>Dikdörtgen</link
+> (R) </member>
+
+<member
+><link linkend="tool-rectangles"
+> <guiicon
+> <inlinemediaobject
+> <imageobject
+> <imagedata fileref="tool_rounded_rectangle.png" format="PNG"/> </imageobject
+> </inlinemediaobject
+> </guiicon
+> </link
+> <link linkend="tool-rectangles"
+>Yuvarlatılmış Dikdörtgen</link
+> (U) </member>
+
+<member
+><link linkend="tool-selections"
+> <guiicon
+> <inlinemediaobject
+> <imageobject
+> <imagedata fileref="tool_elliptical_selection.png" format="PNG"/> </imageobject
+> </inlinemediaobject
+> </guiicon
+> </link
+> <link linkend="tool-selections"
+>Seçim (Eliptik)</link
+> (I) </member>
+
+<member
+><link linkend="tool-selections"
+> <guiicon
+> <inlinemediaobject
+> <imageobject
+> <imagedata fileref="tool_free_form_selection.png" format="PNG"/> </imageobject
+> </inlinemediaobject
+> </guiicon
+> </link
+> <link linkend="tool-selections"
+>Seçim (Serbest Form)</link
+> (M) </member>
+
+<member
+><link linkend="tool-selections"
+> <guiicon
+> <inlinemediaobject
+> <imageobject
+> <imagedata fileref="tool_rect_selection.png" format="PNG"/> </imageobject
+> </inlinemediaobject
+> </guiicon
+> </link
+> <link linkend="tool-selections"
+>Seçim (Dikdörtgen)</link
+> (S) </member>
+
+<member
+><link linkend="tool-spraycan"
+> <guiicon
+> <inlinemediaobject
+> <imageobject
+> <imagedata fileref="tool_spraycan.png" format="PNG"/> </imageobject
+> </inlinemediaobject
+> </guiicon
+> </link
+> <link linkend="tool-spraycan"
+>Sprey Kutusu</link
+> (Y) </member>
+
+<member
+><link linkend="tool-text"
+> <guiicon
+> <inlinemediaobject
+> <imageobject
+> <imagedata fileref="tool_text.png" format="PNG"/> </imageobject
+> </inlinemediaobject
+> </guiicon
+> </link
+> <link linkend="tool-text"
+>Metin</link
+> (T) </member>
+
+<member
+><link linkend="tool-zoom"
+> <guiicon
+> <inlinemediaobject
+> <imageobject
+> <imagedata fileref="tool_zoom.png" format="PNG"/> </imageobject
+> </inlinemediaobject
+> </guiicon
+> </link
+> <link linkend="tool-zoom"
+>Yakınlaştırma</link
+> (Z) </member>
+</simplelist>
+
+</sect1>
+
+<sect1 id="tool-brush">
+<title
+>Fırça <inlinemediaobject
+> <imageobject>
+<imagedata fileref="tool_brush.png" format="PNG"/>
+</imageobject>
+</inlinemediaobject>
+</title>
+<para
+>Çizmek için fırçayla tıklayın veya tıklayıp sürükleyin. </para>
+
+<informaltable>
+<tgroup cols="2">
+<tbody>
+<row>
+<entry>
+<inlinemediaobject>
+<imageobject>
+<imagedata fileref="brush_shapes.png" format="PNG"/>
+</imageobject>
+</inlinemediaobject>
+</entry>
+
+<entry>
+<para
+>Fırça biçimini seçmek için biçimlerden birine tıklayın. Daire, kare, eğik çizgi veya ters eğik çizgi biçiminde fırça kullanabilirsiniz.</para>
+</entry>
+</row>
+</tbody>
+</tgroup>
+</informaltable>
+
+<para
+>&LMB; ön plan renginde, &RMB; ise arka plan renginde çizer.</para>
+</sect1>
+
+<sect1 id="tool-color-picker">
+<title
+>Renk Seçicisi <inlinemediaobject
+> <imageobject>
+<imagedata fileref="tool_color_picker.png" format="PNG"/>
+</imageobject>
+</inlinemediaobject>
+</title>
+
+<para
+>Ön plan rengini ayarlamak için bir piksele <mousebutton
+>sol</mousebutton
+> tıklayın. Arka plan rengini ayarlamak için bir piksele <mousebutton
+>sağ</mousebutton
+> tıklayın. &kolourpaint; ardından önceden seçili olan araca döner.</para>
+
+</sect1>
+
+<sect1 id="tool-polystar">
+<title
+>Bağlı Çizgiler ve Çokgen <inlinemediaobject
+> <imageobject>
+<imagedata fileref="tool_polystar.png" format="PNG"/>
+</imageobject>
+</inlinemediaobject>
+</title>
+
+<para
+>Bağlı çizgiler çizmek için tıklayıp sürükleyin. Çokgen aracı da aynı biçimde kullanılır; ancak başlangıç ve bitiş noktaları bir çokgen oluşturacak biçimde kendiliğinden bağlanır.</para>
+
+<para
+>&LMB; ön plan renginde çizer. &RMB; arka plan renginde çizer ve çokgenlerin dolgu rengini de tersine çevirir.</para>
+
+<para
+><link linkend="tool-options"
+>Çizgi kalınlığını ayarlayabilirsiniz</link
+>. Çokgenler için <link linkend="tool-options"
+>dolgu biçemini de ayarlayabilirsiniz</link
+>.</para>
+
+</sect1>
+
+<sect1 id="tool-curve">
+<title
+>Eğri <inlinemediaobject
+> <imageobject>
+<imagedata fileref="tool_curve.png" format="PNG"/>
+</imageobject>
+</inlinemediaobject>
+</title>
+
+<para
+>Bir çizgi çizmek için tıklayıp sürükleyin; bu, başlangıç ve bitiş noktalarını ayarlar. Sürükleyerek en çok iki denetim noktası ayarlayabilirsiniz. İki denetim noktasını da veya hiçbirini kullanmadan eğriyi bitirmek için farenin diğer düğmesine tıklayın. Eğri aracı bir Kübik Bezier çizer.</para>
+
+<para
+>&LMB; ön plan renginde, &RMB; ise arka plan renginde çizer.</para>
+
+<para
+><link linkend="tool-options"
+>Çizgi kalınlığını da ayarlayabilirsiniz</link
+>.</para>
+
+</sect1>
+
+<sect1 id="tool-ellipse">
+<title
+>Elips <inlinemediaobject
+> <imageobject>
+<imagedata fileref="tool_ellipse.png" format="PNG"/>
+</imageobject>
+</inlinemediaobject>
+</title>
+
+<para
+>Bir elips çizmek için tıklayıp sürükleyin.</para>
+
+<para
+>&LMB; ön plan renginde çizer. &RMB; arka plan renginde çizer ve dolgu rengini tersine çevirir.</para>
+
+<para
+><link linkend="tool-options"
+>Çizgi kalınlığını ve dolgu biçemini de ayarlayabilirsiniz</link
+>.</para>
+
+<para
+>Ek işlevler için değiştirici düğmeleri kullanın:</para>
+
+<itemizedlist>
+<listitem>
+<para
+>Daire çizmek için &Shift; düğmesini basılı tutup sürükleyin.</para>
+</listitem>
+<listitem>
+<para
+>Merkez noktasını kendiniz seçerek elips çizmek için &Ctrl; düğmesini basılı tutun, merkez noktasına tıklayın ve elips doğru boyuta ve biçime gelene kadar sürükleyin.</para>
+</listitem>
+<listitem>
+<para
+>Merkez noktasını kendiniz seçerek daire çizmek için &Ctrl; ve &Shift; düğmelerini basılı tutun, merkez noktasına tıklayın ve daire doğru boyuta gelene kadar sürükleyin.</para>
+</listitem>
+</itemizedlist>
+</sect1>
+
+<sect1 id="tool-erasers">
+<!-- This title does not contain the eraser icons because they are present in the
+sections; c.f. Connected Lines and Polygon, Rectangles and Selections. -->
+<title
+>Silgiler</title>
+
+<sect2 id="tool-eraser-std">
+<title
+>Silgi <inlinemediaobject
+> <imageobject>
+<imagedata fileref="tool_eraser.png" format="PNG"/>
+</imageobject>
+</inlinemediaobject>
+</title>
+
+<para
+>Hataları silmek için silgiyle tıklayıp sürükleyin.</para>
+
+<note>
+<para
+>Diğer araçlardan farklı olarak silgiler arka plan renginde çizer. Ön plan renginde çizmek için &RMB; kullanın.</para>
+</note>
+
+<para
+>Silginin yalnızca <link linkend="tool-options"
+>kare biçimleri</link
+> vardır. Daire gibi başka biçimlerle çizmek için <link linkend="tool-brush"
+>Fırça</link
+> aracını ve &RMB; kullanın.</para>
+
+<tip>
+<para
+>Tüm görseli temizlemek için Silgi simgesine çift tıklayın. Bu, Görsel menüsündeki <link linkend="image-clear"
+>Temizle</link
+> seçeneğini kullanmakla eş değerdir.</para>
+</tip>
+
+</sect2>
+
+<sect2 id="tool-eraser-clr">
+<title
+>Renk Silgisi <inlinemediaobject
+> <imageobject>
+<imagedata fileref="tool_color_washer.png" format="PNG"/>
+</imageobject>
+</inlinemediaobject>
+</title>
+
+<para
+>Ön plan rengindeki pikselleri arka plan rengiyle değiştirmek için tıklayıp sürükleyin. Titrekleştirilmiş görsellerde ve fotoğraflarda olduğu gibi, ön plan rengine benzer (ancak tam olarak aynı olması gerekmeyen) tüm pikselleri değiştirmek için Tam dışında bir <link linkend="color-box"
+>Renk Benzerliği</link
+> ayarı kullanın.</para>
+
+<note>
+<para
+>Diğer araçlardan farklı olarak silgiler arka plan renginde çizer. Arka plan rengindeki pikselleri ön plan rengiyle değiştirmek için &RMB; kullanın.</para>
+</note>
+
+<para
+><link linkend="tool-options"
+>Silgi boyutunu</link
+> yapılandırabilirsiniz.</para>
+
+<tip>
+<para
+>Tüm görsele uygulamak için Renk Silgisi simgesine çift tıklayın.</para>
+</tip>
+</sect2>
+
+</sect1>
+
+<sect1 id="tool-flood-fill">
+<title
+>Akıcı Doldur <inlinemediaobject
+> <imageobject>
+<imagedata fileref="tool_flood_fill.png" format="PNG"/>
+</imageobject>
+</inlinemediaobject>
+</title>
+
+<para
+>Bir bölgeyi doldurmak için tıklayın. Titrekleştirilmiş bir bölgeyi doldurmak için Tam dışında bir <link linkend="color-box"
+>Renk Benzerliği</link
+> ayarı kullanın.</para>
+
+<para
+>&LMB; ön plan rengiyle, &RMB; ise arka plan rengiyle doldurur.</para>
+</sect1>
+
+<sect1 id="tool-line">
+<title
+>Çizgi <inlinemediaobject
+> <imageobject>
+<imagedata fileref="tool_line.png" format="PNG"/>
+</imageobject>
+</inlinemediaobject>
+</title>
+
+<para
+>Bir çizgi çizmek için tıklayıp sürükleyin.</para>
+
+<para
+>&LMB; ön plan renginde, &RMB; ise arka plan renginde çizer.</para>
+
+<para
+><link linkend="tool-options"
+>Çizgi kalınlığını da ayarlayabilirsiniz</link
+>.</para>
+
+<para>
+<inlinemediaobject>
+<imageobject>
+<imagedata fileref="lines_30_deg.png" format="PNG"/>
+</imageobject>
+</inlinemediaobject>
+<inlinemediaobject>
+<imageobject>
+<imagedata fileref="lines_30_45_deg.png" format="PNG"/>
+</imageobject>
+</inlinemediaobject>
+<inlinemediaobject>
+<imageobject>
+<imagedata fileref="lines_45_deg.png" format="PNG"/>
+</imageobject>
+</inlinemediaobject>
+</para>
+
+<itemizedlist>
+<listitem>
+<para
+>30 derecenin en yakın katı açıyla çizgiler çizmek için &Ctrl; düğmesini basılı tutun; bunlar kırmızı diyagramdaki çizgilerdir.</para>
+</listitem>
+<listitem>
+<para
+>45 derecenin en yakın katı açıyla çizgiler çizmek için &Shift; düğmesini basılı tutun; bunlar mavi diyagramdaki çizgilerdir.</para>
+</listitem>
+<listitem>
+<para
+>30 veya 45 derecenin en yakın katı açıyla çizgiler çizmek için &Ctrl; ve &Shift; düğmelerini basılı tutun; bunlar yeşil diyagramdaki çizgilerdir.</para>
+</listitem>
+</itemizedlist>
+
+</sect1>
+
+<sect1 id="tool-pen">
+<title
+>Kalem <inlinemediaobject
+> <imageobject>
+<imagedata fileref="tool_pen.png" format="PNG"/>
+</imageobject>
+</inlinemediaobject>
+</title>
+
+<para
+>Nokta koymak için tıklayın veya serbest çizgi çizmek için tıklayıp sürükleyin.</para>
+
+<para
+>&LMB; ön plan renginde, &RMB; ise arka plan renginde çizer. </para>
+
+</sect1>
+
+<sect1 id="tool-rectangles">
+<title
+>Dikdörtgenler <inlinemediaobject
+> <imageobject>
+<imagedata fileref="tool_rectangles.png" format="PNG"/>
+</imageobject>
+</inlinemediaobject>
+</title>
+
+<para
+>Bir dikdörtgen çizmek için tıklayıp sürükleyin. Yuvarlatılmış Dikdörtgen, köşeleri yuvarlatılmış bir Dikdörtgendir.</para>
+
+<para
+>&LMB; ön plan renginde çizer. &RMB; arka plan renginde çizer ve dolgu rengini tersine çevirir.</para>
+
+<para
+><link linkend="tool-options"
+>Çizgi kalınlığını ve dolgu biçemini de ayarlayabilirsiniz</link
+>.</para>
+
+<para
+>Ek işlevler için değiştirici düğmeleri kullanın:</para>
+
+<itemizedlist>
+<listitem>
+<para
+>Kare çizmek için &Shift; düğmesini basılı tutup sürükleyin.</para>
+</listitem>
+<listitem>
+<para
+>Merkez noktasını kendiniz seçerek dikdörtgen çizmek için &Ctrl; düğmesini basılı tutun, merkez noktasına tıklayın ve dikdörtgen doğru boyuta ve biçime gelene kadar sürükleyin.</para>
+</listitem>
+<listitem>
+<para
+>Merkez noktasını kendiniz seçerek kare çizmek için &Ctrl; ve &Shift; düğmelerini basılı tutun, merkez noktasına tıklayın ve kare doğru boyuta gelene kadar sürükleyin.</para>
+</listitem>
+</itemizedlist>
+
+</sect1>
+
+<sect1 id="tool-selections">
+<title
+>Seçimler <inlinemediaobject
+> <imageobject>
+<imagedata fileref="tool_selections.png" format="PNG"/>
+</imageobject>
+</inlinemediaobject>
+</title>
+
+<para
+>Bir seçimin sınırını çizmek için seçim araçlarını kullanın.</para>
+
+<para
+>Seçimi taşımak için üzerine tıklayıp sürükleyin. Seçimi, görselin o anda görüntülenmeyen bir bölümüne taşıyabilmeniz için ana görünüm gerektiği kadar kayar.</para>
+
+<para
+>İlgili tutamaçları kullanarak tüm görseli serbestçe <link linkend="image-resize-scale"
+>Yeniden Boyutlandırabilir</link
+> veya seçimi <link linkend="image-resize-scale"
+>Yumuşak Ölçekleyebilirsiniz</link
+>. Seçimi serbestçe ölçeklerken en-boy oranını korumak için &Shift; düğmesini basılı tutun. &RMB;, ortak <guimenu
+>Düzen</guimenu
+> komutlarını ve <link linkend="image-effects-section"
+>Görsel Efektlerini</link
+> içeren bir bağlam menüsü açar. </para>
+
+<tip>
+<para
+>Seçimin sınırını çizerken veya seçimi taşırken imleç düğmelerini kullanabilirsiniz.</para>
+</tip>
+
+<para
+>Seçimi taşımadan önce &Ctrl; düğmesini basılı tutarsanız seçimin bir kopyasını taşırsınız. &Shift; basılı tutulurken taşınan seçim iz bırakır. </para>
+
+<informaltable>
+<tgroup cols="2">
+<tbody>
+<row>
+<entry>
+<inlinemediaobject>
+<imageobject>
+<imagedata fileref="selections_opaque_transparent.png"
+format="PNG"/>
+</imageobject>
+</inlinemediaobject>
+</entry>
+<entry>
+<para
+>İki seçim kipi vardır: Mat (varsayılan) ve Saydam. Saydam seçim kipini kullanırsanız arka plan rengindeki tüm pikseller saydam olur (arka plan çıkarma). Bu, bir seçimi arka planı olmadan yapıştırmanızı sağlar. Titrekleştirilmiş bir görselde arka plan çıkarma yapmak için Tam dışında bir <link linkend="color-box"
+>Renk Benzerliği</link
+> ayarı kullanın.</para>
+</entry>
+</row>
+</tbody>
+</tgroup>
+</informaltable>
+
+<para
+>Bir seçime Görsel Efektleri uygulayabilirsiniz; daha çok bilgi için <link linkend="image-effects-section"
+>Görsel Efektleri</link
+> bölümüne bakın.</para>
+
+<para
+>Seçim bağlam menüsündeki <guimenuitem
+>Dosyaya Kopyala…</guimenuitem
+> ögesi veya ana menüdeki <menuchoice
+><guimenu
+>Düzen</guimenu
+><guimenuitem
+>Dosyaya Kopyala…</guimenuitem
+></menuchoice
+> ögesi kullanılarak seçim dosyaya kaydedilebilir. </para>
+</sect1>
+
+<sect1 id="tool-spraycan">
+<title
+>Sprey Kutusu <inlinemediaobject
+> <imageobject>
+<imagedata fileref="tool_spraycan.png" format="PNG"/>
+</imageobject>
+</inlinemediaobject>
+</title>
+
+<para
+>Grafiti püskürtmek için tıklayıp sürükleyin. Daha yoğun püskürtme için fare düğmesini basılı tutun.</para>
+
+<informaltable>
+<tgroup cols="2">
+<tbody>
+<row>
+<entry>
+<inlinemediaobject>
+<imageobject>
+<imagedata fileref="spraycan_patterns.png" format="PNG"/>
+</imageobject>
+</inlinemediaobject>
+</entry>
+<entry>
+<para
+>Püskürtme boyutunu seçmek için biçimlerden birine tıklayın. 9 × 9, 17 × 17 ve 29 × 29 püskürtme boyutları arasından seçim yapabilirsiniz.</para>
+</entry>
+</row>
+</tbody>
+</tgroup>
+</informaltable>
+
+<para
+>&LMB; ön plan renginde, &RMB; ise arka plan renginde çizer.</para>
+
+</sect1>
+
+<sect1 id="tool-text">
+<title
+>Metin (text) <inlinemediaobject
+> <imageobject>
+<imagedata fileref="tool_text.png" format="PNG"/>
+</imageobject>
+</inlinemediaobject>
+</title>
+
+<para
+>Metin yazılacak alanı tıklayıp sürükleyerek belirleyin. Kenarlık görünür görünmez metni yazmaya başlayabilirsiniz. Taşımak için kenarlığa tıklayıp sürükleyin. Metin kutusunu, tutamaçlarını sürükleyerek veya <link linkend="image-resize-scale"
+>Yeniden Boyutlandır</link
+> iletişim kutusunu kullanarak yeniden boyutlandırabilirsiniz. </para>
+
+<tip>
+<para
+>Bir metin kutusunun seçimini kaldırdıysanız metni yeniden düzenlemek için <guimenuitem
+>Geri Al</guimenuitem
+> seçeneğini kullanabilirsiniz.</para>
+</tip>
+
+<sect2 id="tool-text-transparent">
+<title
+>Saydam Rengi Kullanma</title>
+
+<para>
+<inlinemediaobject>
+<imageobject>
+<imagedata fileref="fcc_std_text.png" format="PNG"/>
+</imageobject>
+</inlinemediaobject>
+</para>
+<para
+>Soldaki resim örnek görseli gösterir. Sağdaki resim, mat ön plan ve arka plan renkleriyle eklenen metni gösterir. </para>
+
+<para>
+<inlinemediaobject>
+<imageobject>
+<imagedata fileref="fcc_trans_text.png" format="PNG"/>
+</imageobject>
+</inlinemediaobject>
+</para>
+
+<para
+>Soldaki resim, mat ön plan renkleri ve saydam arka plan rengiyle eklenen metni gösterir. Sağdaki resim, saydam ön plan rengi ve mat arka plan rengiyle eklenen metni gösterir.</para>
+</sect2>
+</sect1>
+
+<sect1 id="tool-zoom">
+<title
+>Yakınlaştır <inlinemediaobject
+> <imageobject>
+<imagedata fileref="tool_zoom.png" format="PNG"/>
+</imageobject>
+</inlinemediaobject>
+</title>
+
+<para
+>&LMB; yakınlaştırır, &RMB; uzaklaştırır.</para>
+<para
+>Belirli bir alana yakınlaştırmak için &LMB; ile sürükleyin.</para>
+
+<tip>
+<para
+>Yakınlaştırmayı “Sayfaya Sığdır” olarak ayarlamak için Yakınlaştırma aracı simgesine çift tıklayın.</para>
+</tip>
+
+</sect1>
+
+<sect1 id="tool-options">
+<title
+>Ortak Araç Seçenekleri</title>
+
+<informaltable>
+<tgroup cols="2">
+<tbody>
+<row>
+<entry>
+<inlinemediaobject>
+<imageobject>
+<imagedata fileref="eraser_shapes.png" format="PNG"/>
+</imageobject>
+</inlinemediaobject>
+</entry>
+<entry>
+<para
+>Silgi boyutunu seçmek için karelerden birine tıklayın. Kenar uzunluğu 2, 3, 5, 9, 17 ve 29 piksel olan kareler arasından seçim yapabilirsiniz.</para>
+
+<para
+>Silgi boyutu ayarı <link linkend="tool-erasers"
+>Silgileri</link
+> etkiler.</para>
+</entry>
+</row>
+<row>
+<entry>
+<inlinemediaobject>
+<imageobject>
+<imagedata fileref="line_width.png" format="PNG"/>
+</imageobject>
+</inlinemediaobject>
+</entry>
+<entry>
+<para
+>Çizgi kalınlığını seçmek için çizgilerden birine tıklayın. 1, 2, 3, 5 ve 8 piksellik çizgi kalınlıkları arasından seçim yapabilirsiniz.</para>
+
+<para
+>Çizgi kalınlığı ayarı <link linkend="tool-polystar"
+>Bağlı Çizgiler</link
+>, <link linkend="tool-curve"
+>Eğri</link
+>, <link linkend="tool-ellipse"
+>Elips</link
+>, <link linkend="tool-line"
+>Çizgi</link
+>, <link linkend="tool-polystar"
+>Çokgen</link
+>, <link linkend="tool-rectangles"
+>Dikdörtgen</link
+> ve <link linkend="tool-rectangles"
+>Yuvarlatılmış Dikdörtgen</link
+> araçlarını etkiler. </para>
+</entry>
+</row>
+<row>
+<entry>
+<inlinemediaobject>
+<imageobject>
+<imagedata fileref="fill_style.png" format="PNG"/>
+</imageobject>
+</inlinemediaobject>
+</entry>
+<entry>
+<para
+>Dolgu biçemini seçmek için dikdörtgenlerden birine tıklayın. Dolgu Yok, Arka Plan Rengi ile Doldur ve Ön Plan Rengi ile Doldur arasından seçim yapabilirsiniz.</para
+> <para
+>Dolgu biçemi ayarı <link linkend="tool-ellipse"
+>Elips</link
+>, <link linkend="tool-polystar"
+>Çokgen</link
+>, <link linkend="tool-rectangles"
+>Dikdörtgen</link
+> ve <link linkend="tool-rectangles"
+>Yuvarlatılmış Dikdörtgen</link
+> araçlarını etkiler. </para>
+</entry>
+</row>
+</tbody>
+</tgroup>
+</informaltable>
+
+</sect1>
+</chapter>
+
+<chapter id="working-with-color">
+<title
+>Renkle Çalışma</title>
+
+<sect1 id="color-box">
+<title
+>Renk Kutusu</title>
+
+<para>
+<inlinemediaobject>
+<imageobject>
+<imagedata fileref="color_box.png" format="PNG"/>
+</imageobject>
+<textobject>
+<phrase
+>Renk Kutusu</phrase>
+</textobject>
+</inlinemediaobject>
+</para>
+
+<para
+>Renk Kutusu’nun 3 ana bölümü vardır: Renk Tableti, Renk Paleti ve Renk Benzerliği Seçicisi.</para>
+
+<para
+>Renk Tableti, geçerli ön plan rengini, geçerli arka plan rengini temsil eden başka bir karenin üstünde bir kare olarak gösterir. &LMB; ile çizerken ön plan rengi, &RMB; ile çizerken arka plan rengi kullanılır (<link linkend="tool-erasers"
+>Silgiler</link
+> dışında). Ön plan ve arka plan renklerini değiş tokuş etmek için çift uçlu oka tıklayabilirsiniz. </para>
+
+<para
+>Renk Paleti, aralarından seçim yapabileceğiniz bir renk seçkisi gösterir. Yarı saydam piramit, saydam rengi temsil eder. Ön plan rengini ayarlamak için bir renge sol, arka plan rengini ayarlamak için sağ tıklayın. Ayrıca herhangi bir mat rengi Renk Tableti karelerine sürükleyip bırakabilirsiniz. Renk Tableti’ndeki veya Renk Paleti’ndeki bir rengi düzenlemek için ona çift tıklayın. <link linkend="tool-color-picker"
+>Renk Seçicisi</link
+> aracı, görselden bir renk seçmenizi sağlar. </para>
+
+<para
+>Renk Benzerliği, diğer resim yapma programlarının <quote
+>Sihirli Değnek</quote
+> özelliğine benzer biçimde, titrekleştirilmiş görsellerle ve fotoğraflarla daha etkili çalışmanızı sağlar. Saydam seçimlerin yanı sıra <link linkend="tool-flood-fill"
+>Akıcı Doldur</link
+>, <link linkend="tool-eraser-clr"
+>Renk Silgisi</link
+> ve <link linkend="image-autocrop"
+>Otomatik Kırp/İç Kenarlığı Kaldır</link
+> araçları için de geçerlidir. Renklerin aynı sayılması için ne kadar benzer olması gerektiğini seçmek üzere Renk Benzerliği Seçicisi’ne çift tıklayın. Seçimleri Saydam kipte kullanırken seçimdeki, arka plan rengine benzeyen tüm renkler de saydam yapılır.</para>
+
+<para>
+<inlinemediaobject>
+<imageobject>
+<imagedata fileref="fill_color_similarity.png" format="PNG"/>
+</imageobject>
+</inlinemediaobject>
+</para>
+
+<para
+>Soldaki resim örnek görseli gösterir. Sağdaki resimler, %​5, %​15 ve %​30 Renk Benzerliği ayarlarıyla akıcı doldurma kullanımını gösterir. Bu örnekte Renk Benzerliği ayarı <guilabel
+>Tam</guilabel
+> olduğunda (80, 100) noktasındaki bir akıcı doldurma, çevredeki pikseller benzer olsa da aynı olmadığından yalnızca bir pikseli doldururdu. Renk Benzerliği artırıldıkça rengi benzer olan daha çok piksel aynı sayılır, bu nedenle dolgu daha uzağa yayılır. </para>
+
+</sect1>
+</chapter>
+
+<chapter id="view-options-chapter">
+<title
+>Görünüm Seçenekleri</title>
+
+<sect1 id="view-options-section">
+<title
+>Görünüm Seçenekleri Başvurusu</title>
+
+<para
+><link linkend="view-zoom"
+>Izgarayla Birlikte Yakınlaştırma</link
+></para>
+<para
+><link linkend="view-thumbnail"
+>Küçük Görsel</link
+></para>
+
+</sect1>
+
+<sect1 id="view-zoom">
+<title
+>Izgarayla Birlikte Yakınlaştırma</title>
+<para
+>Görselleri daha kesin düzenlemek için yakınlaştırma düzeyini artırın veya görselin daha çoğunu görmek için azaltın.</para>
+
+<important>
+<para
+>%​100’ün katı olmayan yakınlaştırma düzeylerinde, kullanıcı görselle etkileşirken görselin bölümleri hareket ediyormuş gibi görünebilir. Bu düzeylerde başka küçük yeniden çizim kusurları da oluşabilir. </para>
+</important>
+
+<para
+>%​100’ün katı olan, %​400 ve üzeri yakınlaştırma düzeylerinde tek tek pikselleri daha doğru düzenlemek için <guimenuitem
+>Izgarayı Göster</guimenuitem
+> seçeneğini kullanabilirsiniz.</para>
+
+<para>
+<inlinemediaobject>
+<imageobject>
+<imagedata fileref="tool_text.png" format="PNG"/>
+</imageobject>
+</inlinemediaobject>
+
+<inlinemediaobject>
+<imageobject>
+<imagedata fileref="text_zoom_grid.png" format="PNG"/>
+</imageobject>
+</inlinemediaobject>
+</para>
+
+<para
+>İlk resim <link linkend="tool-text"
+>Metin</link
+> aracı simgesini gösterir; ikincisi ise aynı simgeyi ızgara açıkken %​600 yakınlaştırmayla gösterir.</para>
+
+<tip>
+<para
+>Çizim yapmıyorken yakınlaştırmanın başka bir yolu, &Ctrl; düğmesini basılı tutarak <mousebutton
+>tekerleği</mousebutton
+> kaydırmaktır. </para>
+</tip>
+
+</sect1>
+
+<sect1 id="view-thumbnail">
+<title
+>Küçük Görsel</title>
+<para>
+<inlinemediaobject>
+<imageobject>
+<imagedata fileref="view_thumbnails.png" format="PNG"/>
+</imageobject>
+</inlinemediaobject>
+</para>
+<para
+><guimenuitem
+>Yakınlaştırılmış Küçük Görsel Kipi</guimenuitem
+> seçiliyse tüm görsel, küçük görsel penceresine sığacak biçimde gerektiği kadar ölçeklenerek görüntülenir (sağ üstteki resim). </para>
+<para
+>Değilse küçük görsel, ana görünümün sol üstünden başlayarak görselin olabildiğince çoğunu görüntüler (sağ alttaki resim). </para>
+</sect1>
+
+</chapter>
+
+<chapter id="image-effects-chapter">
+<title
+>Görsel Efektleri</title>
+
+<sect1 id="image-effects-section">
+<title
+>Görsel Efektleri Başvurusu</title>
+<para
+><link linkend="image-autocrop"
+>Otomatik Kırp/İç Kenarlığı Kaldır</link
+></para>
+<para
+><link linkend="image-balance"
+>Denge</link
+></para>
+<para
+><link linkend="image-clear"
+>Temizle</link
+></para>
+<para
+><link linkend="image-emboss"
+>Kabartma</link
+></para>
+<para
+><link linkend="image-flatten"
+>Düzleştir</link
+></para>
+<para
+><link linkend="image-flip"
+>Dikey Yansıt</link
+></para>
+<para
+><link linkend="image-invert"
+>Ters Çevir</link
+></para>
+<para
+><link linkend="image-reduce-colors"
+>Renkleri Düşür</link
+></para>
+<para
+><link linkend="image-grayscale"
+>Gri Tona Düşür</link
+></para>
+<para
+><link linkend="image-monochrome"
+>Tek Renge Düşür (Titrek)</link
+></para>
+<para
+><link linkend="image-mirror"
+>Yatay Yansıt</link
+></para>
+<para
+><link linkend="image-resize-scale"
+>Yeniden Boyutlandır/Ölçekle</link
+></para>
+<para
+><link linkend="image-rotate"
+>Döndür</link
+></para>
+<para
+><link linkend="image-set-as-image"
+>Görsel Olarak Ayarla (Kırp)</link
+></para>
+<para
+><link linkend="image-skew"
+>Bük</link
+></para>
+<para
+><link linkend="image-soften-sharpen"
+>Yumuşat ve Keskinleştir</link
+></para>
+<para
+><link linkend="image-more-effects"
+>Daha Fazla Efekt</link
+></para>
+<para
+><link linkend="image-notes"
+>Notlar</link
+></para>
+</sect1>
+
+<sect1 id="image-autocrop">
+<title
+>Otomatik Kırp/İç Kenarlığı Kaldır</title>
+
+<para
+>Bu, bir görselin veya seçimin kenarlığını kendiliğinden kaldırır. Görselin veya seçimin tümünü doldurmayan bir şekliniz varsa ve gereksiz boşluğu kaldırmak istiyorsanız Otomatik Kırp seçeneğini kullanın. Bu özelliği titrekleştirilmiş bir görsel kenarlığıyla kullanmak için <link linkend="color-box"
+>Renk Benzerliği</link
+> özelliğini de kullanmanız gerekir.</para>
+
+</sect1>
+
+<sect1 id="image-balance">
+<title
+>Denge</title>
+
+<para
+>Bu özelliğe <link linkend="image-more-effects"
+>Daha Fazla Efekt</link
+> iletişim kutusundan erişilebilir. </para>
+<para>
+<inlinemediaobject>
+<imageobject>
+<imagedata fileref="image_balance.png" format="PNG"/>
+</imageobject>
+</inlinemediaobject>
+</para>
+
+<para
+>Bu, görselin veya seçimin parlaklığını, karşıtlığını ve gamasını ayarlamanızı sağlar. </para>
+
+<note>
+<para
+>Daha yaygın gama ölçüsü (0,10 ile 10,00 arasında bir ondalık sayı), <guilabel
+>Gama</guilabel
+> döndürme kutusu ile <guibutton
+>Sıfırla</guibutton
+> düğmesi arasında yer alır. </para>
+</note>
+</sect1>
+
+<sect1 id="image-clear">
+<title
+>Temizle</title>
+
+<para
+>Bu, görselin veya seçimin tümünü arka plan rengiyle doldurur.</para>
+
+<tip>
+<para
+>Tüm görseli temizlemek için <link linkend="tool-eraser-std"
+>Silgi</link
+> simgesine çift tıklayın.</para>
+</tip>
+
+</sect1>
+
+<sect1 id="image-emboss">
+<title
+>Kabartma</title>
+
+<para
+>Bu özelliğe <link linkend="image-more-effects"
+>Daha Fazla Efekt</link
+> iletişim kutusundan erişilebilir. </para>
+<para>
+<inlinemediaobject>
+<imageobject>
+<imagedata fileref="image_emboss.png" format="PNG"/>
+</imageobject>
+</inlinemediaobject>
+</para>
+
+<para
+>Kabartma efektini uygulamak için <guilabel
+>Etkinleştir</guilabel
+> seçeneğini işaretleyin. Bu, kenarları vurgular ve görsele veya seçime &quot;oyulmuş bir görünüm&quot; verir. </para>
+</sect1>
+
+<sect1 id="image-flatten">
+<title
+>Düzleştir</title>
+
+<para
+>Bu özelliğe <link linkend="image-more-effects"
+>Daha Fazla Efekt</link
+> iletişim kutusundan erişilebilir. </para>
+<para>
+<inlinemediaobject>
+<imageobject>
+<imagedata fileref="image_flatten.png" format="PNG"/>
+</imageobject>
+</inlinemediaobject>
+</para>
+
+<para
+>Bu, görseli seçilen iki rengin değişen tonlarıyla yeniden renklendirir. </para>
+</sect1>
+
+<sect1 id="image-flip">
+<title
+>Dikey Yansıt</title>
+
+<para
+>Bu, görselin veya seçimin tümünü dikey olarak yansıtır.</para>
+
+</sect1>
+
+<sect1 id="image-invert">
+<title
+>Ters Çevir</title>
+
+<para
+>Bu özelliğe <link linkend="image-more-effects"
+>Daha Fazla Efekt</link
+> iletişim kutusundan erişilebilir. </para>
+<para>
+<inlinemediaobject>
+<imageobject>
+<imagedata fileref="image_invert.png" format="PNG"/>
+</imageobject>
+</inlinemediaobject>
+</para>
+
+<para
+>Bu, görseldeki veya seçimdeki bir veya daha çok RGB kanalını ters çevirmenizi sağlar. Bir fotoğrafı negatife veya negatifi fotoğrafa dönüştürmek için <guilabel
+>Tümü</guilabel
+> seçeneğini belirleyin. Bu genellikle oldukça komik görünür.</para>
+
+<tip>
+<para
+>Tüm kanalları tez ters çevirmek için bu iletişim kutusunu kullanmanız gerekmez. Bunun yerine <guimenu
+>Görsel</guimenu
+> veya <guimenu
+>Seçim</guimenu
+> menüsündeki <guimenuitem
+>Renkleri Ters Çevir</guimenuitem
+> ögesine erişebilirsiniz. <guimenu
+>Seçim</guimenu
+> ögesi, yalnızca seçim araçlarından birini kullanıyorsanız menü çubuğunda görüntülenir. Bu eyleme, görsel alanında &RMB; ile tıklayarak açılan bağlam menüsünden de ulaşabilirsiniz. </para>
+</tip>
+
+</sect1>
+
+<sect1 id="image-mirror">
+<title
+>Yatay Yansıt</title>
+
+<para
+>Bu, görselin veya seçimin tümünü yatay olarak yansıtır.</para>
+
+</sect1>
+
+<sect1 id="image-reduce-colors">
+<title
+>Renkleri Düşür</title>
+
+<para
+>Bu özelliğe <link linkend="image-more-effects"
+>Daha Fazla Efekt</link
+> iletişim kutusundan erişilebilir. </para>
+<para>
+<inlinemediaobject>
+<imageobject>
+<imagedata fileref="image_reduce_colors.png" format="PNG"/>
+</imageobject>
+</inlinemediaobject>
+</para>
+
+<para
+>Bu, görselin veya seçimin kullandığı renk sayısını titrekleştirmeli veya titrekleştirmesiz olarak azaltır. </para>
+
+<para
+>Titrekleştirme genellikle daha nitelikli sonuçlar verir, ancak sanatsal efektler için onu devre dışı bırakmak isteyebilirsiniz; &eg; <guilabel
+>Tek renk (titrek)</guilabel
+> yerine <guilabel
+>Tek renk</guilabel
+> kullanmak bir siluet efekti verir. </para>
+
+<para
+>Bir başka önemli ayrım da şudur: <guilabel
+>Tek renk (titrek)</guilabel
+> her zaman görselin veya seçimin tümünü siyah beyaza düşürür, <guilabel
+>Tek renk</guilabel
+> ise bunu yalnızca görsel veya seçim 2’den çok renk içeriyorsa yapar. </para>
+
+<tip>
+<para
+>Tez, titrekleştirilmiş, tek renkli bir görsel veya seçim için <guimenu
+>Görsel</guimenu
+> veya <guimenu
+>Seçim</guimenu
+> menüsündeki <link linkend="image-monochrome"
+>Tek Renge Düşür (Titrek)</link
+> ögesini kullanın. <guimenu
+>Seçim</guimenu
+> ögesi, yalnızca seçim araçlarından birini kullanıyorsanız menü çubuğunda görüntülenir. Bu eyleme, görsel alanında &RMB; ile tıklayarak açılan bağlam menüsünden de ulaşabilirsiniz. </para>
+</tip>
+
+<note>
+<para
+>Buradaki renk sayısını değiştirmenin, dosya biçiminin renk derinliğine etkisi yoktur. Renk derinliğini değiştirmek istiyorsanız dosya kaydetme iletişim kutularında seçmelisiniz. Kafa karıştırıcı biçimde, renk derinliğini değiştirmenin renk sayısını da değiştirdiğini unutmayın. </para>
+</note>
+</sect1>
+
+<sect1 id="image-grayscale">
+<title
+>Gri Tona Düşür</title>
+
+<para
+>Bu, görselin veya seçimin tümünü gri tona düşürür.</para>
+
+</sect1>
+
+<sect1 id="image-monochrome">
+<title
+>Tek Renge Düşür (Titrek)</title>
+
+<para
+>Bu, görselin veya seçimin tümünü siyah beyaza düşürür.</para>
+
+<tip>
+<para
+>Görselin veya seçimin titrekleştirilmesini istemiyorsanız <link linkend="image-reduce-colors"
+>Renkleri Düşür</link
+> iletişim kutusunu kullanın. </para>
+</tip>
+</sect1>
+
+<sect1 id="image-resize-scale">
+<title
+>Yeniden Boyutlandır/Ölçekle</title>
+
+<para>
+<inlinemediaobject>
+<imageobject>
+<imagedata fileref="image_resize_scale.png" format="PNG"/>
+</imageobject>
+</inlinemediaobject>
+</para>
+
+<para
+>Görseli yeniden boyutlandırmak, var olan içeriğe bir dönüşüm uygulamadan görselin boyutlarını değiştirir. Görseli ölçeklemek, var olan içeriği yeni boyutlara uzatır. <guibutton
+>Yumuşak Ölçekle</guibutton
+> seçeneği, komşu renkleri harmanlayarak genellikle Ölçekle seçeneğinden daha nitelikli sonuçlar verir.</para>
+
+<para
+>Yeni boyutları piksel olarak veya özgün boyutun yüzdesi olarak belirtebilirsiniz. <guilabel
+>Oranı koru</guilabel
+> seçeneğini belirlerseniz genişlik ve yükseklik aynı yüzdeyle ölçeklenir.</para>
+
+<tip>
+<para
+>İlgili tutamaçları kullanarak tüm görsele serbestçe <guibutton
+>Yeniden Boyutlandır</guibutton
+> veya seçime <guibutton
+>Yumuşak Ölçekle</guibutton
+> uygulayabilirsiniz. </para>
+</tip>
+
+<note>
+<para
+>Seçimler için yalnızca ölçekleme, metin kutuları için ise yalnızca yeniden boyutlandırma desteklenir. Bu efektleri uygulamayla ilgili ek ayrıntılar için <link linkend="image-notes"
+>Notlar</link
+> bölümüne bakın.</para>
+</note>
+</sect1>
+
+<sect1 id="image-rotate">
+<title
+>Döndür</title>
+
+<para>
+<inlinemediaobject>
+<imageobject>
+<imagedata fileref="image_rotate.png" format="PNG"/>
+</imageobject>
+</inlinemediaobject>
+</para>
+
+<para
+>Bu, görseli döndürür. Döndürme açısını ve yönünü belirtebilirsiniz.</para>
+
+<tip>
+<para
+>Eksi bir özel açı belirterek döndürme yönünü tersine çevirebilirsiniz.</para>
+</tip>
+
+<note>
+<para
+>Bu efekti bir seçime uygulamayla ilgili ayrıntılar için <link linkend="image-notes"
+>Notlar</link
+> bölümüne bakın. </para>
+</note>
+</sect1>
+
+<sect1 id="image-set-as-image">
+<title
+>Görsel Olarak Ayarla (Kırp)</title>
+
+<para
+>Bu, seçimi görsel olarak ayarlar.</para>
+
+<note>
+<para
+>Bu yalnızca etkin bir seçiminiz varken kullanılabilir.</para>
+</note>
+</sect1>
+
+<sect1 id="image-skew">
+<title
+>Bük</title>
+
+<para>
+<inlinemediaobject>
+<imageobject>
+<imagedata fileref="image_skew.png" format="PNG"/>
+</imageobject>
+</inlinemediaobject>
+</para>
+
+<para
+>Bu, görselin veya seçimin tümünü yatay ve/veya dikey olarak büker.</para>
+
+<note>
+<para
+>Bu efekti bir seçime uygulamayla ilgili ayrıntılar için <link linkend="image-notes"
+>Notlar</link
+> bölümüne bakın.</para>
+</note>
+</sect1>
+
+<sect1 id="image-soften-sharpen">
+<title
+>Yumuşat ve Keskinleştir</title>
+
+<para
+>Bu özelliğe <link linkend="image-more-effects"
+>Daha Fazla Efekt</link
+> iletişim kutusundan erişilebilir. </para>
+<para>
+<inlinemediaobject>
+<imageobject>
+<imagedata fileref="image_soften_sharpen.png" format="PNG"/>
+</imageobject>
+</inlinemediaobject>
+</para>
+
+<para
+>Görseli yumuşatmak veya keskinleştirmek için bu efekti kullanın. </para>
+</sect1>
+
+<sect1 id="image-more-effects">
+<!-- More Effects is left at the end because it is not part of the Image Effects Reference - if a
+user selects the next page, the next page should be Autocrop / Remove Internal Border. -->
+<title
+>Daha Fazla Efekt</title>
+
+<para
+>Bu iletişim kutusu <link linkend="image-balance"
+>Denge</link
+>, <link linkend="image-emboss"
+>Kabartma</link
+>, <link linkend="image-flatten"
+>Düzleştir</link
+>, <link linkend="image-invert"
+>Ters Çevir</link
+>, <link linkend="image-reduce-colors"
+>Renkleri Düşür</link
+> ve <link linkend="image-soften-sharpen"
+>Yumuşat ve Keskinleştir</link
+> özelliklerini içerir. </para>
+</sect1>
+
+<sect1 id="image-notes">
+<title
+>Notlar</title>
+
+<para
+><link linkend="image-resize-scale"
+>Yeniden Boyutlandırma/Ölçekleme</link
+>, <link linkend="image-rotate"
+>Döndürme</link
+> ve <link linkend="image-skew"
+>Bükme</link
+>, görselin boyutlarını değiştirebilir. Yeni boyutları iletişim kutusunda görebilirsiniz.</para>
+
+<para
+>Bu efektleri bir görsele uygularsanız görsel gerekirse yeniden boyutlandırılır. Ancak bir seçime uygularsanız dönüştürülen seçim sığmasa bile görsel yeniden boyutlandırılmaz.</para>
+
+<para>
+<inlinemediaobject>
+<imageobject>
+<imagedata fileref="rotate_image_30.png" format="PNG"/>
+</imageobject>
+</inlinemediaobject>
+</para>
+
+<para
+>Soldaki görsel, sağdaki görseli oluşturmak için saat yönünde 30 derece döndürülmüştür. &kolourpaint;, daha büyük içeriği sığdırmak için görseli kendiliğinden büyütmüştür. </para>
+
+<para>
+<inlinemediaobject>
+<imageobject>
+<imagedata fileref="rotate_selection_30.png" format="PNG"/>
+</imageobject>
+</inlinemediaobject>
+</para>
+
+<para
+>Soldaki <emphasis
+>seçim</emphasis
+>, sağdaki seçimi oluşturmak için saat yönünde 30 derece döndürülmüştür. Görsel boyutu aynı kalmıştır, bu nedenle <emphasis
+>görsel</emphasis
+> <link linkend="image-resize-scale"
+>Yeniden Boyutlandırılmadan</link
+> seçimin bazı bölümleri görünmez. </para>
+</sect1>
+
+</chapter>
+
+<chapter id="credits">
+<title
+>Emeği Geçenler ve Lisans</title>
+<epigraph>
+<attribution
+>Carl Tucker</attribution>
+<para
+>Özlü bir belgelendirme olmayabilir, tam bir belgelendirme olmayabilir, ama dürüst bir belgelendirmedir. </para>
+</epigraph>
+
+<para
+>&kolourpaint; </para>
+<para
+>Program Telif Hakkı &copy; 2003, 2004, 2005 &Clarence.Dang; &Clarence.Dang.mail;</para>
+
+<para
+>&kolourpaint; uygulamasına özgü simgelerin telif hakkı &copy; 2004, 2005 Kristof Borrey <email
+>borrey@kde.org</email
+>, Nuno Pinheiro <email
+>nf.pinheiro@gmail.com</email
+>, &Danny.Allen; <email
+>dannya40uk@yahoo.co.uk</email
+> </para>
+
+<para
+>Belgelendirme ve ek belgelendirme çizimleri telif hakkı &copy; 2004, 2005 &Thurston.Dang; &Thurston.Dang.mail;</para>
+
+<para
+>Bazı bölümler <ulink url="http://kolourpaint.sourceforge.net/"
+></ulink
+> izniyle yeniden üretilmiştir.</para>
+
+<para
+>Çeviri: Emir SARI <email
+>emir_sari@icloud.com</email
+></para
+> &underFDL; <para
+>Bu programın lisansı aşağıdaki gibidir:</para>
+
+<para
+>Telif Hakkı &copy; 2003, 2004, 2005 &Clarence.Dang; &Clarence.Dang.mail;</para>
+
+<literallayout
+>All rights reserved.
+
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions
+are met:
+
+1. Redistributions of source code must retain the above copyright
+   notice, this list of conditions and the following disclaimer.
+
+2. Redistributions in binary form must reproduce the above copyright
+   notice, this list of conditions and the following disclaimer in the
+   documentation and/or other materials provided with the distribution.
+
+
+THIS SOFTWARE IS PROVIDED BY THE AUTHOR ``AS IS&apos;&apos; AND ANY EXPRESS OR
+IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES
+OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED.
+IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY DIRECT, INDIRECT,
+INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT
+NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF
+THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+</literallayout>
+</chapter>
+
+&documentation.index;
+</book>
+
+<!--
+Local Variables:
+mode: xml
+sgml-minimize-attributes:nil
+sgml-general-insert-case:lower
+sgml-indent-step:0
+sgml-indent-data:nil
+End:
+
+vim:tabstop=2:shiftwidth=2:expandtab
+-->
